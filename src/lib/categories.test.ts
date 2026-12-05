@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { classifyCategories, primaryCategory, topNews, NEWS_CATEGORIES } from "./categories";
+import { classifyCategories, categoryTextColor, primaryCategory, topNews, NEWS_CATEGORIES } from "./categories";
 import { SOURCE_ASSESSMENTS } from "./sourceAssessments";
 import { SOURCES } from "./types";
 import type { SourceId } from "./types";
@@ -105,10 +105,20 @@ test("topNews ranks recency-decayed engagement deterministically", () => {
   assert.equal(ranked[0].id, "new-mid");
 });
 
-test("every configured category has a color", () => {
+test("every configured category has a color and accessible light/dark text inks", () => {
   for (const c of NEWS_CATEGORIES) {
     assert.ok(c.color.startsWith("#"), `${c.id} missing color`);
+    assert.ok(categoryTextColor(c.id, "light").startsWith("#"), `${c.id} missing light ink`);
+    assert.ok(categoryTextColor(c.id, "dark").startsWith("#"), `${c.id} missing dark ink`);
   }
+});
+
+test("Visa payment/crypto stories are not mistagged as Demographics & Migration", () => {
+  const cats = classifyCategories("Visa expands USDC stablecoin settlement across blockchain partners");
+  assert.equal(cats[0], "Web3 & Crypto");
+  assert.equal(cats.includes("Demographics & Migration"), false);
+  const visaPolicy = classifyCategories("New H-1B work visa backlog delays tech hiring");
+  assert.equal(visaPolicy.includes("Demographics & Migration"), true);
 });
 
 test("every intake source has an assessment and a desk default", () => {

@@ -23,6 +23,7 @@ import {
 } from "@/lib/health/catalog/registry";
 import { readHealthComments, visibleHealthComments } from "@/lib/health/comments";
 import { readDynamicHealthEntries } from "@/lib/health/dailyPipeline";
+import { getHealthSeo } from "@/lib/health/seoOverrides";
 import { absUrl } from "@/lib/siteUrl";
 import { buildPageMetadata } from "@/lib/seoMeta";
 import type {
@@ -49,7 +50,7 @@ const VERDICT_STAMP: Record<ViralClaimVerdict, { cls: string; label: string }> =
     label: "OVERHYPED",
   },
   "Unproven Marketing": {
-    cls: "bg-[#F97316] text-white border-[#121212]",
+    cls: "bg-[#F97316] text-[#121212] border-[#121212]",
     label: "UNPROVEN",
   },
   "Dangerous Myth": {
@@ -80,10 +81,10 @@ const LIKELIHOOD_CARD_THEME: Record<
 };
 
 const DESK_BANNER_PALETTE = [
-  { bg: "bg-[#10B981]", text: "text-white" },
+  { bg: "bg-[#10B981]", text: "text-[#052E16]" },
   { bg: "bg-[#F59E0B]", text: "text-[#121212]" },
-  { bg: "bg-[#2563EB]", text: "text-white" },
-  { bg: "bg-[#E11D48]", text: "text-white" },
+  { bg: "bg-[#1D4ED8]", text: "text-white" },
+  { bg: "bg-[#BE123C]", text: "text-white" },
 ] as const;
 
 function defaultStepIconForWing(wing: HealthAtlasEntry["wing"], idx: number): ConceptFiveStepIconKind {
@@ -155,14 +156,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const dynamicEntries = await readDynamicHealthEntries();
   const entry = findHealthEntryBySlug(slug, dynamicEntries);
   if (!entry) {
-    return { title: "Entry Not Found — Health & Mind Atlas" };
+    // Unknown slug: a real 404 (never a soft-404 that inherits the homepage canonical).
+    notFound();
   }
-  return buildPageMetadata({
-    title: `${entry.title} — Health & Mind Atlas`,
-    description: entry.subtitle,
+  const seo = getHealthSeo(entry.slug);
+  const meta = buildPageMetadata({
+    title: seo?.seoTitle ?? `${entry.title} — Health & Mind Atlas`,
+    description: seo?.metaDescription ?? entry.subtitle,
     path: `/health/${entry.slug}`,
+    type: "article",
+    publishedTime: entry.publishedAt ?? entry.updatedAt,
     ogImage: entry.heroImageUrl ?? entry.visualGallery[0]?.url,
+    maxTitleLen: 70,
   });
+  return meta;
 }
 
 export default async function HealthEntryDetailPage({ params }: Props) {
@@ -191,13 +198,18 @@ export default async function HealthEntryDetailPage({ params }: Props) {
   const heroBadge = entry.heroScaleBadge || `${entry.references.length} Clinical Sources`;
   const stripHeading = entry.actionStripTitle || "4 EVIDENCE-BACKED STEPS";
 
-  // Pick 4 closely related guides (same sub-topic first, then same section, then cross-wing highlights).
+  // Pick 4 closely related guides. Within the same sub-topic we walk a ring starting just after
+  // this guide, so every guide gets different neighbours and every guide receives inbound links
+  // (a fixed "first four" would funnel all internal links to the same few pages).
   const otherEntries = allEntries.filter((e) => e.slug !== entry.slug);
-  const deskStripEntries: HealthAtlasEntry[] = [];
-  for (const cand of otherEntries) {
-    if (deskStripEntries.length >= 4) break;
-    if (inferSubTopicForEntry(cand) === subTopicId) deskStripEntries.push(cand);
+  const sameSub = allEntries.filter((e) => inferSubTopicForEntry(e) === subTopicId);
+  const selfIdx = sameSub.findIndex((e) => e.slug === entry.slug);
+  const ringNeighbours: HealthAtlasEntry[] = [];
+  for (let step = 1; step < sameSub.length && ringNeighbours.length < 4; step++) {
+    const cand = sameSub[(selfIdx + step) % sameSub.length]!;
+    if (cand.slug !== entry.slug) ringNeighbours.push(cand);
   }
+  const deskStripEntries: HealthAtlasEntry[] = [...ringNeighbours];
   for (const cand of otherEntries) {
     if (deskStripEntries.length >= 4) break;
     if (cand.sectionId === entry.sectionId && !deskStripEntries.some((d) => d.slug === cand.slug)) {
@@ -238,13 +250,22 @@ export default async function HealthEntryDetailPage({ params }: Props) {
       headline: entry.title,
       description: entry.subtitle,
       url: absUrl(`/health/${entry.slug}`),
+      datePublished: entry.publishedAt ?? entry.updatedAt,
       dateModified: entry.updatedAt,
       isAccessibleForFree: true,
       author: {
         "@type": "Organization",
         name: "Navigators Insights",
-        url: absUrl("/about#how-we-work"),
+        url: absUrl("/editorial-policy"),
       },
+      publishingPrinciples: absUrl("/editorial-policy"),
+      // Only emitted when a real, named clinician has reviewed this guide.
+      ...(entry.reviewedBy
+        ? {
+            reviewedBy: { "@type": "Person", name: entry.reviewedBy.name, jobTitle: entry.reviewedBy.credential },
+            lastReviewed: entry.reviewedBy.reviewedAt,
+          }
+        : {}),
       citation: entry.references.map((r) => r.url),
       image: [
         ...(entry.heroImageUrl ? [absUrl(entry.heroImageUrl)] : []),
@@ -312,6 +333,14 @@ export default async function HealthEntryDetailPage({ params }: Props) {
         </div>
       </div>
 
+      {/* Short disclaimer up front; full note remains at the bottom of the page */}
+      <div className="border-b border-[#D4D4D8] bg-[#FEF9C3]">
+        <p className="mx-auto max-w-7xl px-4 py-2 text-[11.5px] font-semibold leading-5 text-[#3F3F46] sm:px-8">
+          Educational information, not medical advice. Talk to a licensed clinician about your
+          situation, and call your local emergency number for urgent symptoms.
+        </p>
+      </div>
+
       {/* Concept 5 Asymmetric 50/50 Bordered Hero Split */}
       <header className="border-b-2 border-[#18181B] bg-[#FCFCFA]">
         <div className="mx-auto grid max-w-7xl lg:grid-cols-2">
@@ -327,6 +356,25 @@ export default async function HealthEntryDetailPage({ params }: Props) {
                 <span>·</span>
                 <span>{entry.readMinutes} MIN READ</span>
               </div>
+              <p className="mt-2 text-[11.5px] font-semibold leading-5 text-[#52525B]">
+                {entry.reviewedBy ? (
+                  <>
+                    Clinically reviewed by{" "}
+                    <strong className="text-[#121212]">
+                      {entry.reviewedBy.name}, {entry.reviewedBy.credential}
+                    </strong>{" "}
+                    on {entry.reviewedBy.reviewedAt}.{" "}
+                  </>
+                ) : (
+                  <>Not individually reviewed by a clinician. </>
+                )}
+                <Link
+                  href="/editorial-policy"
+                  className="font-bold text-[#121212] underline decoration-[#E11D48] underline-offset-2 hover:text-[#E11D48]"
+                >
+                  How guides are made
+                </Link>
+              </p>
 
               <h1 className="mt-4 font-serif-display text-3xl font-black uppercase leading-[1.03] tracking-tight text-[#121212] sm:text-5xl">
                 {displayHeadline}
@@ -407,7 +455,9 @@ export default async function HealthEntryDetailPage({ params }: Props) {
                     href="#visual-plates"
                     className="shrink-0 font-bold text-[#121212] underline decoration-[#E11D48] underline-offset-2 hover:text-[#E11D48]"
                   >
-                    {entry.visualGallery.length} Clinical Reference Photos ↓
+                    {entry.visualGallery.length > 0
+                      ? `${entry.visualGallery.length} Reference ${entry.visualGallery.length === 1 ? "Image" : "Images"} ↓`
+                      : "Evidence Schematic ↓"}
                   </a>
                 </>
               ) : heroPhoto ? (
@@ -812,16 +862,18 @@ export default async function HealthEntryDetailPage({ params }: Props) {
 
           <HealthMechanismSvg kind={entry.svgDiagramKind} title={entry.title} entry={entry} />
 
-          <div className="grid gap-4 sm:grid-cols-2">
-            {entry.visualGallery.map((asset, idx) => (
-              <div
-                key={asset.url}
-                className="overflow-hidden rounded-xl border-2 border-[#18181B] bg-white shadow-[3px_3px_0px_#18181B]"
-              >
-                <HealthImageFigure asset={asset} priority={idx === 0} />
-              </div>
-            ))}
-          </div>
+          {entry.visualGallery.length > 0 ? (
+            <div className="grid gap-4 sm:grid-cols-2">
+              {entry.visualGallery.map((asset, idx) => (
+                <div
+                  key={asset.url}
+                  className="overflow-hidden rounded-xl border-2 border-[#18181B] bg-white shadow-[3px_3px_0px_#18181B]"
+                >
+                  <HealthImageFigure asset={asset} priority={idx === 0} />
+                </div>
+              ))}
+            </div>
+          ) : null}
         </section>
 
         {/* 5. Primary Peer-Reviewed Sources & Citations */}
@@ -863,7 +915,7 @@ export default async function HealthEntryDetailPage({ params }: Props) {
         </section>
 
         {/* 7. Related Videos on This Topic (Moved to Bottom per Editorial Spec) */}
-        {entry.viralAudit.sampledVideos.length > 0 ? (
+        {entry.viralAudit.sampledVideos.length >= 2 ? (
           <section
             id="related-videos"
             aria-labelledby="related-videos-heading"
@@ -958,7 +1010,7 @@ export default async function HealthEntryDetailPage({ params }: Props) {
                     <span className="block font-serif-display text-xl font-black leading-[1.08] tracking-tight">
                       {shortCardTitle(rel)}
                     </span>
-                    <span className="mt-1.5 inline-block text-[10.5px] font-extrabold uppercase tracking-[0.12em] opacity-90">
+                    <span className="mt-1.5 inline-block text-[10.5px] font-extrabold uppercase tracking-[0.12em]">
                       Read Guide →
                     </span>
                   </div>

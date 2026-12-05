@@ -10,10 +10,11 @@ import {
   HEALTH_SECTIONS,
   HEALTH_SUBTOPICS,
   HEALTH_WINGS,
+  inferSubTopicForEntry,
   sectionMetaFor,
 } from "@/lib/health/taxonomy";
 import { mergeHealthAtlasEntries } from "@/lib/health/catalog/registry";
-import { toHealthHubClientEntry } from "@/lib/health/search";
+import { toHubGuide, searchHubGuides, type HubGuide } from "@/lib/health/hubSearch";
 import { readDynamicHealthEntries } from "@/lib/health/dailyPipeline";
 import { readArchiveStories } from "@/lib/storyArchive";
 import { storyPath } from "@/lib/storySlug";
@@ -29,13 +30,103 @@ import type {
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
 
-export const metadata: Metadata = buildPageMetadata({
-  title: "Health, Symptom & Human Performance Atlas — Navigators Insights",
-  description:
-    "Interactive Body & Brain zone guide comparing popular health, symptom, nutrition, sleep, confidence, leadership, and burnout claims against CDC, NIH/PubMed, and peer-reviewed trials.",
-  path: "/health",
-  ogImage: "/health-atlas/hub-body-mind-map.jpg",
-});
+const GUIDES_PER_PAGE = 24;
+
+function firstParam(v: string | string[] | undefined): string | undefined {
+  return Array.isArray(v) ? v[0] : v;
+}
+
+const hubGuideCache = new Map<string, HubGuide>();
+function cachedHubGuide(entry: HealthAtlasEntry): HubGuide {
+  const hit = hubGuideCache.get(entry.slug);
+  if (hit) return hit;
+  const g = toHubGuide(entry);
+  hubGuideCache.set(entry.slug, g);
+  return g;
+}
+
+const LIVE_WIRE_TTL_MS = 300_000;
+let liveWireCache: { at: number; stories: Awaited<ReturnType<typeof readArchiveStories>> } | null = null;
+async function readHealthLiveWireStories() {
+  const now = Date.now();
+  if (liveWireCache && now - liveWireCache.at < LIVE_WIRE_TTL_MS) {
+    return liveWireCache.stories;
+  }
+  const allStories = await readArchiveStories();
+  const filtered = allStories
+    .filter((s) =>
+      (s.categories ?? []).some(
+        (c) => c === "Biotech & Health" || c === "Motivation & Mindset",
+      ),
+    )
+    .slice(0, 8);
+  liveWireCache = { at: now, stories: filtered };
+  return filtered;
+}
+
+/**
+ * Every distinct, useful view of the hub gets its own title, description and canonical so search
+ * engines can index topic hubs (`?sub=`, `?section=`, `?wing=`) and numbered pages, while free-text
+ * searches and stacked filters stay out of the index.
+ */
+export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
+  const sp = await searchParams;
+  const rawSub = firstParam(sp.sub);
+  const rawSection = firstParam(sp.section);
+  const rawWing = firstParam(sp.wing);
+  const rawQuery = (firstParam(sp.q) ?? "").trim();
+  const parsedPage = Number.parseInt(firstParam(sp.page) ?? "1", 10);
+  const page = Number.isFinite(parsedPage) && parsedPage >= 1 ? parsedPage : 1;
+
+  const sub = HEALTH_SUBTOPICS.find((s) => s.id === rawSub);
+  const section = HEALTH_SECTIONS.find((s) => s.id === rawSection);
+  const wing = rawWing === "body" || rawWing === "mind" ? rawWing : undefined;
+  const activeFilters = [sub, section, wing].filter(Boolean).length;
+
+  const merged = mergeHealthAtlasEntries(await readDynamicHealthEntries());
+  const matches = merged.filter((e) => {
+    if (sub && inferSubTopicForEntry(e) !== sub.id) return false;
+    if (section && e.sectionId !== section.id) return false;
+    if (wing && e.wing !== wing) return false;
+    return true;
+  }).length;
+  const totalPages = Math.max(1, Math.ceil(matches / GUIDES_PER_PAGE));
+  const safePage = Math.min(page, totalPages);
+
+  let basePath = "/health";
+  let title = "Health & Mind Evidence Atlas: Claims vs. Clinical Evidence";
+  let description =
+    "Search symptoms, supplements, sleep, stress and confidence claims and see what peer-reviewed research and public-health guidance actually support.";
+  if (activeFilters === 1 && sub) {
+    basePath = `/health?sub=${sub.id}`;
+    title = `${sub.label}: Evidence-Checked Guides (${matches})`;
+    description = `${matches} guides on ${sub.label.toLowerCase()} comparing popular claims with clinical evidence: what works, common myths, and when to see a clinician.`;
+  } else if (activeFilters === 1 && section) {
+    basePath = `/health?section=${section.id}`;
+    title = `${section.shortLabel}: Evidence-Checked Guides (${matches})`;
+    description = `${matches} ${section.shortLabel.toLowerCase()} guides comparing popular claims with clinical evidence: what works, common myths, and when to see a clinician.`;
+  } else if (activeFilters === 1 && wing) {
+    basePath = `/health?wing=${wing}`;
+    title = wing === "body" ? `Body & Health: ${matches} Evidence-Checked Guides` : `Mind & Leadership: ${matches} Evidence-Checked Guides`;
+    description = `${matches} ${wing === "body" ? "body and health" : "mind, confidence and leadership"} guides comparing popular claims with clinical evidence.`;
+  }
+  if (safePage > 1) {
+    const cleanBase = title.split(":")[0]!.trim();
+    const shortBase = cleanBase.length > 46 ? cleanBase.slice(0, 46).replace(/\s+\S*$/, "") : cleanBase;
+    title = `${shortBase} – Page ${safePage}`;
+  }
+
+  const path = safePage > 1 ? `${basePath}${basePath.includes("?") ? "&" : "?"}page=${safePage}` : basePath;
+  const base = buildPageMetadata({
+    title,
+    description,
+    path,
+    ogImage: "/health-atlas/hub-body-mind-map.jpg",
+    maxTitleLen: 70,
+  });
+  const noindex = Boolean(rawQuery) || activeFilters > 1;
+  return noindex ? { ...base, robots: { index: false, follow: true } } : base;
+}
 
 type Props = {
   searchParams: Promise<{
@@ -99,22 +190,46 @@ export default async function HealthAtlasHubPage({ searchParams }: Props) {
   const parsedPage = Number.parseInt(rawPage ?? "1", 10);
   const validPage = Number.isFinite(parsedPage) && parsedPage >= 1 ? parsedPage : 1;
 
-  const [dynamicEntries, allStories] = await Promise.all([
+  const [dynamicEntries, liveWireStories] = await Promise.all([
     readDynamicHealthEntries(),
-    readArchiveStories(),
+    readHealthLiveWireStories(),
   ]);
 
   const entries = mergeHealthAtlasEntries(dynamicEntries);
   const totalRefs = entries.reduce((sum, e) => sum + e.references.length, 0);
   const auditClips = buildHubAuditClips(entries);
+  const hubGuides = entries.map(cachedHubGuide);
+  const allMatches = searchHubGuides(hubGuides, rawQuery.trim(), {
+    wing: validWing,
+    sectionId: validSection,
+    subTopic: validSubTopic,
+  });
+  const totalPages = Math.max(1, Math.ceil(allMatches.length / GUIDES_PER_PAGE));
+  const safePage = Math.min(validPage, totalPages);
+  const pageHits = allMatches.slice((safePage - 1) * GUIDES_PER_PAGE, safePage * GUIDES_PER_PAGE);
 
-  const liveWireStories = allStories
-    .filter((s) =>
-      (s.categories ?? []).some(
-        (c) => c === "Biotech & Health" || c === "Motivation & Mindset",
-      ),
-    )
-    .slice(0, 8);
+  const isUnfiltered =
+    !rawQuery.trim() && validWing === "all" && validSection === "all" && validSubTopic === "all";
+  const featuredRightSlugs = [
+    "lone-star-tick-alpha-gal-heartland-guide",
+    "rosemary-oil-vs-minoxidil-hair-regrowth-guide",
+    "hydroxyapatite-vs-fluoride-toothpaste-remineralization",
+  ];
+  const initialRightRail = isUnfiltered
+    ? [
+        ...featuredRightSlugs
+          .map((slug) => allMatches.find((m) => m.entry.slug === slug))
+          .filter((m): m is NonNullable<typeof m> => Boolean(m)),
+        ...allMatches.filter((m) => !featuredRightSlugs.includes(m.entry.slug)),
+      ].slice(0, 3)
+    : allMatches.slice(0, 4);
+
+  const wingCounts: Record<HealthWing, number> = { body: 0, mind: 0 };
+  const subTopicCounts: Partial<Record<HealthSubTopicId, number>> = {};
+  for (const g of hubGuides) {
+    wingCounts[g.wing] += 1;
+    subTopicCounts[g.subTopic] = (subTopicCounts[g.subTopic] ?? 0) + 1;
+  }
 
   const collectionJsonLd = {
     "@context": "https://schema.org",
@@ -125,29 +240,43 @@ export default async function HealthAtlasHubPage({ searchParams }: Props) {
     description:
       "Interactive Body & Brain guide spanning bites/vectors, biomarkers, nutrition, sleep, confidence, leadership, motivation, and burnout recovery.",
     isAccessibleForFree: true,
-    hasPart: entries.map((e) => ({
-      "@type": e.wing === "body" ? "MedicalWebPage" : "Article",
-      name: e.title,
-      url: absUrl(`/health/${e.slug}`),
-      image: e.heroImageUrl ? absUrl(e.heroImageUrl) : e.visualGallery[0]?.url,
+    // Only the guides on the requested page: listing all 340 here added ~115 KB to every request.
+    hasPart: pageHits.map(({ entry: g }) => ({
+      "@type": g.wing === "body" ? "MedicalWebPage" : "Article",
+      name: g.title,
+      url: absUrl(`/health/${g.slug}`),
+      image: g.hero ? (g.hero.startsWith("/") ? absUrl(g.hero) : g.hero) : undefined,
     })),
   };
+
+  // Strip search-only fields from the SSR page slice; client filtering fetches the full index once.
+  const stripForSsr = (h: (typeof pageHits)[number]) => ({
+    ...h,
+    entry: { ...h.entry, keywords: [], haystack: "" },
+  });
+  const ssrPageHits = pageHits.map(stripForSsr);
+  const ssrRightRail = initialRightRail.map(stripForSsr);
 
   return (
     <main className="min-h-full bg-[#FCFCFA] pb-16 text-[#121212]">
       <JsonLd data={collectionJsonLd} />
       <SiteNav />
 
-      {/* Hub Concept B Interactive Body & Brain Map Hero + Popular Claims Strip + Full Visual Directory */}
+      {/* Hub Concept B Interactive Body & Brain Map Hero + Popular Claims Strip + Server-Paginated Directory */}
       <HealthHubConceptBClient
-        entries={entries.map(toHealthHubClientEntry)}
+        initialPageHits={ssrPageHits}
+        initialRightRail={ssrRightRail}
+        totalCount={hubGuides.length}
+        totalMatched={allMatches.length}
+        wingCounts={wingCounts}
+        initialSubTopicCounts={subTopicCounts}
         auditClips={auditClips}
         totalRefs={totalRefs}
         initialSection={validSection}
         initialSubTopic={validSubTopic}
         initialWing={validWing}
         initialQuery={rawQuery.trim()}
-        initialPage={validPage}
+        initialPage={safePage}
       />
 
       <div className="mx-auto max-w-7xl space-y-12 px-4 pt-12 sm:px-8">
@@ -204,12 +333,12 @@ export default async function HealthAtlasHubPage({ searchParams }: Props) {
                           <p className="mt-1.5 text-[11.5px] leading-5 text-[#52525B]">
                             {sec.description}
                           </p>
-                          <div className="mt-3 space-y-1 border-t border-[#E4E4E7] pt-2">
+                          <div className="mt-3 space-y-0.5 border-t border-[#E4E4E7] pt-2">
                             {secEntries.slice(0, 6).map((entry) => (
                               <Link
                                 key={entry.slug}
                                 href={`/health/${entry.slug}`}
-                                className="block truncate text-[11.5px] font-bold text-[#121212] hover:text-[#E11D48]"
+                                className="block truncate py-1.5 text-[12px] font-bold text-[#121212] hover:text-[#E11D48]"
                               >
                                 → {entry.title}
                               </Link>
@@ -217,7 +346,7 @@ export default async function HealthAtlasHubPage({ searchParams }: Props) {
                             {secEntries.length > 6 ? (
                               <Link
                                 href={`/health?section=${sec.id}#all-evidence-dossiers`}
-                                className="block pt-1 text-[11px] font-black text-[#2563EB] hover:underline"
+                                className="block py-1.5 text-[11.5px] font-black text-[#1D4ED8] hover:underline"
                               >
                                 View all {secEntries.length} {sec.shortLabel} guides →
                               </Link>

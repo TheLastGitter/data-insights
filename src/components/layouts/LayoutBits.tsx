@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PostedDate } from "@/components/PostedDate";
-import { categoryColor, primaryCategory } from "@/lib/categories";
+import { categoryColor, categoryTextColor, primaryCategory } from "@/lib/categories";
 import type { PortalCardData } from "@/lib/rights";
 import { storyPath } from "@/lib/storySlug";
 import { SOURCES } from "@/lib/types";
@@ -26,12 +26,26 @@ export function AlsoOn({ card, className = "" }: { card: PortalCardData; classNa
 }
 
 /** Category dot + label, as a small museum-style chip. */
-export function CategoryChip({ card, className = "" }: { card: PortalCardData; className?: string }) {
+export function CategoryChip({
+  card,
+  className = "",
+  onDark = false,
+}: {
+  card: PortalCardData;
+  className?: string;
+  onDark?: boolean;
+}) {
   const cat = primaryCategory(card.categories);
+  const style = onDark
+    ? ({ color: categoryTextColor(cat, "dark") } as React.CSSProperties)
+    : ({
+        "--cat-light": categoryTextColor(cat, "light"),
+        "--cat-dark": categoryTextColor(cat, "dark"),
+      } as React.CSSProperties);
   return (
     <span
-      className={`inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] ${className}`}
-      style={{ color: categoryColor(cat) }}
+      className={`inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] ${onDark ? "" : "cat-ink"} ${className}`}
+      style={style}
     >
       <span className="h-1.5 w-1.5 rounded-full" style={{ background: categoryColor(cat) }} />
       {cat}
@@ -81,7 +95,7 @@ export function LeadBlock({
           }}
         />
         <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-5 sm:p-7">
-          <CategoryChip card={card} className="text-gold" />
+          <CategoryChip card={card} onDark />
           <Link href={storyPath(card)}>
             <h2
               className={`mt-2 font-serif-display font-semibold leading-tight text-white drop-shadow ${
@@ -91,10 +105,10 @@ export function LeadBlock({
               {card.title}
             </h2>
           </Link>
-          <p className={`mt-2 max-w-2xl text-white/75 ${big ? "text-sm sm:text-base" : "text-sm"}`}>
+          <p className={`mt-2 max-w-2xl text-white/80 ${big ? "text-sm sm:text-base" : "text-sm"}`}>
             {card.dek}
           </p>
-          <p className="mt-2 text-[11px] uppercase tracking-[0.18em] text-white/50">
+          <p className="mt-2 text-[11px] uppercase tracking-[0.18em] text-white/70">
             {kicker} · {card.source} · <PostedDate at={card.publishedAt} />
           </p>
         </div>

@@ -105,3 +105,28 @@ Consumers search health symptoms, insect bites, supplement myths, confidence tac
    - **Remaining Blueprint Queue:** `502` interleaved queued blueprint topics remain across all 16 sub-topics for `Batch #12` (`#340–#369`) through `Batch #27` (`800+`).
 7. **Continuous 30-at-a-Time Batch Pipeline:**
    - Sharded KV storage (`health-atlas-batch-01..30.json`, 30 entries/shard, indexed by `health-atlas-shards-index.json`), `batchSize: 1..30` on `POST /api/health-atlas/scan`, automatic `pushIndexNow` notification, and `npm run health:batch` (`scripts/generate-health-batch.mjs`) for seamless `Batch #12` through `Batch #27` (`800+`).
+
+---
+
+## 7. Site Audit & Quality Hardening Pass (2026-12-05)
+
+Paused scaling at `339` static flagships / `340` live guides to execute a full citation, media, SEO, speed, trust, and accessibility audit and fix every code-solvable defect before resuming Batch #12+:
+
+1. **Citation Integrity & Permanent Verification Gate (`0/1,245` Failing):**
+   - Audited all `1,245` unique reference URLs across all `339` guides against NCBI PubMed, PMC, Crossref, live HTTP, and Wayback Machine.
+   - Replaced all `187` wrong-title, not-found, or dead references (`180` across batches 01–11 + `7` across the 9 original TS entries) with real abstract-verified PubMed studies and authoritative public-health sources; normalized `415` titles and `316` years to registry ground truth; nuanced the post-acid tooth-brushing claim to reflect conflicting systematic-review evidence.
+   - Added `npm run health:verify-refs` (`scripts/verify-health-references.mjs`), generated `src/lib/health/references-verified.json` (`1,176` verified + `69` archived, `0` failing), and enforced lockfile verification in `src/lib/healthAtlas.test.ts` so unverified references fail CI.
+2. **Media Hygiene (Zero Generic Fallback Plates, Vetted Videos Only):**
+   - Removed every generic anatomy fallback plate (`Gray944.png`, `CRUK_314`, non-mind prefrontal plates: `177` guides -> `0`), re-sourced topical Wikimedia plates where available (`186` guides updated; `106` cleanly omit the photo gallery), and cleaned off-topic YouTube videos (requiring `>=2` vetted topical videos to render `#related-videos`). Removed fallback brain plates and off-topic Atom fallbacks from `src/lib/health/dailyPipeline.ts`.
+3. **Trust, Legal & E-E-A-T Infrastructure:**
+   - Shipped `/editorial-policy` and `/corrections` (`src/lib/health/corrections.ts`) linked from the footer and every guide's reviewer/policy bar; added a concise top disclaimer banner and optional `reviewedBy` / `publishedAt` schema fields (never fabricating credentials).
+   - Defaulted `SubscribeForm.tsx` marketing consent checkbox to `false` (unchecked).
+4. **Technical SEO & Indexing Hygiene:**
+   - Added hand-written `seoTitle` (`<=60` chars, unique, zero truncation) and full-sentence `metaDescription` for all `339` guides (`src/lib/health/seoOverrides.json`).
+   - Added `htmlLimitedBots: /.*/` in `next.config.ts` so `<title>`, meta description, and canonical render inside `<head>` (not `<body>`) on every dynamic route.
+   - Removed root `src/app/loading.tsx` and root `layout.tsx` fallback canonical so missing `/health/<slug>` and `/story/<id>` URLs return a true **HTTP 404** with `noindex` and no homepage canonical.
+   - Replaced the monolithic `/sitemap.xml` with a sitemap index (`/sitemap.xml` -> `/sitemaps/pages.xml`, `/sitemaps/health.xml`, `/sitemaps/stories.xml`, `/sitemaps/ideas.xml`) carrying real `lastmod` timestamps; added self-canonical per-filter/page metadata on `/health` (`?sub=`, `?section=`, `?wing=`, `?page=N`) and `noindex` on `?q=` / stacked filters; upgraded guide related-links to a sub-topic ring.
+5. **Performance, UX & Accessibility:**
+   - Server-paginated `/health` (`24` guides per SSR slice + lazy `/api/health-atlas?view=hub` on first filter/search interaction + 5-min cache on health live-wire stories), cutting `/health` HTML from `2.08 MB` to `~286 KB` (`-86%`).
+   - Added proxy image width resizing (`src/lib/imageVariant.ts` + `/api/img?w=`) and high-priority LCP loading for the home `StorySlider` hero and `/health` map hero.
+   - Fixed SVG schematic text truncation (`HealthMechanismSvg.tsx`), deduplicated homepage/site nav links, collapsed `/ideas` category pills and calibrated conviction scores, fixed `"visa "` mistagging crypto stories as `Demographics & Migration`, and resolved all WCAG AA contrast and `>=24px` tap-target failures flagged by Lighthouse.

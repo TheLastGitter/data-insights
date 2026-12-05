@@ -7,21 +7,34 @@ function clipSvgText(text: string, maxChars: number): string {
 }
 
 function wrapSvgLines(text: string, maxChars: number, maxLines = 2): string[] {
-  const words = text.replace(/\s+/g, " ").trim().split(" ");
+  const words = text.replace(/\s+/g, " ").trim().split(" ").filter(Boolean);
   const lines: string[] = [];
   let cur = "";
-  for (const w of words) {
+  let i = 0;
+  for (; i < words.length; i++) {
+    const w = words[i]!;
     const candidate = cur ? `${cur} ${w}` : w;
     if (candidate.length <= maxChars) {
       cur = candidate;
-    } else {
-      if (cur) lines.push(cur);
-      cur = w;
-      if (lines.length >= maxLines - 1) break;
+      continue;
     }
+    // Out of lines: stop here and close the last line cleanly below.
+    if (lines.length >= maxLines - 1) break;
+    if (cur) lines.push(cur);
+    cur = w.length > maxChars ? w.slice(0, maxChars) : w;
   }
-  if (cur && lines.length < maxLines) {
-    lines.push(clipSvgText(cur, maxChars));
+  if (cur) {
+    if (i < words.length) {
+      // More text remains: end the last line on a whole word with an ellipsis (never mid-word,
+      // and never drop the words after a line break like the previous implementation did).
+      let last = cur;
+      while (last.length + 1 > maxChars && last.includes(" ")) {
+        last = last.slice(0, last.lastIndexOf(" "));
+      }
+      lines.push(`${last.replace(/[,;:(\-–—\s]+$/, "")}…`);
+    } else {
+      lines.push(cur);
+    }
   }
   return lines.slice(0, maxLines);
 }
@@ -47,12 +60,12 @@ export function HealthMechanismSvg({
         </span>
         <span className="text-[11px] text-white/55">Schematic Diagram · Not Clinical Imaging</span>
       </div>
-      <div className="p-4 sm:p-6">
+        <div className="overflow-x-auto p-4 sm:p-6">
         <svg
           viewBox="0 0 880 340"
           role="img"
           aria-label={`Analytical mechanism diagram for ${title}`}
-          className="h-auto w-full"
+          className="h-auto w-full min-w-[760px]"
         >
           <defs>
             <linearGradient id="niBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -75,8 +88,8 @@ export function HealthMechanismSvg({
           </g>
           {renderDiagramBody(kind, entry)}
         </svg>
-      </div>
-    </figure>
+        </div>
+      </figure>
   );
 }
 
@@ -472,28 +485,28 @@ function renderDiagramBody(kind: HealthSvgDiagramKind, entry?: HealthAtlasEntry)
       const timelineLines = wrapSvgLines(
         entry?.hopeAndOutlook?.realisticTimeline ??
           "Consistent foundational steps build measurable progress over weeks.",
-        36,
-        3,
+        40,
+        4,
       );
       const topWorked = wrapSvgLines(
         claims.find((c) => c.verdict === "Supported")?.claim ??
           entry?.protocols.preventionAndRemediation[0]?.title ??
           "Evidence-backed clinical anchor",
-        35,
-        2,
+        40,
+        3,
       );
       const topMyth = wrapSvgLines(
         claims.find((c) => c.verdict === "Dangerous Myth" || c.verdict === "Unproven Marketing")
           ?.claim ??
           entry?.protocols.whatToAvoid[0]?.mythAction ??
           "Unproven viral shortcut",
-        35,
-        2,
+        40,
+        3,
       );
       const redFlagLines = wrapSvgLines(
         entry?.protocols.consultDoctorWhen[0] ?? "Consult a licensed physician for persistent symptoms.",
-        36,
-        2,
+        40,
+        3,
       );
       const heading = clipSvgText(
         (entry?.consumerHeadline || entry?.title || "CLINICAL MECHANISM & EVIDENCE MATRIX").toUpperCase(),
@@ -514,7 +527,7 @@ function renderDiagramBody(kind: HealthSvgDiagramKind, entry?: HealthAtlasEntry)
 
           <rect x="44" y="94" width="230" height="58" rx="6" fill="#0f2922" stroke="#10b981" strokeOpacity="0.5" />
           <text x="54" y="112" fill="#6ee7b7" fontSize="9.5" fontWeight="700">MORE LIKELY · PRIMARY</text>
-          {wrapSvgLines(b0, 32, 2).map((line, i) => (
+          {wrapSvgLines(b0, 34, 2).map((line, i) => (
             <text key={`b0-${i}`} x="54" y={128 + i * 14} fill="#e2e8f0" fontSize="10">
               {line}
             </text>
@@ -522,7 +535,7 @@ function renderDiagramBody(kind: HealthSvgDiagramKind, entry?: HealthAtlasEntry)
 
           <rect x="44" y="164" width="230" height="58" rx="6" fill="#231f14" stroke="#f59e0b" strokeOpacity="0.5" />
           <text x="54" y="182" fill="#fcd34d" fontSize="9.5" fontWeight="700">CONTEXTUAL · MODIFIABLE</text>
-          {wrapSvgLines(b1, 32, 2).map((line, i) => (
+          {wrapSvgLines(b1, 34, 2).map((line, i) => (
             <text key={`b1-${i}`} x="54" y={198 + i * 14} fill="#e2e8f0" fontSize="10">
               {line}
             </text>
@@ -530,7 +543,7 @@ function renderDiagramBody(kind: HealthSvgDiagramKind, entry?: HealthAtlasEntry)
 
           <rect x="44" y="234" width="230" height="62" rx="6" fill="#2a1215" stroke="#ef4444" strokeOpacity="0.55" />
           <text x="54" y="252" fill="#fca5a5" fontSize="9.5" fontWeight="700">LESS LIKELY · URGENT CHECK</text>
-          {wrapSvgLines(b2, 32, 2).map((line, i) => (
+          {wrapSvgLines(b2, 34, 2).map((line, i) => (
             <text key={`b2-${i}`} x="54" y={268 + i * 14} fill="#e2e8f0" fontSize="10">
               {line}
             </text>

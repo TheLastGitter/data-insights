@@ -1,4 +1,5 @@
 import { isSafeRemoteImageUrl, normalizeImageUrl } from "@/lib/imageUrl";
+import { clampImageWidth, rewriteImageForWidth } from "@/lib/imageVariant";
 import { clientKey, RATE_LIMITS, takeToken, tooManyRequests } from "@/lib/rateLimit";
 import { getCachedImage, putCachedImage } from "@/lib/imageCache";
 
@@ -86,7 +87,10 @@ export async function GET(req: Request) {
   if (!limit.ok) return tooManyRequests(limit.retryAfterSec);
 
   const raw = new URL(req.url).searchParams.get("u");
-  const url = normalizeImageUrl(raw ?? undefined);
+  const widthHint = clampImageWidth(Number(new URL(req.url).searchParams.get("w")));
+  const normalized = normalizeImageUrl(raw ?? undefined);
+  // Ask the upstream host for a right-sized variant when it supports width-based URLs.
+  const url = normalized && widthHint ? rewriteImageForWidth(normalized, widthHint) : normalized;
   if (!url || !isSafeRemoteImageUrl(url)) {
     return new Response("bad image url", { status: 400 });
   }

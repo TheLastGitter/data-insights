@@ -39,9 +39,20 @@ const typeStyles = {
   experiment: { label: "Experiment", color: "#b88b3d", icon: "◇" },
 };
 
-export default async function WeeklyPage() {
+const WEEKLY_CACHE_TTL_MS = 180_000;
+let weeklyCache: {
+  at: number;
+  weekly: ReturnType<typeof buildWeeklyReport>;
+  analyst: ReturnType<typeof buildAnalystBrief>;
+  elevated: ReturnType<typeof elevateQuotes>;
+  trendQuotes: Awaited<ReturnType<typeof weeklyTrendEntries>>;
+} | null = null;
+
+async function loadWeeklyPayload(now: number) {
+  if (weeklyCache && now - weeklyCache.at < WEEKLY_CACHE_TTL_MS) {
+    return weeklyCache;
+  }
   const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
-  const now = nowMs();
   const [daily, allStories] = await Promise.all([loadDailyReport(), readArchiveStories()]);
   const weekEvents = allStories.filter((s) => now - s.publishedAt < WEEK_MS);
   const weekly = buildWeeklyReport(daily, weekEvents);
@@ -51,14 +62,21 @@ export default async function WeeklyPage() {
     .sort((a, b) => (b.enrichment?.impactScore ?? 0) - (a.enrichment?.impactScore ?? 0) || b.publishedAt - a.publishedAt)
     .slice(0, 20)
     .map((e) => ({ id: e.id, title: e.title }));
-  const perspectiveRecords = await readPerspectivesFor(weekStories.map((s) => s.id));
+  const [perspectiveRecords, trendQuotes] = await Promise.all([
+    readPerspectivesFor(weekStories.map((s) => s.id)),
+    weeklyTrendEntries(
+      effectiveGeos().map((g) => g.id),
+      3,
+    ),
+  ]);
   const elevated = elevateQuotes(weekStories, perspectiveRecords);
-  // The Wire's voices: trend deep-reads live in the same perspectives store,
-  // so their strongest quotes join the week's voices (labeled by edition).
-  const trendQuotes = await weeklyTrendEntries(
-    effectiveGeos().map((g) => g.id),
-    3,
-  );
+  weeklyCache = { at: now, weekly, analyst, elevated, trendQuotes };
+  return weeklyCache;
+}
+
+export default async function WeeklyPage() {
+  const now = nowMs();
+  const { weekly, analyst, elevated, trendQuotes } = await loadWeeklyPayload(now);
   const start = new Date(weekly.weekStart).toLocaleDateString("en-US", { month: "short", day: "numeric" });
   const end = new Date(weekly.weekEnd).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
   const hasVoices = elevated.length > 0 || trendQuotes.length > 0;
@@ -100,7 +118,7 @@ export default async function WeeklyPage() {
       <SiteNav />
       <header className="hero-grid border-b border-white/10 text-white">
         <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8">
-          <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.25em] text-white/50">
+          <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.25em] text-white/70">
             <span className="text-gold-soft">Weekly intelligence review</span>
             <span>{start} — {end}</span>
           </div>
@@ -120,7 +138,7 @@ export default async function WeeklyPage() {
               </div>
             </div>
           </div>
-          <div className="mt-9 border-t border-white/10 pt-4 text-xs text-white/50">Decision posture: <span className="font-semibold capitalize text-gold-soft">{analyst.posture}</span> · {analyst.headline}</div>
+          <div className="mt-9 border-t border-white/10 pt-4 text-xs text-white/70">Decision posture: <span className="font-semibold capitalize text-gold-soft">{analyst.posture}</span> · {analyst.headline}</div>
         </div>
       </header>
 
@@ -164,5 +182,5 @@ export default async function WeeklyPage() {
   );
 }
 
-function Stat({ label, value }: { label: string; value: string | number }) { return <div className="border border-white/10 bg-white/[0.04] p-3"><div className="text-[10px] uppercase tracking-[0.15em] text-white/45">{label}</div><div className="mt-1 font-serif-display text-2xl text-white tnum">{value}</div></div>; }
+function Stat({ label, value }: { label: string; value: string | number }) { return <div className="border border-white/10 bg-white/[0.04] p-3"><div className="text-[10px] uppercase tracking-[0.15em] text-white/70">{label}</div><div className="mt-1 font-serif-display text-2xl text-white tnum">{value}</div></div>; }
 function SectionTitle({ eyebrow, title, description }: { eyebrow: string; title: string; description: string }) { return <div className="max-w-2xl"><div className="text-[11px] uppercase tracking-[0.24em] text-gold">{eyebrow}</div><h2 className="mt-3 font-serif-display text-4xl font-semibold leading-tight text-ink md:text-5xl">{title}</h2><p className="mt-3 text-[15px] leading-6 text-ink-soft">{description}</p></div>; }

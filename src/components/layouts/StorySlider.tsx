@@ -69,6 +69,8 @@ export function StorySlider({ stories }: { stories: PortalCardData[] }) {
                 alt={card.title}
                 className="h-full w-full object-cover"
                 fallbackLabel={sourceLabel(card.source)}
+                priority={i === 0}
+                width={1400}
               />
             ) : (
               <div
@@ -136,6 +138,7 @@ export function StorySlider({ stories }: { stories: PortalCardData[] }) {
                 alt=""
                 className="h-full w-full object-cover"
                 fallbackLabel={sourceLabel(card.source)}
+                width={240}
               />
             ) : (
               <span className="flex h-full w-full items-center justify-center bg-[#16264a] px-1 text-center text-[8px] uppercase tracking-wider text-white/70">

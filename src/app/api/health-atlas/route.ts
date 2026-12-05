@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { HEALTH_SECTIONS, HEALTH_WINGS } from "@/lib/health/taxonomy";
 import { mergeHealthAtlasEntries, UPCOMING_HEALTH_TOPICS } from "@/lib/health/catalog/registry";
+import { toHubGuide } from "@/lib/health/hubSearch";
 import { readDynamicHealthEntries, readHealthVlogLedger } from "@/lib/health/dailyPipeline";
 
 export const dynamic = "force-dynamic";
@@ -8,8 +9,27 @@ export const dynamic = "force-dynamic";
 /**
  * Public read-only JSON index of the free Health & Human Performance Atlas.
  * Kept strictly separate from `/api/health` (operational system status).
+ * `?view=hub` returns the compact `HubGuide[]` projection used for lazy client
+ * search/filtering on `/health` without inflating initial SSR HTML.
  */
-export async function GET() {
+export async function GET(request: Request) {
+  const view = new URL(request.url).searchParams.get("view");
+  if (view === "hub") {
+    const dynamicEntries = await readDynamicHealthEntries();
+    const entries = mergeHealthAtlasEntries(dynamicEntries);
+    return NextResponse.json(
+      {
+        totalEntries: entries.length,
+        guides: entries.map(toHubGuide),
+      },
+      {
+        headers: {
+          "Cache-Control": "public, max-age=300, s-maxage=900, stale-while-revalidate=3600",
+        },
+      },
+    );
+  }
+
   const [dynamicEntries, ledger] = await Promise.all([
     readDynamicHealthEntries(),
     readHealthVlogLedger(),

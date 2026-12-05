@@ -31,6 +31,7 @@ export function IdeaExplorer({
   const [filteredTotal, setFilteredTotal] = useState<number>(total);
   const [loadingMore, setLoadingMore] = useState(false);
   const [active, setActive] = useState<string>("All");
+  const [showAllCategories, setShowAllCategories] = useState(false);
   const [sort, setSort] = useState<SortKey>("conviction");
   const [queryInput, setQueryInput] = useState<string>("");
   const [appliedQuery, setAppliedQuery] = useState<string>("");
@@ -228,7 +229,7 @@ export function IdeaExplorer({
         </div>
       </div>
 
-      {/* Category Filter Pills */}
+      {/* Category Filter Pills — show top 8 desks by default so cards start above the fold */}
       <div className="flex flex-wrap items-center gap-1.5 border-b border-rule pb-3.5">
         <button
           type="button"
@@ -239,9 +240,9 @@ export function IdeaExplorer({
               : "border border-rule bg-surface text-ink-soft hover:border-gold hover:text-gold"
           }`}
         >
-          All <span className="tnum opacity-70">{total.toLocaleString("en-US")}</span>
+          All <span className="tnum opacity-80">{total.toLocaleString("en-US")}</span>
         </button>
-        {categories.map(([cat, count]) => (
+        {(showAllCategories ? categories : categories.slice(0, 8)).map(([cat, count]) => (
           <button
             key={cat}
             type="button"
@@ -258,9 +259,18 @@ export function IdeaExplorer({
               className="h-1.5 w-1.5 rounded-full"
               style={{ background: active === cat ? "#fff" : categoryColor(cat) }}
             />
-            {cat} <span className="tnum opacity-70">{count.toLocaleString("en-US")}</span>
+            {cat} <span className="tnum opacity-80">{count.toLocaleString("en-US")}</span>
           </button>
         ))}
+        {categories.length > 8 ? (
+          <button
+            type="button"
+            onClick={() => setShowAllCategories((v) => !v)}
+            className="rounded-full border border-dashed border-rule bg-background px-3 py-1.5 text-[12px] font-semibold text-ink-soft transition hover:border-gold hover:text-gold"
+          >
+            {showAllCategories ? "Show fewer desks" : `+${categories.length - 8} more desks`}
+          </button>
+        ) : null}
       </div>
 
       {message ? (

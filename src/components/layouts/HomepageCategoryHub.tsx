@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { AlsoOn } from "@/components/layouts/LayoutBits";
 import { PostedDate } from "@/components/PostedDate";
 import { SmartImage } from "@/components/SmartImage";
+import { categoryTextColor } from "@/lib/categories";
 import type { PortalCardData } from "@/lib/rights";
 import { storyPath } from "@/lib/storySlug";
 import { categorySlug } from "@/lib/themes";
@@ -143,7 +144,7 @@ export function HomepageCategoryHub({
               }`}
             >
               {p.label}{" "}
-              <span className="tnum opacity-65">({p.deskCount})</span>
+              <span className="tnum opacity-90">({p.deskCount})</span>
             </button>
           ))}
         </div>
@@ -163,7 +164,7 @@ export function HomepageCategoryHub({
                 <button
                   type="button"
                   onClick={() => jumpToDesk(s.id)}
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1 font-medium text-ink transition hover:text-gold-ink"
+                  className="inline-flex min-h-[28px] items-center gap-1.5 px-2.5 py-1.5 font-medium text-ink transition hover:text-gold-ink"
                 >
                   <span
                     aria-hidden
@@ -176,7 +177,8 @@ export function HomepageCategoryHub({
                 <Link
                   href={`/category/${categorySlug(s.id as NewsCategory)}`}
                   title={`Open full ${s.label} desk`}
-                  className="border-l border-rule px-1.5 py-1 text-[10px] text-muted transition hover:bg-gold/15 hover:text-gold-ink"
+                  aria-label={`Open full ${s.label} desk`}
+                  className="inline-flex min-h-[28px] min-w-[28px] items-center justify-center border-l border-rule px-2 py-1.5 text-[11px] text-muted transition hover:bg-gold/15 hover:text-gold-ink"
                 >
                   ↗
                 </Link>
@@ -210,8 +212,13 @@ export function HomepageCategoryHub({
                       style={{ background: section.color }}
                     />
                     <h3
-                      className="text-[11.5px] font-bold uppercase tracking-[0.2em]"
-                      style={{ color: section.color }}
+                      className="cat-ink text-[11.5px] font-bold uppercase tracking-[0.2em]"
+                      style={
+                        {
+                          "--cat-light": categoryTextColor(section.id as NewsCategory, "light"),
+                          "--cat-dark": categoryTextColor(section.id as NewsCategory, "dark"),
+                        } as React.CSSProperties
+                      }
                     >
                       {section.label}
                     </h3>
@@ -249,7 +256,7 @@ export function HomepageCategoryHub({
                       >
                         <span
                           className="text-[9px] font-semibold uppercase tracking-[0.18em]"
-                          style={{ color: section.color }}
+                          style={{ color: categoryTextColor(section.id as NewsCategory, "dark") }}
                         >
                           {leadSource}
                         </span>

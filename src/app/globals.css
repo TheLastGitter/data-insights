@@ -789,6 +789,10 @@ html.dark .grain::after { mix-blend-mode: screen; }
 /* Safe-area helper for the mobile app tab bar */
 .pb-safe { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 0.25rem); }
 
+/* Theme-aware WCAG AA category accent inks */
+.cat-ink { color: var(--cat-light); }
+html.dark .cat-ink { color: var(--cat-dark); }
+
 ::-webkit-scrollbar { width: 9px; height: 9px; }
 ::-webkit-scrollbar-track { background: var(--scroll-track); }
 ::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 6px; }

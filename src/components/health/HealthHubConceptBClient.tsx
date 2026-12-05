@@ -1,21 +1,16 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useCallback, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
   HEALTH_SECTIONS,
   HEALTH_SUBTOPICS,
   HEALTH_WINGS,
   QUICK_SYMPTOM_CHIPS,
-  inferSubTopicForEntry,
   sectionMetaFor,
 } from "@/lib/health/taxonomy";
-import {
-  computeTruthScorecard,
-  searchHealthDictionary,
-} from "@/lib/health/search";
+import { searchHubGuides, type HubGuide, type HubSearchHit } from "@/lib/health/hubSearch";
 import type {
-  HealthAtlasEntry,
   HealthSectionId,
   HealthSubTopicId,
   HealthWing,
@@ -154,7 +149,7 @@ const ANATOMICAL_ZONE_PINS: readonly AnatomicalZonePin[] = [
   },
 ];
 
-function compactDossierTitle(entry: HealthAtlasEntry): string {
+function compactDossierTitle(entry: HubGuide): string {
   switch (entry.slug) {
     case "lone-star-tick-alpha-gal-heartland-guide":
       return "Lone Star Tick & Alpha-Gal";
@@ -180,7 +175,12 @@ function compactDossierTitle(entry: HealthAtlasEntry): string {
 }
 
 export function HealthHubConceptBClient({
-  entries,
+  initialPageHits,
+  initialRightRail,
+  totalCount,
+  totalMatched,
+  wingCounts,
+  initialSubTopicCounts,
   auditClips,
   totalRefs,
   initialSection = "all",
@@ -189,7 +189,12 @@ export function HealthHubConceptBClient({
   initialQuery = "",
   initialPage = 1,
 }: {
-  entries: HealthAtlasEntry[];
+  initialPageHits: HubSearchHit[];
+  initialRightRail: HubSearchHit[];
+  totalCount: number;
+  totalMatched: number;
+  wingCounts: Record<HealthWing, number>;
+  initialSubTopicCounts: Partial<Record<HealthSubTopicId, number>>;
   auditClips: HubAuditClip[];
   totalRefs: number;
   initialSection?: HealthSectionId | "all";
@@ -203,55 +208,97 @@ export function HealthHubConceptBClient({
   const [sectionId, setSectionId] = useState<HealthSectionId | "all">(initialSection);
   const [subTopic, setSubTopic] = useState<HealthSubTopicId | "all">(initialSubTopic);
   const [page, setPage] = useState(Math.max(1, initialPage));
+  const [allEntries, setAllEntries] = useState<HubGuide[] | null>(null);
+  const [loadingIndex, setLoadingIndex] = useState(false);
+  const fetchPromiseRef = useRef<Promise<void> | null>(null);
 
-  const hits = useMemo(
-    () => searchHealthDictionary(entries, query, { wing, sectionId, subTopic }),
-    [entries, query, wing, sectionId, subTopic],
-  );
+  const ensureIndexLoaded = useCallback(() => {
+    if (allEntries || fetchPromiseRef.current) return;
+    setLoadingIndex(true);
+    fetchPromiseRef.current = fetch("/api/health-atlas?view=hub")
+      .then((res) => (res.ok ? (res.json() as Promise<{ guides?: HubGuide[] }>) : null))
+      .then((data) => {
+        if (Array.isArray(data?.guides)) {
+          setAllEntries(data.guides);
+        }
+      })
+      .catch(() => {
+        fetchPromiseRef.current = null;
+      })
+      .finally(() => {
+        setLoadingIndex(false);
+      });
+  }, [allEntries]);
+
+  const matchesInitialState =
+    query === initialQuery &&
+    wing === initialWing &&
+    sectionId === initialSection &&
+    subTopic === initialSubTopic &&
+    page === Math.max(1, initialPage);
+
+  const clientHits = useMemo(() => {
+    if (!allEntries) return null;
+    return searchHubGuides(allEntries, query, { wing, sectionId, subTopic });
+  }, [allEntries, query, wing, sectionId, subTopic]);
 
   const subTopicCounts = useMemo(() => {
+    if (!allEntries) return initialSubTopicCounts;
     const counts: Partial<Record<HealthSubTopicId, number>> = {};
-    for (const e of entries) {
-      const st = inferSubTopicForEntry(e);
-      counts[st] = (counts[st] ?? 0) + 1;
+    for (const e of allEntries) {
+      counts[e.subTopic] = (counts[e.subTopic] ?? 0) + 1;
     }
     return counts;
-  }, [entries]);
+  }, [allEntries, initialSubTopicCounts]);
 
-  const totalPages = Math.max(1, Math.ceil(hits.length / GUIDES_PER_PAGE));
+  const resolvedTotalCount = allEntries ? allEntries.length : totalCount;
+  const resolvedWingCounts = useMemo(() => {
+    if (!allEntries) return wingCounts;
+    const c: Record<HealthWing, number> = { body: 0, mind: 0 };
+    for (const e of allEntries) c[e.wing] += 1;
+    return c;
+  }, [allEntries, wingCounts]);
+
+  const matchedCount = clientHits ? clientHits.length : matchesInitialState ? totalMatched : initialPageHits.length;
+  const totalPages = Math.max(1, Math.ceil(matchedCount / GUIDES_PER_PAGE));
   const safePage = Math.min(page, totalPages);
   const pagedHits = useMemo(() => {
-    const start = (safePage - 1) * GUIDES_PER_PAGE;
-    return hits.slice(start, start + GUIDES_PER_PAGE);
-  }, [hits, safePage]);
+    if (clientHits) {
+      const start = (safePage - 1) * GUIDES_PER_PAGE;
+      return clientHits.slice(start, start + GUIDES_PER_PAGE);
+    }
+    return initialPageHits;
+  }, [clientHits, safePage, initialPageHits]);
 
   // Featured right-hand triage stack: when unfiltered, highlight our 3 signature cross-wing dossiers
   // (Lone Star Tick, Rosemary vs Minoxidil, Hydroxyapatite vs Fluoride) so above-the-fold stays crisp.
   const isUnfiltered =
     !query.trim() && wing === "all" && sectionId === "all" && subTopic === "all";
   const rightRailHits = useMemo(() => {
-    if (!isUnfiltered) return hits.slice(0, 4);
+    if (!clientHits) return initialRightRail;
+    if (!isUnfiltered) return clientHits.slice(0, 4);
     const featuredSlugs = [
       "lone-star-tick-alpha-gal-heartland-guide",
       "rosemary-oil-vs-minoxidil-hair-regrowth-guide",
       "hydroxyapatite-vs-fluoride-toothpaste-remineralization",
     ];
-    const picked: typeof hits = [];
+    const picked: HubSearchHit[] = [];
     for (const slug of featuredSlugs) {
-      const h = hits.find((item) => item.entry.slug === slug);
+      const h = clientHits.find((item) => item.entry.slug === slug);
       if (h) picked.push(h);
     }
-    for (const h of hits) {
+    for (const h of clientHits) {
       if (picked.length >= 3) break;
       if (!picked.some((p) => p.entry.slug === h.entry.slug)) picked.push(h);
     }
     return picked;
-  }, [hits, isUnfiltered]);
+  }, [clientHits, initialRightRail, isUnfiltered]);
 
   const activePin = ANATOMICAL_ZONE_PINS.find((p) => p.sectionId === sectionId) ?? null;
   const activeSubMeta = HEALTH_SUBTOPICS.find((s) => s.id === subTopic) ?? null;
 
   const toggleZonePin = (pin: AnatomicalZonePin) => {
+    ensureIndexLoaded();
     setPage(1);
     setSubTopic("all");
     if (sectionId === pin.sectionId) {
@@ -264,6 +311,7 @@ export function HealthHubConceptBClient({
   };
 
   const resetAllFilters = () => {
+    ensureIndexLoaded();
     setQuery("");
     setWing("all");
     setSectionId("all");
@@ -307,11 +355,13 @@ export function HealthHubConceptBClient({
             <input
               type="search"
               value={query}
+              onFocus={ensureIndexLoaded}
               onChange={(e) => {
+                ensureIndexLoaded();
                 setQuery(e.target.value);
                 setPage(1);
               }}
-              placeholder="Tap a body or mind zone — or type symptoms..."
+              placeholder="Search symptoms or claims…"
               aria-label="Tap a body or mind zone or type symptoms, bites, viral claims, or leadership topics"
               className="w-full rounded-full border-2 border-[#18181B] bg-white py-2 pl-9 pr-16 text-xs font-medium text-[#121212] placeholder:text-[#71717A] shadow-[2px_2px_0px_#18181B] focus:outline-none focus:ring-2 focus:ring-[#2563EB] sm:text-sm"
             />
@@ -349,6 +399,8 @@ export function HealthHubConceptBClient({
                 src="/health-atlas/hub-body-mind-map.jpg"
                 alt="Interactive luminous dual human torso and sagittal brain anatomical map for selecting body symptom zones and mind or leadership performance zones"
                 loading="eager"
+                fetchPriority="high"
+                decoding="sync"
                 className="h-full w-full object-cover select-none"
               />
 
@@ -359,7 +411,7 @@ export function HealthHubConceptBClient({
               />
 
               {/* Stage Top Headers matching Hub Concept B */}
-              <div className="pointer-events-none absolute inset-x-0 top-2.5 flex items-center justify-between px-4 sm:top-3.5 sm:px-6">
+              <div className="pointer-events-none absolute inset-x-0 top-2.5 hidden items-center justify-between px-4 sm:top-3.5 sm:flex sm:px-6">
                 <div className="w-1/2 text-center">
                   <span className="font-serif-display text-[11px] font-black uppercase tracking-[0.18em] text-[#38BDF8] drop-shadow-[0_1px_8px_rgba(56,189,248,0.45)] sm:text-sm md:text-base">
                     BODY ZONES
@@ -437,12 +489,17 @@ export function HealthHubConceptBClient({
               {/* Subtle bottom status indicator inside map */}
               <div className="pointer-events-none absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-[10px] font-bold uppercase tracking-[0.14em] text-white/75">
                 <span className="rounded-full bg-[#040D1B]/80 px-2.5 py-0.5 backdrop-blur-xs">
-                  {activePin
-                    ? `Active Zone: ${activePin.label}`
-                    : "Click any pin to explore Body or Mind"}
+                  {activePin ? (
+                    `Active Zone: ${activePin.label}`
+                  ) : (
+                    <>
+                      <span className="sm:hidden">Choose a zone below</span>
+                      <span className="hidden sm:inline">Click any pin to explore Body or Mind</span>
+                    </>
+                  )}
                 </span>
                 <span className="hidden rounded-full bg-[#040D1B]/80 px-2.5 py-0.5 backdrop-blur-xs md:inline">
-                  {entries.length} Visual Guides
+                  {resolvedTotalCount} Visual Guides
                 </span>
               </div>
             </div>
@@ -479,16 +536,17 @@ export function HealthHubConceptBClient({
                       : "bg-white text-[#121212] hover:bg-[#F3F2EC]"
                   }`}
                 >
-                  All 8 Zones ({entries.length})
+                  All 8 Zones ({resolvedTotalCount})
                 </button>
                 {HEALTH_WINGS.map((w) => {
-                  const count = entries.filter((e) => e.wing === w.id).length;
+                  const count = resolvedWingCounts[w.id];
                   const active = wing === w.id && sectionId === "all";
                   return (
                     <button
                       key={w.id}
                       type="button"
                       onClick={() => {
+                        ensureIndexLoaded();
                         setWing(w.id);
                         setSectionId("all");
                         setSubTopic("all");
@@ -527,12 +585,15 @@ export function HealthHubConceptBClient({
             <div>
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h1 className="font-serif-display text-xl font-black uppercase tracking-tight text-[#121212] sm:text-2xl">
-                  MATCHED EVIDENCE DOSSIERS
+                  HEALTH &amp; MIND EVIDENCE ATLAS
                 </h1>
                 <span className="tnum rounded-full border-[1.5px] border-[#18181B] bg-[#F3F2EC] px-2.5 py-0.5 text-[10.5px] font-black uppercase tracking-[0.08em] text-[#121212]">
-                  {hits.length} {hits.length === 1 ? "Match" : "Matches"}
+                  {loadingIndex && !clientHits ? "Filtering…" : `${matchedCount} ${matchedCount === 1 ? "Match" : "Matches"}`}
                 </span>
               </div>
+              <p className="mt-0.5 text-[11px] font-bold uppercase tracking-[0.14em] text-[#52525B]">
+                Matched evidence dossiers
+              </p>
 
               {activePin || query.trim() ? (
                 <p className="mt-1 text-xs font-semibold text-[#52525B]">
@@ -565,15 +626,15 @@ export function HealthHubConceptBClient({
                     onClick={resetAllFilters}
                     className="mt-3 rounded-full border-2 border-[#18181B] bg-[#121212] px-4 py-1.5 text-xs font-extrabold uppercase text-white hover:bg-[#E11D48]"
                   >
-                    Show All {entries.length} Dossiers
+                    Show All {resolvedTotalCount} Dossiers
                   </button>
                 </div>
               ) : (
                 <div className="mt-3 space-y-3">
                   {rightRailHits.map(({ entry, matchedTerms }) => {
-                    const sc = computeTruthScorecard(entry.viralAudit.claims);
+                    const sc = entry.verdicts;
                     const sec = sectionMetaFor(entry.sectionId);
-                    const thumbSrc = entry.heroImageUrl ?? entry.visualGallery[0]?.url;
+                    const thumbSrc = entry.hero;
                     const secondBadgeCount =
                       sc.mythsAndUnproven > 0 ? sc.mythsAndUnproven : sc.overhyped;
                     const secondBadgeLabel =
@@ -594,7 +655,7 @@ export function HealthHubConceptBClient({
                             // eslint-disable-next-line @next/next/no-img-element
                             <img
                               src={thumbSrc}
-                              alt={entry.heroImageAlt ?? entry.title}
+                              alt={entry.heroAlt}
                               loading="eager"
                               className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                             />
@@ -638,7 +699,7 @@ export function HealthHubConceptBClient({
                 href="#all-evidence-dossiers"
                 className="text-xs font-black uppercase tracking-[0.12em] text-[#121212] underline decoration-[#E11D48] decoration-2 underline-offset-4 hover:text-[#E11D48]"
               >
-                Browse All {hits.length} Illustrated Dossiers ↓
+                Browse All {matchedCount} Illustrated Dossiers ↓
               </a>
               <span className="text-[11px] font-semibold text-[#52525B]">
                 Updated Daily
@@ -731,6 +792,7 @@ export function HealthHubConceptBClient({
                     key={sec.id}
                     type="button"
                     onClick={() => {
+                      ensureIndexLoaded();
                       setPage(1);
                       setSubTopic("all");
                       if (active) {
@@ -765,6 +827,7 @@ export function HealthHubConceptBClient({
             <button
               type="button"
               onClick={() => {
+                ensureIndexLoaded();
                 setSubTopic("all");
                 setSectionId("all");
                 setWing("all");
@@ -776,7 +839,7 @@ export function HealthHubConceptBClient({
                   : "border-[#D4D4D8] bg-[#FCFCFA] text-[#121212] hover:border-[#18181B]"
               }`}
             >
-              All ({entries.length})
+              All ({resolvedTotalCount})
             </button>
             {HEALTH_SUBTOPICS.map((st) => {
               const count = subTopicCounts[st.id] ?? 0;
@@ -786,6 +849,7 @@ export function HealthHubConceptBClient({
                   key={st.id}
                   type="button"
                   onClick={() => {
+                    ensureIndexLoaded();
                     setPage(1);
                     if (active) {
                       setSubTopic("all");
@@ -821,6 +885,7 @@ export function HealthHubConceptBClient({
                 key={chip.label}
                 type="button"
                 onClick={() => {
+                  ensureIndexLoaded();
                   setQuery(chip.query);
                   setWing("all");
                   setSectionId("all");
@@ -834,7 +899,7 @@ export function HealthHubConceptBClient({
             ))}
           </div>
 
-          {hits.length === 0 ? (
+          {matchedCount === 0 ? (
             <div className="rounded-xl border-2 border-[#18181B] bg-white p-8 text-center shadow-[4px_4px_0px_#18181B]">
               <p className="font-serif-display text-xl font-black text-[#121212]">
                 No matching dossiers for &ldquo;{query.trim()}&rdquo;
@@ -844,7 +909,7 @@ export function HealthHubConceptBClient({
                 onClick={resetAllFilters}
                 className="mt-4 rounded-full border-2 border-[#18181B] bg-[#121212] px-5 py-2 text-xs font-extrabold uppercase text-white hover:bg-[#E11D48]"
               >
-                Reset &amp; Show All {entries.length} Dossiers
+                Reset &amp; Show All {resolvedTotalCount} Dossiers
               </button>
             </div>
           ) : (
@@ -852,11 +917,9 @@ export function HealthHubConceptBClient({
             <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {pagedHits.map(({ entry, matchedTerms }) => {
                 const sec = sectionMetaFor(entry.sectionId);
-                const coverSrc = entry.heroImageUrl ?? entry.visualGallery[0]?.url;
-                const coverAlt = entry.heroImageAlt ?? entry.visualGallery[0]?.alt ?? entry.title;
-                const sc = computeTruthScorecard(entry.viralAudit.claims);
-                const moreLikely = entry.likelihoodMatrix.bands[0];
-                const urgent = entry.likelihoodMatrix.bands[2];
+                const coverSrc = entry.hero;
+                const coverAlt = entry.heroAlt;
+                const sc = entry.verdicts;
 
                 return (
                   <article
@@ -883,7 +946,7 @@ export function HealthHubConceptBClient({
                         </span>
                       </div>
                       <span className="absolute bottom-2.5 right-2.5 rounded-full border-[1.5px] border-[#18181B] bg-[#121212]/90 px-2.5 py-0.5 text-[10px] font-extrabold text-white">
-                        {entry.heroScaleBadge || `${entry.readMinutes} min read`}
+                        {entry.badge}
                       </span>
                     </Link>
 
@@ -897,7 +960,7 @@ export function HealthHubConceptBClient({
 
                       <h3 className="mt-1.5 font-serif-display text-lg font-black leading-snug text-[#121212] group-hover:text-[#E11D48]">
                         <Link href={`/health/${entry.slug}`}>
-                          {entry.consumerHeadline || entry.title}
+                          {entry.headline}
                         </Link>
                       </h3>
 
@@ -911,14 +974,14 @@ export function HealthHubConceptBClient({
                           <span className="mt-0.5 shrink-0 font-black text-[#10B981]">●</span>
                           <span className="line-clamp-1 text-[#27272A]">
                             <strong className="text-[#121212]">More likely:</strong>{" "}
-                            {moreLikely.label.replace(/^More Likely\s*·\s*/i, "")}
+                            {entry.moreLikely}
                           </span>
                         </div>
                         <div className="flex items-start gap-1.5">
                           <span className="mt-0.5 shrink-0 font-black text-[#E11D48]">▲</span>
                           <span className="line-clamp-1 text-[#52525B]">
                             <strong className="text-[#BE123C]">Red flag:</strong>{" "}
-                            {urgent.triggersAndClues[0]}
+                            {entry.redFlag}
                           </span>
                         </div>
                       </div>
@@ -947,7 +1010,7 @@ export function HealthHubConceptBClient({
 
                       <div className="mt-auto flex items-center justify-between border-t border-[#E4E4E7] pt-3.5 text-xs">
                         <span className="text-[11px] font-semibold text-[#52525B]">
-                          {entry.references.length} citations · {entry.visualGallery.length + 2}{" "}
+                          {entry.refs} citations · {entry.visuals + 2}{" "}
                           visuals
                         </span>
                         <Link
@@ -969,7 +1032,7 @@ export function HealthHubConceptBClient({
               >
                 <span className="tnum text-xs font-bold text-[#52525B]">
                   Showing {(safePage - 1) * GUIDES_PER_PAGE + 1}–
-                  {Math.min(safePage * GUIDES_PER_PAGE, hits.length)} of {hits.length} guides · Page{" "}
+                  {Math.min(safePage * GUIDES_PER_PAGE, matchedCount)} of {matchedCount} guides · Page{" "}
                   <strong className="text-[#121212]">{safePage}</strong> of {totalPages}
                 </span>
                 <div className="flex flex-wrap items-center gap-1.5">
@@ -978,6 +1041,7 @@ export function HealthHubConceptBClient({
                       href={buildPageHref(safePage - 1)}
                       onClick={(e) => {
                         e.preventDefault();
+                        ensureIndexLoaded();
                         setPage(safePage - 1);
                       }}
                       className="rounded-lg border-[1.5px] border-[#18181B] bg-[#FCFCFA] px-3 py-1.5 text-xs font-black text-[#121212] hover:bg-[#121212] hover:text-white"
@@ -991,6 +1055,7 @@ export function HealthHubConceptBClient({
                       href={buildPageHref(p)}
                       onClick={(e) => {
                         e.preventDefault();
+                        ensureIndexLoaded();
                         setPage(p);
                       }}
                       aria-current={p === safePage ? "page" : undefined}
@@ -1008,6 +1073,7 @@ export function HealthHubConceptBClient({
                       href={buildPageHref(safePage + 1)}
                       onClick={(e) => {
                         e.preventDefault();
+                        ensureIndexLoaded();
                         setPage(safePage + 1);
                       }}
                       className="rounded-lg border-[1.5px] border-[#18181B] bg-[#FCFCFA] px-3 py-1.5 text-xs font-black text-[#121212] hover:bg-[#121212] hover:text-white"

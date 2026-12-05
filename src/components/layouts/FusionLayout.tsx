@@ -6,6 +6,7 @@ import { SmartImage } from "@/components/SmartImage";
 import { PostedDate } from "@/components/PostedDate";
 import { StorySlider } from "@/components/layouts/StorySlider";
 import { HomepageCategoryHub } from "@/components/layouts/HomepageCategoryHub";
+import { categoryTextColor } from "@/lib/categories";
 import { HOMEPAGE_DOMAIN_PILLARS, type LayoutExampleData } from "@/lib/layoutExamples";
 import type { PortalCardData } from "@/lib/rights";
 import { absUrl } from "@/lib/siteUrl";
@@ -83,36 +84,17 @@ export function FusionLayout({ data }: { data: LayoutExampleData }) {
               >
                 Today&apos;s Report →
               </Link>
-              <Link
-                href="/analytics"
-                className="inline-flex items-center gap-1 rounded-sm border border-gold/45 bg-gold/10 px-3 py-1.5 text-[11px] font-semibold text-gold-ink transition hover:bg-gold/20"
-              >
-                Analytics &amp; Flows
-              </Link>
-              <Link
-                href="/creators"
-                className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-3 py-1.5 text-[11px] font-semibold text-ink-soft transition hover:border-gold hover:text-gold-ink"
-              >
-                Creator Studio
-              </Link>
-              <Link
-                href="/categories"
-                className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-3 py-1.5 text-[11px] font-semibold text-ink-soft transition hover:border-gold hover:text-gold-ink"
-              >
-                All Categories
-              </Link>
-              <Link
-                href="/health"
-                className="inline-flex items-center gap-1 rounded-sm border border-rule bg-surface px-3 py-1.5 text-[11px] font-semibold text-ink-soft transition hover:border-gold hover:text-gold-ink"
-              >
-                Health &amp; Mind
-              </Link>
             </div>
           </div>
 
           <h1 className="font-serif-display text-4xl font-semibold tracking-tight text-ink sm:text-6xl">
             Navigators<span className="text-gold">.</span>Insights
+            <span className="sr-only"> — daily global news, markets, health and builder briefings</span>
           </h1>
+          <p className="max-w-2xl text-center text-[13.5px] leading-6 text-ink-soft">
+            Daily briefings on AI, markets, security, science and health, cross-checked across sources
+            and ranked by impact.
+          </p>
         </div>
 
         <div className="mx-auto max-w-7xl border-t border-rule px-5 sm:px-8">
@@ -126,21 +108,6 @@ export function FusionLayout({ data }: { data: LayoutExampleData }) {
             <a href="#fs-desks" className="whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.2em] text-gold-ink transition hover:text-ink">
               Domain Desks ({visibleSections.length})
             </a>
-            <Link href="/categories" className="whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.2em] text-ink-soft transition hover:text-gold-ink">
-              All Categories
-            </Link>
-            <Link href="/trends" className="whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.2em] text-ink-soft transition hover:text-gold-ink">
-              Live Trends
-            </Link>
-            <Link href="/analytics" className="whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.2em] text-ink-soft transition hover:text-gold-ink">
-              Money Flows
-            </Link>
-            <Link href="/ideas" className="whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.2em] text-ink-soft transition hover:text-gold-ink">
-              Idea Engine
-            </Link>
-            <Link href="/creators" className="whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.2em] text-ink-soft transition hover:text-gold-ink">
-              Creator Studio
-            </Link>
             {wall.length > 0 ? (
               <a href="#fs-wall" className="whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.2em] text-ink-soft transition hover:text-gold-ink">
                 Picture Wall
@@ -273,7 +240,7 @@ export function FusionLayout({ data }: { data: LayoutExampleData }) {
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-5 py-10 sm:flex-row sm:items-center sm:px-8">
           <div>
             <div className="font-serif-display text-2xl">Your next good question is waiting.</div>
-            <p className="mt-1 text-sm text-white/55">
+            <p className="mt-1 text-sm text-white/75">
               {totals.stories.toLocaleString("en-US")} archived stories · {totals.desks} active desks · Multiple verified sources
             </p>
           </div>
@@ -317,13 +284,16 @@ function WallTile({
             className="flex h-full w-full flex-col justify-between p-5"
             style={{ background: `linear-gradient(150deg, ${accent}2e, #131f3a)` }}
           >
-            <span className="text-[10px] font-semibold uppercase tracking-[0.2em]" style={{ color: accent }}>
+            <span
+              className="text-[10px] font-semibold uppercase tracking-[0.2em]"
+              style={{ color: cat ? categoryTextColor(cat, "dark") : "#f2cc7e" }}
+            >
               {card.categories?.[0] ?? "News"}
             </span>
             <span className="font-serif-display text-lg font-semibold leading-snug text-white/90 line-clamp-4">
               {card.title}
             </span>
-            <span className="text-[10px] uppercase tracking-wider text-white/40">{src}</span>
+            <span className="text-[10px] uppercase tracking-wider text-white/70">{src}</span>
           </span>
         )}
       </Link>

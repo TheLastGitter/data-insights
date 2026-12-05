@@ -142,6 +142,8 @@ export function ReactionsBar({
 
   return (
     <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Story engagement">
+      {/* A tiny count reads as "nobody is here"; show the badge only once it is meaningful. */}
+      {views.total >= 25 ? (
       <span
         data-testid="story-views-badge"
         title={`Total views: ${views.total.toLocaleString("en-US")} (includes readers, search crawlers, and AI agents)`}
@@ -163,8 +165,8 @@ export function ReactionsBar({
         </svg>
         <span className="tnum font-bold">{views.total.toLocaleString("en-US")}</span>
         <span>{views.total === 1 ? "View" : "Views"}</span>
-        <span className="text-[10.5px] opacity-75">· includes crawlers</span>
       </span>
+      ) : null}
 
       {REACTIONS.map(({ type, icon, label, activeClass }) => {
         const active = !!mine[type];

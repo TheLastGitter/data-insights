@@ -4,7 +4,6 @@ import type {
   HealthSectionId,
   HealthSubTopicId,
   HealthWing,
-  LikelihoodBand,
 } from "./types";
 
 export interface TruthScorecardCounts {
@@ -32,90 +31,6 @@ export interface HealthSearchHit {
   entry: HealthAtlasEntry;
   score: number;
   matchedTerms: string[];
-}
-
-/**
- * Slim projection passed from `/health` Server Component into `<HealthHubConceptBClient />`.
- * Strips long-form body prose, protocols, video arrays, and full reference metadata while
- * preserving every card display field, badge count, and symptom/claim search signal.
- */
-export function toHealthHubClientEntry(entry: HealthAtlasEntry): HealthAtlasEntry {
-  const slimBands = entry.likelihoodMatrix.bands.map((b) => ({
-    tier: b.tier,
-    label: b.label,
-    probabilityNote: b.probabilityNote,
-    triggersAndClues: b.triggersAndClues.slice(0, 2),
-    explanation: "",
-  })) as [LikelihoodBand, LikelihoodBand, LikelihoodBand];
-
-  const slimGallery = entry.visualGallery.map((asset, idx) =>
-    idx === 0 && !entry.heroImageUrl
-      ? {
-          url: asset.url,
-          alt: asset.alt,
-          caption: "",
-          credit: "",
-          sourceUrl: "",
-        }
-      : {
-          url: "",
-          alt: "",
-          caption: "",
-          credit: "",
-          sourceUrl: "",
-        },
-  );
-
-  const slimReferences = entry.references.map(() => ({
-    title: "",
-    publisher: "",
-    year: "",
-    url: "",
-    takeaway: "",
-  }));
-
-  return {
-    slug: entry.slug,
-    title: entry.title,
-    subtitle: entry.subtitle,
-    sectionId: entry.sectionId,
-    subTopic: entry.subTopic,
-    wing: entry.wing,
-    updatedAt: entry.updatedAt,
-    readMinutes: entry.readMinutes,
-    trendingBadge: entry.trendingBadge,
-    origin: entry.origin,
-    consumerHeadline: entry.consumerHeadline,
-    heroScaleBadge: entry.heroScaleBadge,
-    heroImageUrl: entry.heroImageUrl,
-    heroImageAlt: entry.heroImageAlt,
-    symptomKeywords: entry.symptomKeywords,
-    ourUnderstanding: [],
-    svgDiagramKind: entry.svgDiagramKind,
-    visualGallery: slimGallery,
-    viralAudit: {
-      vlogsAndShortsReviewed: entry.viralAudit.vlogsAndShortsReviewed,
-      viralHookPattern: "",
-      criticalVerdictSummary: "",
-      claims: entry.viralAudit.claims.map((c) => ({
-        claim: c.claim,
-        verdict: c.verdict,
-        critique: "",
-        evidenceStrength: c.evidenceStrength,
-      })),
-      sampledVideos: [],
-    },
-    likelihoodMatrix: {
-      questionPrompt: "",
-      bands: slimBands,
-    },
-    protocols: {
-      preventionAndRemediation: [],
-      whatToAvoid: [],
-      consultDoctorWhen: [],
-    },
-    references: slimReferences,
-  };
 }
 
 /**

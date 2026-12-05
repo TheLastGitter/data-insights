@@ -60,6 +60,70 @@ export function categoryColor(id: NewsCategory): string {
 }
 
 /**
+ * WCAG AA (>=4.5:1) accessible text colors for category chips on light or dark
+ * surfaces. Saturated badge hexes like yellow (#eab308) or rose (#f43f5e) work
+ * as dots/fills, while text needs darkened inks on light cards and pastel tints
+ * on dark navy cards.
+ */
+const CATEGORY_TEXT_LIGHT: Partial<Record<NewsCategory, string>> = {
+  "Top News": "#7c5812",
+  "Web3 & Crypto": "#854d0e",
+  "Business Opportunities": "#9a5204",
+  "Startups & Products": "#15803d",
+  "Consumer Tech": "#be123c",
+  "Robotics & Makers": "#c2410c",
+  "Climate & Energy": "#0f766e",
+  "Data & Analytics": "#0369a1",
+  "Jobs & Careers": "#047857",
+  Space: "#0e7490",
+  Research: "#475569",
+  Other: "#475569",
+};
+
+const CATEGORY_TEXT_DARK: Partial<Record<NewsCategory, string>> = {
+  "Top News": "#f2cc7e",
+  AI: "#c4b5fd",
+  "Software & Dev": "#a5b4fc",
+  "Robotics & Makers": "#fdba74",
+  Gaming: "#93c5fd",
+  Cybersecurity: "#fca5a5",
+  "Web3 & Crypto": "#fde047",
+  "Business & Finance": "#fcd34d",
+  "Stocks & Markets": "#5eead4",
+  "Commodities & Trade": "#fdba74",
+  "Data & Analytics": "#7dd3fc",
+  "Jobs & Careers": "#6ee7b7",
+  "Business Opportunities": "#fcd34d",
+  "Demographics & Migration": "#fdba74",
+  "Motivation & Mindset": "#f9a8d4",
+  "Religion & Culture": "#c4b5fd",
+  "Cosmos & Discoveries": "#93c5fd",
+  "Fraud & User Safety": "#fca5a5",
+  "Insurance & Industries": "#5eead4",
+  "Startups & Products": "#86efac",
+  "Consumer Tech": "#fda4af",
+  Politics: "#fda4af",
+  "US Domestic": "#5eead4",
+  "State Domestic": "#6ee7b7",
+  International: "#bfdbfe",
+  "Biotech & Health": "#f9a8d4",
+  "Climate & Energy": "#5eead4",
+  Space: "#67e8f9",
+  Research: "#cbd5e1",
+  Other: "#cbd5e1",
+};
+
+export function categoryTextColor(
+  id: NewsCategory,
+  surface: "light" | "dark" = "light",
+): string {
+  if (surface === "dark") {
+    return CATEGORY_TEXT_DARK[id] ?? "#e2e8f0";
+  }
+  return CATEGORY_TEXT_LIGHT[id] ?? CATEGORY_COLOR[id] ?? "#475569";
+}
+
+/**
  * Order defines primary-category priority (excluding the computed Top News):
  * specific sections first, broad geo sections later, AI before International
  * so AI stories stay in AI even with a geo angle.
@@ -185,7 +249,8 @@ const LEX: { category: NewsCategory; keywords: string[] }[] = [
   {
     category: "Demographics & Migration",
     keywords: [
-      "immigra", "migration", "migrant", "visa ", "visas", "h-1b",
+      "immigra", "migration", "migrant", "work visa", "student visa", "tourist visa",
+      "visa ban", "visa waiver", "visa backlog", "visa application", "visas", "h-1b",
       "green card", "asylum", "citizenship", "ircc", "refugee",
       "population", "fertility", "birth rate", "aging population",
       "demographic", "census", "urbanization", "human dynamics",

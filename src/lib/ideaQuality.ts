@@ -600,11 +600,13 @@ function storyGroundingOverlap(storyTitle: string, ideaText: string): number {
  * build feasibility, novelty, validation rigor, and freshness.
  */
 export function ideaConvictionScore(idea: GeneratedIdea, now = Date.now()): number {
+  // Calibrated so theoretical max is 99 (rare) and strong LLM briefs spread cleanly
+  // across 76–95 rather than saturating at 99.
   const base =
-    idea.marketSignal * 0.35 + idea.feasibility * 0.25 + idea.novelty * 0.2;
+    idea.marketSignal * 0.33 + idea.feasibility * 0.24 + idea.novelty * 0.19;
   const isLlm =
     idea.model !== "deterministic" && !/^productize\s*:/i.test(idea.title);
-  const llmBonus = isLlm ? 15 : 0;
+  const llmBonus = isLlm ? 11 : 0;
   const depthBonus =
     (idea.whyItCanSucceed?.trim().length ?? 0) >= 40 &&
     (idea.incumbentGap?.trim().length ?? 0) >= 30
@@ -629,7 +631,7 @@ export function ideaConvictionScore(idea: GeneratedIdea, now = Date.now()): numb
   const genericPenalty = GENERIC_WRAPPER_RE.test(`${idea.title} ${idea.description}`) ? -6 : 0;
 
   const ageMs = Math.max(0, now - (idea.generatedAt || 0));
-  const freshnessBonus = 5 * Math.max(0, 1 - ageMs / (7 * 86_400_000));
+  const freshnessBonus = 4 * Math.max(0, 1 - ageMs / (7 * 86_400_000));
   return Math.max(
     1,
     Math.min(

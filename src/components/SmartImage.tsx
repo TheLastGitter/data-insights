@@ -9,12 +9,12 @@ function monogramOf(label: string): string {
   return (label[0] ?? "?").toUpperCase();
 }
 
-function proxiedSrc(src?: string): string | undefined {
+function proxiedSrc(src?: string, width?: number): string | undefined {
   // Same-origin assets (generated portraits under /api/…) need no proxy.
   if (src?.startsWith("/") && !src.startsWith("//")) return src;
   const url = normalizeImageUrl(src);
   if (!url) return undefined;
-  return `/api/img?u=${encodeURIComponent(url)}`;
+  return `/api/img?u=${encodeURIComponent(url)}${width ? `&w=${width}` : ""}`;
 }
 
 /**
@@ -28,14 +28,20 @@ export function SmartImage({
   className,
   fallbackLabel,
   fallbackAccent = "#394f7d",
+  priority = false,
+  width = 640,
 }: {
   src?: string;
   alt: string;
   className: string;
   fallbackLabel: string;
   fallbackAccent?: string;
+  /** Above-the-fold hero image: load eagerly, at high priority, and visible before hydration. */
+  priority?: boolean;
+  /** Approximate rendered width in CSS px; lets the proxy fetch a right-sized variant. */
+  width?: number;
 }) {
-  const rawDisplay = proxiedSrc(src);
+  const rawDisplay = proxiedSrc(src, width);
   const display = rawDisplay && rawDisplay.trim().length > 0 ? rawDisplay : undefined;
   const [status, setStatus] = useState<{ src?: string; loaded: boolean; failed: boolean }>({
     loaded: false,
@@ -43,7 +49,7 @@ export function SmartImage({
   });
   const loaded = Boolean(display) && status.src === display && status.loaded;
   const failed = Boolean(display) && status.src === display && status.failed;
-  const showFallback = !display || failed || !loaded;
+  const showFallback = !display || failed || (!loaded && !priority);
   const plateHeadline = alt.trim().length > 8 ? alt.trim() : null;
 
   const syncFromImg = (el: HTMLImageElement | null) => {
@@ -130,9 +136,11 @@ export function SmartImage({
         <img
           key={display}
           src={display}
-          alt={loaded ? alt : ""}
-          className={`absolute inset-0 h-full w-full object-cover ${loaded ? "opacity-100" : "opacity-0"}`}
-          loading="lazy"
+          alt={loaded || priority ? alt : ""}
+          className={`absolute inset-0 h-full w-full object-cover ${loaded || priority ? "opacity-100" : "opacity-0"}`}
+          loading={priority ? "eager" : "lazy"}
+          fetchPriority={priority ? "high" : undefined}
+          decoding="async"
           ref={syncFromImg}
           onLoad={() =>
             setStatus((prev) =>

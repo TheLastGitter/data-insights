@@ -23,7 +23,6 @@ import type {
 export {
   computeTruthScorecard,
   searchHealthDictionary,
-  toHealthHubClientEntry,
   type HealthSearchHit,
   type TruthScorecardCounts,
 } from "../search";

@@ -129,7 +129,6 @@ function MoreNavDropdown({ showInspiration }: { showInspiration: boolean }) {
   }, []);
 
   const items = [
-    { href: "/health", label: "Health & Mind Atlas", desc: "Symptoms, clinical evidence & performance" },
     { href: "/search", label: "Search Stories", desc: "Search across every desk & topic" },
     { href: "/weekly", label: "Weekly Digest", desc: "7-day executive summary" },
     { href: "/history", label: "Full Archive", desc: "Past daily editions & stories" },

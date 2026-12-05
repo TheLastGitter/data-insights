@@ -31,7 +31,7 @@ export const metadata: Metadata = buildPageMetadata({
  * to read the first screen. The header counts still describe the whole archive;
  * the board loads the rest on request (see IdeaExplorer).
  */
-const FIRST_PAGE = 24;
+const FIRST_PAGE = 12;
 
 export default async function IdeasPage() {
   try {
@@ -184,15 +184,15 @@ export default async function IdeasPage() {
 
 function StatCard({ label, value, sub, meter }: { label: string; value: string; sub?: string; meter?: number }) {
   return (
-    <div className="rounded-md border border-white/20 bg-black/25 p-4 backdrop-blur-sm">
-      <div className="text-[10px] uppercase tracking-[0.16em] text-white/60">{label}</div>
+    <div className="rounded-md border border-white/20 bg-black/30 p-4 backdrop-blur-sm">
+      <div className="text-[10px] uppercase tracking-[0.16em] text-white/80">{label}</div>
       <div className="mt-1 font-serif-display text-2xl text-white tnum">{value}</div>
       {meter != null ? (
         <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-white/15">
           <div className="h-full rounded-full bg-gradient-to-r from-emerald-400 to-gold" style={{ width: `${meter}%` }} />
         </div>
       ) : sub ? (
-        <div className="mt-1 text-[10.5px] text-white/55">{sub}</div>
+        <div className="mt-1 text-[10.5px] text-white/75">{sub}</div>
       ) : null}
     </div>
   );
