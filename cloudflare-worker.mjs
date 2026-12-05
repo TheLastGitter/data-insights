@@ -17,6 +17,27 @@ import { resolveEdgeCacheTtl } from "./edge-cache-policy.mjs";
 const NEXT_CLIENT_VARY =
   "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch";
 
+let buildIdPromise = null;
+function resolveBuildId(env) {
+  if (!buildIdPromise) {
+    buildIdPromise = (async () => {
+      try {
+        if (env?.ASSETS && typeof env.ASSETS.fetch === "function") {
+          const r = await env.ASSETS.fetch(new Request("https://assets.local/BUILD_ID"));
+          if (r.ok) {
+            const id = (await r.text()).trim();
+            if (id) return id;
+          }
+        }
+      } catch {
+        // fall through
+      }
+      return "v1";
+    })();
+  }
+  return buildIdPromise;
+}
+
 export default {
   ...worker,
 
@@ -27,7 +48,12 @@ export default {
       return worker.fetch(request, env, ctx);
     }
 
-    const cacheKey = new Request(request.url, { method: "GET" });
+    // Include the Next.js BUILD_ID in the internal cache key so every new deploy
+    // automatically invalidates cached HTML referencing prior _next/static chunk hashes.
+    const buildId = await resolveBuildId(env);
+    const keyUrl = new URL(request.url);
+    keyUrl.searchParams.set("__ni_b", buildId);
+    const cacheKey = new Request(keyUrl.toString(), { method: "GET" });
 
     try {
       const cached = await cache.match(cacheKey);

@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { clampImageWidth, rewriteImageForWidth } from "./imageVariant";
+import { clampImageWidth, rewriteImageForWidth, supportsWidthResize } from "./imageVariant";
 
 test("clampImageWidth bounds and sanitizes widths", () => {
   assert.equal(clampImageWidth(NaN), 0);
@@ -28,6 +28,17 @@ test("Blogger-style size segments are reduced only when larger than requested", 
   assert.equal(rewriteImageForWidth(a, 800), "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXs/s800/photo.jpg");
   assert.equal(rewriteImageForWidth(a, 1900), a);
   assert.equal(rewriteImageForWidth("https://lh3.googleusercontent.com/abc=s1200", 400), "https://lh3.googleusercontent.com/abc=s400");
+});
+
+test("direct Wikimedia Commons originals rewrite to sized thumbnails and supportsWidthResize identifies resizable hosts", () => {
+  const direct = "https://upload.wikimedia.org/wikipedia/commons/e/e7/Example_Photo.jpg";
+  assert.equal(
+    rewriteImageForWidth(direct, 500),
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Example_Photo.jpg/500px-Example_Photo.jpg",
+  );
+  assert.equal(supportsWidthResize(direct), true);
+  assert.equal(supportsWidthResize("https://blogger.googleusercontent.com/img/s1600/x.jpg"), true);
+  assert.equal(supportsWidthResize("https://example.com/a.jpg"), false);
 });
 
 test("unknown hosts and bad input are returned unchanged", () => {

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { normalizeImageUrl } from "@/lib/imageUrl";
+import { supportsWidthResize } from "@/lib/imageVariant";
 
 function monogramOf(label: string): string {
   const words = label.split(/\s+/).filter(Boolean);
@@ -14,7 +15,9 @@ function proxiedSrc(src?: string, width?: number): string | undefined {
   if (src?.startsWith("/") && !src.startsWith("//")) return src;
   const url = normalizeImageUrl(src);
   if (!url) return undefined;
-  return `/api/img?u=${encodeURIComponent(url)}${width ? `&w=${width}` : ""}`;
+  // Only pass `&w=` for hosts that support width variants so non-resizable hosts share one cache entry.
+  const wParam = width && supportsWidthResize(url) ? `&w=${width}` : "";
+  return `/api/img?u=${encodeURIComponent(url)}${wParam}`;
 }
 
 /**
@@ -29,7 +32,7 @@ export function SmartImage({
   fallbackLabel,
   fallbackAccent = "#394f7d",
   priority = false,
-  width = 640,
+  width = 500,
 }: {
   src?: string;
   alt: string;

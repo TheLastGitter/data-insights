@@ -3,7 +3,10 @@ import type { HealthAtlasEntry, HealthSvgDiagramKind } from "@/lib/health/types"
 function clipSvgText(text: string, maxChars: number): string {
   const clean = text.replace(/\s+/g, " ").trim();
   if (clean.length <= maxChars) return clean;
-  return `${clean.slice(0, maxChars - 1).trimEnd()}…`;
+  const slice = clean.slice(0, maxChars - 1);
+  const lastSpace = slice.lastIndexOf(" ");
+  const cut = lastSpace >= Math.floor(maxChars * 0.5) ? slice.slice(0, lastSpace) : slice;
+  return `${cut.replace(/[,;:(\-–—\s]+$/, "").trimEnd()}…`;
 }
 
 function wrapSvgLines(text: string, maxChars: number, maxLines = 2): string[] {
@@ -65,7 +68,7 @@ export function HealthMechanismSvg({
           viewBox="0 0 880 340"
           role="img"
           aria-label={`Analytical mechanism diagram for ${title}`}
-          className="h-auto w-full min-w-[760px]"
+          className="block h-auto w-[760px] max-w-none sm:w-full sm:min-w-[760px]"
         >
           <defs>
             <linearGradient id="niBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">

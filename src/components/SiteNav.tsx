@@ -23,18 +23,18 @@ export function SiteNav({ showInspiration = false }: { showInspiration?: boolean
       aria-label="Main navigation"
       className="sticky top-0 z-50 border-b border-white/10 bg-navy-deep/95 text-white backdrop-blur-md"
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-2.5 px-4 py-3.5 sm:px-8 sm:py-4">
-        <Link href="/" className="group flex min-w-0 items-center gap-2 sm:gap-3">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3.5 sm:px-6 xl:gap-2.5 xl:px-8 xl:py-4">
+        <Link href="/" className="group flex shrink-0 items-center gap-2 xl:gap-3">
           <span className="flex h-8 w-8 shrink-0 items-center justify-center border border-gold/70 text-sm font-semibold text-gold transition group-hover:bg-gold group-hover:text-navy-deep">
             NI
           </span>
-          <span className="truncate font-serif-display text-lg font-semibold tracking-tight sm:text-xl">
+          <span className="whitespace-nowrap font-serif-display text-base font-semibold tracking-tight sm:text-lg xl:text-xl">
             Navigators<span className="text-gold">Insights</span>
           </span>
         </Link>
 
         {/* Desktop */}
-        <div className="hidden items-center gap-0.5 text-[13px] lg:flex">
+        <div className="hidden min-w-0 items-center gap-0 text-[12px] lg:flex xl:gap-0.5 xl:text-[13px]">
           <NavLink href="/" label="Home" room="Front Page" />
           <NavLink
             href="/categories"
@@ -347,7 +347,7 @@ function NavLink({
       aria-current={active ? "page" : undefined}
       style={{ transitionDuration: "var(--dur-control)" }}
       className={[
-        "relative whitespace-nowrap rounded-sm px-2.5 py-2 transition",
+        "relative whitespace-nowrap rounded-sm px-2 py-2 transition xl:px-2.5",
         active
           ? "bg-white/5 text-gold"
           : "text-white/65 hover:bg-white/10 hover:text-gold",
