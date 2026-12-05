@@ -17,7 +17,8 @@ export function SubscribeForm({ source = "footer" }: { source?: string }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [location, setLocation] = useState("");
-  const [marketingConsent, setMarketingConsent] = useState(true);
+  // Marketing opt-in must never be pre-ticked (GDPR / UK PECR / CAN-SPAM best practice).
+  const [marketingConsent, setMarketingConsent] = useState(false);
   const [tags, setTags] = useState<string[]>([]);
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [message, setMessage] = useState<string | null>(null);
@@ -103,7 +104,7 @@ export function SubscribeForm({ source = "footer" }: { source?: string }) {
 
   return (
     <form onSubmit={submit} className="max-w-2xl">
-      <div className="text-[10px] uppercase tracking-[0.2em] text-white/50">
+      <div className="text-[10px] uppercase tracking-[0.2em] text-white/70">
         Join Navigators Insights
       </div>
       <p className="mt-1.5 text-[12.5px] leading-5 text-white/70">
@@ -121,7 +122,7 @@ export function SubscribeForm({ source = "footer" }: { source?: string }) {
           placeholder="Your name"
           autoComplete="name"
           aria-label="Full name"
-          className="min-w-0 rounded-sm border border-white/20 bg-white/5 px-3 py-2.5 text-[13px] text-white placeholder:text-white/35 focus:border-gold focus:outline-none"
+          className="min-w-0 rounded-sm border border-white/20 bg-white/5 px-3 py-2.5 text-[13px] text-white placeholder:text-white/55 focus:border-gold focus:outline-none"
         />
         <input
           id="scout-email"
@@ -132,7 +133,7 @@ export function SubscribeForm({ source = "footer" }: { source?: string }) {
           placeholder="you@company.com"
           autoComplete="email"
           aria-label="Email address"
-          className="min-w-0 rounded-sm border border-white/20 bg-white/5 px-3 py-2.5 text-[13px] text-white placeholder:text-white/35 focus:border-gold focus:outline-none"
+          className="min-w-0 rounded-sm border border-white/20 bg-white/5 px-3 py-2.5 text-[13px] text-white placeholder:text-white/55 focus:border-gold focus:outline-none"
         />
         <input
           id="scout-location"
@@ -145,12 +146,12 @@ export function SubscribeForm({ source = "footer" }: { source?: string }) {
           placeholder="City, Country"
           autoComplete="address-level2"
           aria-label="Location (City, Country)"
-          className="min-w-0 rounded-sm border border-white/20 bg-white/5 px-3 py-2.5 text-[13px] text-white placeholder:text-white/35 focus:border-gold focus:outline-none"
+          className="min-w-0 rounded-sm border border-white/20 bg-white/5 px-3 py-2.5 text-[13px] text-white placeholder:text-white/55 focus:border-gold focus:outline-none"
         />
       </div>
 
       <fieldset className="mt-3">
-        <legend className="text-[11px] text-white/50">Which desks matter to you? (optional)</legend>
+        <legend className="text-[11px] text-white/70">Which desks matter to you? (optional)</legend>
         <div className="mt-2 flex flex-wrap gap-1.5">
           {TAGS.map((tag) => {
             const active = tags.includes(tag);

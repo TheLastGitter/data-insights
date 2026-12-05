@@ -54,6 +54,8 @@ const DESK_LINKS = [
 
 const TRUST_LINKS = [
   { href: "/about", label: "About & How We Work" },
+  { href: "/editorial-policy", label: "Editorial & Review Policy" },
+  { href: "/corrections", label: "Corrections Log" },
   { href: "/sources", label: "Sources Registry" },
   { href: "/contact", label: "Contact" },
   { href: "/privacy", label: "Privacy" },
@@ -97,7 +99,7 @@ export function SiteFooter() {
             </div>
 
             <nav aria-label="Intelligence rooms">
-              <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/45">
+              <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/65">
                 Intelligence Rooms
               </div>
               <ul className="mt-3 space-y-1.5 text-[13px]">
@@ -112,7 +114,7 @@ export function SiteFooter() {
             </nav>
 
             <nav aria-label="Focus topics">
-              <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/45">
+              <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/65">
                 Focus Topics
               </div>
               <ul className="mt-3 space-y-1.5 text-[13px]">
@@ -127,7 +129,7 @@ export function SiteFooter() {
             </nav>
 
             <nav aria-label="Editorial desks">
-              <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/45">
+              <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/65">
                 Editorial Desks
               </div>
               <ul className="mt-3 space-y-1.5 text-[13px]">
@@ -142,7 +144,7 @@ export function SiteFooter() {
             </nav>
 
             <nav aria-label="About and legal">
-              <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/45">
+              <div className="text-[10px] font-semibold uppercase tracking-[0.2em] text-white/65">
                 About
               </div>
               <ul className="mt-3 space-y-1.5 text-[13px]">
@@ -171,7 +173,7 @@ export function SiteFooter() {
             <SubscribeForm />
           </div>
 
-          <p className="mt-8 border-t border-white/10 pt-5 text-[11.5px] leading-5 text-white/45">
+          <p className="mt-8 border-t border-white/10 pt-5 text-[11.5px] leading-5 text-white/65">
             © NavigatorsLab · Outbound links credit original publishers.{" "}
             <Link
               href="/about#how-we-work"
