@@ -221,7 +221,7 @@
       {
         "title": "Advantages of Hyaluronic Acid and Its Combination with Other Bioactive Ingredients in Cosmeceuticals",
         "publisher": "National Library of Medicine / PMC (Molecules)",
-        "year": 2021,
+        "year": "2021",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8347214/",
         "takeaway": "Reviews how high-molecular-weight hyaluronic acid forms a surface hydration film lowering TEWL while low-molecular-weight fragments exhibit distinct epidermal penetration and inflammatory profiles."
       },
@@ -233,21 +233,14 @@
         "takeaway": "Documents invertebrate cross-sensitization between Dermatophagoides dust mites and Helix/Cryptomphalus snails mediated by tropomyosin and hemolymph allergens."
       },
       {
-        "title": "Moisturizers: The Slippery Road — Humectants, Emollients, and Occlusives in Barrier Repair",
+        "title": "Moisturizers: The Slippery Road",
         "publisher": "National Library of Medicine / PMC (Indian Journal of Dermatology)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4885180/",
         "takeaway": "Explains the mechanistic necessity of combining humectants with occlusive agents in low-humidity environments to prevent paradoxical moisture evaporation from the epidermis."
       }
     ],
     "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Chemical_structure_of_thiomers.jpg",
-        "alt": "Chemical structure of thiomers — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Chemical structure of thiomers.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chemical_structure_of_thiomers.jpg"
-      },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Anatomy_of_the_skin.jpg",
         "alt": "Anatomy of the skin — scientific reference image",
@@ -262,7 +255,8 @@
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_Dust_Mite.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "at-home-microbiome-stool-kits-clinical-validity",
@@ -479,7 +473,7 @@
       {
         "title": "International consensus statement on microbiome testing in clinical practice",
         "publisher": "The Lancet Gastroenterology & Hepatology (Porcari et al. / International Consensus)",
-        "year": 2025,
+        "year": "2025",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39647502/",
         "takeaway": "Concludes that direct-to-consumer gut microbiome stool tests currently lack standardization, analytical reliability, and evidence of clinical utility for routine diagnosis or treatment."
       },
@@ -527,7 +521,8 @@
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colon_illustration_lg.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "vitamin-b12-methylcobalamin-vs-cyanocobalamin",
@@ -756,43 +751,22 @@
         "takeaway": "Confirms individuals with MTHFR C677T variants safely metabolize standard folic acid and do not require routine genetic testing or specialized commercial supplement stacks."
       },
       {
-        "title": "Comparative Bioavailability and Utilization of Particular Forms of B12 Supplements With Potential to Mitigate B12-related Genetic Polymorphisms",
+        "title": "Comparative Bioavailability and Utilization of Particular Forms of B(12) Supplements With Potential to Mitigate B(12)-related Genetic Polymorphisms",
         "publisher": "National Library of Medicine / PMC (Integrative Medicine / Clinical Biochemistry Review)",
-        "year": 2017,
+        "year": "2017",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5312744/",
         "takeaway": "Explains the intracellular MMACHC (CblC) decapping pathway showing all ingested cobalamin forms are reduced to a common core before cellular resynthesis into active cofactors."
       },
       {
-        "title": "Oral vitamin B12 versus intramuscular vitamin B12 for vitamin B12 deficiency",
+        "title": "Oral vitamin B(12) versus intramuscular vitamin B(12) for vitamin B(12) deficiency",
         "publisher": "Cochrane Database of Systematic Reviews (Wang et al.)",
-        "year": 2018,
+        "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29543316/",
         "takeaway": "Systematic review of randomized trials confirming high-dose oral B12 (1,000–2,000 mcg/day) achieves hematologic and serum B12 normalization comparable to intramuscular injections."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/VitaminB12.png",
-        "alt": "VitaminB12 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: VitaminB12.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:VitaminB12.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hypersegmented_neutrophil.png",
-        "alt": "Hypersegmented neutrophil — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Hypersegmented neutrophil.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hypersegmented_neutrophil.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/PDB_1n2z_EBI.jpg",
-        "alt": "PDB 1n2z EBI — scientific reference image",
-        "caption": "Clinical & scientific reference plate: PDB 1n2z EBI.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PDB_1n2z_EBI.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "visceral-belly-fat-spot-reduction-cortisol-myth",
@@ -1007,16 +981,16 @@
     },
     "references": [
       {
-        "title": "Effects of Sleep Restriction on Energy Intake, Energy Expenditure, and Visceral Obesity: A Randomized Controlled Crossover Study",
+        "title": "Effects of Experimental Sleep Restriction on Energy Intake, Energy Expenditure, and Visceral Obesity",
         "publisher": "Journal of the American College of Cardiology / PubMed (Covassin et al.)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35361348/",
         "takeaway": "Demonstrated via CT imaging that experimental sleep restriction increases calorie intake and selectively drives a 9%–11% increase in visceral abdominal fat even in healthy non-obese adults."
       },
       {
-        "title": "The Effect of Abdominal Exercise on Abdominal Fat",
+        "title": "The effect of abdominal exercise on abdominal fat",
         "publisher": "Journal of Strength and Conditioning Research / PubMed (Vispute et al.)",
-        "year": 2011,
+        "year": "2011",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21804427/",
         "takeaway": "Randomized controlled trial demonstrating that six weeks of targeted abdominal exercise improved muscular endurance but produced zero significant localized reduction in abdominal fat."
       },
@@ -1035,29 +1009,8 @@
         "takeaway": "Outlines clinical waist-circumference thresholds, cardiometabolic risk of visceral adiposity, and sustainable multi-component diet, physical activity, and medical management strategies."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Clinical_characteristics_of_individuals_with_MDP_syndrome_Figure_2.png",
-        "alt": "Clinical characteristics of individuals with MDP syndrome Figure 2 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Clinical characteristics of individuals with MDP syndrome Figure 2.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clinical_characteristics_of_individuals_with_MDP_syndrome_Figure_2.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "power-nap-20-min-vs-90-min-sleep-inertia-guide",
@@ -1274,14 +1227,14 @@
       {
         "title": "Suppression of sleepiness in drivers: combination of caffeine with a short nap",
         "publisher": "Psychophysiology / PubMed (Reyner & Horne)",
-        "year": 1997,
+        "year": "1997",
         "url": "https://pubmed.ncbi.nlm.nih.gov/9401427/",
         "takeaway": "Landmark controlled simulator trial showing 200 mg caffeine immediately before a 15-minute nap reduced driving incidents and subjective sleepiness significantly more than either intervention alone."
       },
       {
         "title": "The alerting effects of caffeine, bright light and face washing after a short daytime nap",
         "publisher": "Clinical Neurophysiology / PubMed (Hayashi et al.)",
-        "year": 2003,
+        "year": "2003",
         "url": "https://pubmed.ncbi.nlm.nih.gov/14652086/",
         "takeaway": "Demonstrated that combining caffeine with a 20-minute early-afternoon nap produced the strongest suppression of post-nap sleep inertia and highest afternoon performance scores."
       },
@@ -1293,36 +1246,23 @@
         "takeaway": "Summarizes adult 7+ hour nightly sleep requirements, circadian alignment, and warning signs distinguishing healthy rest from clinical sleep disorders."
       },
       {
-        "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: an AASM clinical practice guideline",
+        "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
         "publisher": "Journal of Clinical Sleep Medicine / PubMed (Edinger et al. / AASM)",
-        "year": 2021,
+        "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33164742/",
         "takeaway": "Establishes Cognitive Behavioral Therapy for Insomnia (CBT-I) and sleep-drive protection—including avoiding counterproductive daytime napping in chronic insomnia—as first-line clinical care."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/HYPNOGRAM_created_by_Natasha_k.jpg",
-        "alt": "HYPNOGRAM created by Natasha k — scientific reference image",
-        "caption": "Clinical & scientific reference plate: HYPNOGRAM created by Natasha k.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HYPNOGRAM_created_by_Natasha_k.jpg"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Caffeine%2C_adenosine%2C_and_cyclo-phosphate_adenosine.jpg",
         "alt": "Caffeine, adenosine, and cyclo-phosphate adenosine — scientific reference image",
         "caption": "Clinical & scientific reference plate: Caffeine, adenosine, and cyclo-phosphate adenosine.",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caffeine,_adenosine,_and_cyclo-phosphate_adenosine.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Circadian_rhythm_of_cyanobacteria.PNG",
-        "alt": "Circadian rhythm of cyanobacteria — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Circadian rhythm of cyanobacteria.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Circadian_rhythm_of_cyanobacteria.PNG"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "hip-impingement-fai-deep-squat-pinch-guide",
@@ -1539,21 +1479,21 @@
       {
         "title": "The Warwick Agreement on femoroacetabular impingement syndrome (FAI syndrome): an international consensus statement",
         "publisher": "British Journal of Sports Medicine / PubMed (Griffin et al.)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27629403/",
         "takeaway": "Defines the mandatory symptom-sign-imaging diagnostic triad for FAI syndrome and establishes conservative physiotherapy and activity modification as first-line treatment."
       },
       {
         "title": "Hip arthroscopy versus best conservative care for the treatment of femoroacetabular impingement syndrome (UK FASHIoN): a multicentre randomised controlled trial",
         "publisher": "The Lancet / PubMed (Griffin et al.)",
-        "year": 2018,
+        "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29893223/",
         "takeaway": "Multicenter RCT showing significant hip-quality-of-life gains in both personalized hip therapy and arthroscopy arms, clarifying evidence-based pathways for refractory cases."
       },
       {
-        "title": "Arthroscopic hip surgery compared with physiotherapy and activity modification for the treatment of symptomatic femoroacetabular impingement (FAIT): multicentre randomised controlled trial",
+        "title": "Arthroscopic hip surgery compared with physiotherapy and activity modification for the treatment of symptomatic femoroacetabular impingement: multicentre randomised controlled trial",
         "publisher": "BMJ / PubMed (Palmer et al.)",
-        "year": 2019,
+        "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30733197/",
         "takeaway": "Demonstrated meaningful functional improvement with structured physiotherapy while refining criteria for patients who benefit from surgical intervention after conservative care."
       },
@@ -1567,27 +1507,14 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Gray343.png",
-        "alt": "Gray343 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray343.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray343.png"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Figure_6._Diagram_of_the_bony_pathology_of_both_cam_and_pincer_impingement..png",
         "alt": "Figure 6. Diagram of the bony pathology of both cam and pincer impingement. — scientific reference image",
         "caption": "Clinical & scientific reference plate: Figure 6. Diagram of the bony pathology of both cam and pincer impingement..",
         "credit": "Wikimedia Commons (FAL)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Figure_6._Diagram_of_the_bony_pathology_of_both_cam_and_pincer_impingement..png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Gray436.png",
-        "alt": "Gray436 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray436.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray436.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "blepharitis-crusty-eyelashes-demodex-hygiene",
@@ -1809,25 +1736,25 @@
         "takeaway": "Definitive ophthalmology guidance covering warm compresses, lid-margin hygiene, meibomian gland care, antibiotic/anti-inflammatory options, and unilateral malignancy red flags."
       },
       {
-        "title": "Treatment of Demodex Blepharitis: Results of the Saturn-1 and Saturn-2 Randomized Controlled Trials (Lotilaner Ophthalmic Solution 0.25%)",
-        "publisher": "Ophthalmology / PubMed (Gaddie et al.)",
-        "year": 2023,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/37075824/",
-        "takeaway": "Pivotal Phase 3 trial demonstrating high rates of collarette cure and mite eradication over 6 weeks with targeted lotilaner 0.25% eye drops."
-      },
-      {
-        "title": "Baby Shampoo versus Commercial Eyelid Cleanser for Blepharitis: Randomized Clinical Comparison",
-        "publisher": "Clinical & Experimental Ophthalmology / PubMed (Sung et al.)",
-        "year": 2018,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/29671940/",
-        "takeaway": "Demonstrated that dedicated ophthalmic lid cleansers improve blepharitis signs while preserving tear-film MUC5AC mucin and lipid quality better than diluted baby shampoo."
-      },
-      {
         "title": "What Is Blepharitis? Symptoms, Causes, and Safe Eyelid Care",
         "publisher": "American Academy of Ophthalmology (AAO)",
         "year": 2024,
         "url": "https://www.aao.org/eye-health/diseases/what-is-blepharitis",
         "takeaway": "Accessible patient-facing clinical reference detailing anterior versus posterior blepharitis, safe compress technique, and warning signs requiring eye-doctor evaluation."
+      },
+      {
+        "title": "Eyelid margin disease (blepharitis and meibomian gland dysfunction): clinical review of evidence-based and emerging treatments",
+        "publisher": "Journal of cataract and refractive surgery (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38350160/",
+        "takeaway": "A clinical review lists eyelid hygiene with warm compresses and scrubs as management options for anterior blepharitis, with antibiotics added in some cases."
+      },
+      {
+        "title": "Tea tree oil for Demodex blepharitis",
+        "publisher": "The Cochrane database of systematic reviews (PubMed)",
+        "year": "2020",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32589270/",
+        "takeaway": "A Cochrane review found uncertain effectiveness of tea tree oil for Demodex blepharitis and suggested lower concentrations to limit eye irritation."
       }
     ],
     "visualGallery": [
@@ -1846,13 +1773,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Demodex_Infestation_-_Skin_(50196389113).jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Milia_new_photo_for_diagnosis.jpg",
+        "alt": "Milia new photo for diagnosis — reference image",
+        "caption": "Reference image: Milia new photo for diagnosis.",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milia_new_photo_for_diagnosis.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "atrial-fibrillation-smartwatch-ecg-alcohol-triggers",
@@ -2067,30 +1995,30 @@
     },
     "references": [
       {
-        "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+        "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
         "publisher": "Circulation / American Heart Association & ACC (Joglar et al.)",
-        "year": 2023,
+        "year": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38033089/",
         "takeaway": "Elevates alcohol reduction, weight/BP/sleep-apnea control, and structured clinical verification of wearable-detected AFib to frontline management while confirming coffee abstinence is unnecessary for most patients."
       },
       {
-        "title": "Alcohol Abstinence in Drinkers with Atrial Fibrillation (Alcohol-AF Trial)",
+        "title": "Alcohol Abstinence in Drinkers with Atrial Fibrillation",
         "publisher": "New England Journal of Medicine / PubMed (Voskoboinik et al.)",
-        "year": 2020,
+        "year": "2020",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31893513/",
         "takeaway": "Multicenter randomized trial proving alcohol reduction/abstinence significantly lowered AFib recurrence and total arrhythmia burden over 6 months."
       },
       {
-        "title": "Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation (Apple Heart Study)",
+        "title": "Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation",
         "publisher": "New England Journal of Medicine / PubMed (Perez et al.)",
-        "year": 2019,
+        "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31722151/",
         "takeaway": "Landmark pragmatic study of 419,297 participants establishing an 84% positive predictive value for smartwatch irregular-pulse notifications confirmed via subsequent ECG patch monitoring."
       },
       {
         "title": "Acute Consumption of Alcohol and Discrete Atrial Fibrillation Events",
         "publisher": "Annals of Internal Medicine / PubMed (Marcus et al.)",
-        "year": 2021,
+        "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34461028/",
         "takeaway": "Demonstrated with continuous ECG monitoring that consuming even a single alcoholic drink doubled the odds of an AFib episode within 4 hours, and >=2 drinks more than tripled odds."
       }
@@ -2117,7 +2045,8 @@
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atrial_Fibrillation_in_two_leads.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "west-nile-dengue-mosquito-seasons-protection",
@@ -2376,13 +2305,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Nile_virus_transmission_cycle.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Mosquito-Carried_Diseases_%2820565047612%29.jpg",
+        "alt": "Mosquito-Carried Diseases (20565047612) — reference image",
+        "caption": "Reference image: Mosquito-Carried Diseases (20565047612).",
+        "credit": "Wikimedia Commons (CC BY 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mosquito-Carried_Diseases_(20565047612).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "phthalates-fragrance-candles-plug-ins-indoor-air",
@@ -2611,43 +2541,22 @@
         "takeaway": "Clarifies the role of HEPA for PM2.5 soot, activated carbon for gaseous VOCs, and explicitly warns against ozone-generating air cleaners."
       },
       {
-        "title": "Phthalates Factsheet — Human Biomonitoring & Exposure Sources",
-        "publisher": "Centers for Disease Control and Prevention (CDC) National Biomonitoring Program",
-        "year": 2024,
-        "url": "https://www.cdc.gov/biomonitoring/Phthalates_FactSheet.html",
-        "takeaway": "Summarizes widespread human exposure pathways to phthalate esters (including fragrance solvents like diethyl phthalate) and ongoing endocrine-health research."
-      },
-      {
         "title": "Fragranced consumer products: exposures and effects from emissions",
         "publisher": "Air Quality, Atmosphere & Health / PMC (Steinemann)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5093181/",
         "takeaway": "Documents VOC emissions from fragranced home air fresheners and surveys high prevalence of fragrance-provoked asthma attacks, migraines, and mucosal symptoms."
+      },
+      {
+        "title": "Measurement and evaluation of gaseous and particulate emissions from burning scented and unscented candles",
+        "publisher": "Environment international (PubMed)",
+        "year": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33964641/",
+        "takeaway": "Chamber tests of burning candles found many gaseous and particulate emissions, but most calculated indoor levels fell below guidance values."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Light_and_lighting_%281908%29_%2814765602555%29.jpg",
-        "alt": "Light and lighting (1908) (14765602555) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Light and lighting (1908) (14765602555).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Light_and_lighting_(1908)_(14765602555).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "second-language-accent-confidence-workplace",
@@ -2876,7 +2785,7 @@
         "takeaway": "Synthesizes 97 studies demonstrating how foreign language anxiety impairs spoken performance through working-memory interference rather than true lack of knowledge."
       },
       {
-        "title": "The foreign-language effect: Thinking in a foreign tongue reduces decision biases",
+        "title": "The foreign-language effect: thinking in a foreign tongue reduces decision biases",
         "publisher": "Psychological Science (Keysar, Hayakawa & An)",
         "year": "2012",
         "url": "https://pubmed.ncbi.nlm.nih.gov/22517192/",
@@ -2892,27 +2801,28 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Adultvocaltract.jpeg",
-        "alt": "Adultvocaltract — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Adultvocaltract.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adultvocaltract.jpeg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Blindness_Malformation_2.jpg",
+        "alt": "Blindness Malformation 2 — reference image",
+        "caption": "Reference image: Blindness Malformation 2.",
+        "credit": "Wikimedia Commons (Public domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blindness_Malformation_2.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Human_brainstem_anterior_view_description_2.JPG",
+        "alt": "Human brainstem anterior view description 2 — reference image",
+        "caption": "Reference image: Human brainstem anterior view description 2.",
+        "credit": "Wikimedia Commons (CC BY 2.5)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_brainstem_anterior_view_description_2.JPG"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Human_brain_anterior-inferior_view_description.JPG",
+        "alt": "Human brain anterior-inferior view description — reference image",
+        "caption": "Reference image: Human brain anterior-inferior view description.",
+        "credit": "Wikimedia Commons (CC BY 2.5)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_brain_anterior-inferior_view_description.JPG"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "recognizing-employees-specific-praise-science",
@@ -3157,27 +3067,28 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Self_Determination_Theory_Visual_.jpg",
-        "alt": "Self Determination Theory Visual — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Self Determination Theory Visual.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Self_Determination_Theory_Visual_.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Award_winner_Benjamin_Perrin_and_Deputy_Consul_General_Kathleen_Hill_speak_at_a_press_conference_on_Benjamin_Perrin%E2%80%99s_State_Department_recognition._%283638345943%29.jpg",
+        "alt": "Award winner Benjamin Perrin and Deputy Consul General Kathleen Hill speak at a press conference on Benjamin Perrin’s State Department recognition. (3638345943) — reference image",
+        "caption": "Reference image: Award winner Benjamin Perrin and Deputy Consul General Kathleen Hill speak at a press conference on Benjamin Perrin’s State Department recognition. (3638345943).",
+        "credit": "Wikimedia Commons (Public domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Award_winner_Benjamin_Perrin_and_Deputy_Consul_General_Kathleen_Hill_speak_at_a_press_conference_on_Benjamin_Perrin%E2%80%99s_State_Department_recognition._(3638345943).jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Self_Determination_Theory.png",
-        "alt": "Self Determination Theory — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Self Determination Theory.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Self_Determination_Theory.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ossoff_receives_Carl_Levin_Award_2024_%28cropped%29.jpg",
+        "alt": "Ossoff receives Carl Levin Award 2024 (cropped) — reference image",
+        "caption": "Reference image: Ossoff receives Carl Levin Award 2024 (cropped).",
+        "credit": "Wikimedia Commons (Public domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ossoff_receives_Carl_Levin_Award_2024_(cropped).jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Self-determination-theory-three-needs.png",
-        "alt": "Self-determination-theory-three-needs — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Self-determination-theory-three-needs.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Self-determination-theory-three-needs.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Scott_Saiki_at_Adm._Aquilino_USINDOPACOM_Recognition_%28cropped%29.jpg",
+        "alt": "Scott Saiki at Adm. Aquilino USINDOPACOM Recognition (cropped) — reference image",
+        "caption": "Reference image: Scott Saiki at Adm. Aquilino USINDOPACOM Recognition (cropped).",
+        "credit": "Wikimedia Commons (Public domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scott_Saiki_at_Adm._Aquilino_USINDOPACOM_Recognition_(cropped).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "temptation-bundling-milkman-wharton-habit-hack",
@@ -3392,13 +3303,6 @@
     },
     "references": [
       {
-        "title": "Holding the Hunger Games hostage at the gym: An evaluation of temptation bundling",
-        "publisher": "Management Science (Milkman, Minson & Volpp)",
-        "year": "2014",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/25285009/",
-        "takeaway": "Seminal Wharton randomized field trial (N=226) showing gym-locked page-turning audiobooks boosted initial weekly gym visits by 51%, with post-holiday decay underscoring the need for re-priming."
-      },
-      {
         "title": "Teaching temptation bundling to boost exercise: A field experiment",
         "publisher": "Organizational Behavior and Human Decision Processes (Kirgios, Mandel, Park, Milkman et al.)",
         "year": "2020",
@@ -3418,31 +3322,25 @@
         "year": "2018",
         "url": "https://health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines",
         "takeaway": "Establishes evidence-based weekly aerobic and muscle-strengthening targets (150 min/week moderate activity) that behavioral tools like temptation bundling help adults actually reach."
+      },
+      {
+        "title": "Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling",
+        "publisher": "Management science (PubMed)",
+        "year": "2014",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25843979/",
+        "takeaway": "In a field experiment, gym-only access to audiobooks raised gym visits initially, but the effect declined over time."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Gotta_Ride.jpg",
+        "alt": "Gotta Ride — reference image",
+        "caption": "Reference image: Gotta Ride.",
+        "credit": "Wikimedia Commons (CC BY 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gotta_Ride.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "therapy-types-cbt-act-emdr-somatic-comparison",
@@ -3550,14 +3448,6 @@
           "channelOrAngle": "ACT on Mental Health",
           "url": "https://www.youtube.com/watch?v=rKpvbyR369A",
           "thumbnailUrl": "https://i.ytimg.com/vi/rKpvbyR369A/hqdefault.jpg"
-        },
-        {
-          "videoId": "K7RI1dKmols",
-          "title": "Empower Your Mental Health: a Crash Course in CBT, DBT and ACT",
-          "format": "Vlog",
-          "channelOrAngle": "Doc Snipes",
-          "url": "https://www.youtube.com/watch?v=K7RI1dKmols",
-          "thumbnailUrl": "https://i.ytimg.com/vi/K7RI1dKmols/hqdefault.jpg"
         },
         {
           "videoId": "IcjrtnwVz4Q",
@@ -3692,22 +3582,9 @@
         "caption": "Clinical & scientific reference plate: Depicting basic tenets of CBT.",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Depicting_basic_tenets_of_CBT.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "alopecia-areata-smooth-bald-patches-jak",
@@ -3922,18 +3799,11 @@
     },
     "references": [
       {
-        "title": "Two Phase 3 Trials of Baricitinib for Alopecia Areata (BRAVE-AA1 and BRAVE-AA2)",
+        "title": "Two Phase 3 Trials of Baricitinib for Alopecia Areata",
         "publisher": "New England Journal of Medicine (King et al.)",
         "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35334197/",
         "takeaway": "Landmark Phase 3 RCTs (N=1,200) establishing oral baricitinib 4 mg achieved >=80% scalp hair coverage in 35–39% of adults with severe alopecia areata at 36 weeks."
-      },
-      {
-        "title": "Efficacy and safety of ritlecitinib in adults and adolescents with alopecia areata (ALLEGRO Phase 2b/3 trial)",
-        "publisher": "The Lancet (King et al.)",
-        "year": "2023",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/37068494/",
-        "takeaway": "Demonstrated robust hair regrowth and acceptable safety for oral ritlecitinib in both adults and adolescents aged 12 years and older with severe alopecia areata."
       },
       {
         "title": "The Alopecia Areata Consensus of Experts (ACE) study: Results of an international expert opinion on treatments for alopecia areata",
@@ -3948,31 +3818,39 @@
         "year": "2024",
         "url": "https://www.aad.org/public/diseases/hair-loss/types/alopecia",
         "takeaway": "Patient-centered clinical guidance clarifying non-scarring autoimmune biology, expected spontaneous and treated regrowth timelines, and FDA-approved therapies."
+      },
+      {
+        "title": "Janus kinase inhibitors for alopecia areata",
+        "publisher": "Journal of the American Academy of Dermatology (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37591562/",
+        "takeaway": "This dermatology review says JAK inhibitors made treatment of moderate-to-severe alopecia areata possible, summarizing phase 3 data and safety."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Alopecia_areata_head.jpg",
+        "alt": "Alopecia areata head — reference image",
+        "caption": "Reference image: Alopecia areata head.",
+        "credit": "Wikimedia Commons (Public domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alopecia_areata_head.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Alopecia_areata_0001.jpg",
+        "alt": "Alopecia areata 0001 — reference image",
+        "caption": "Reference image: Alopecia areata 0001.",
+        "credit": "Wikimedia Commons (CC BY 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alopecia_areata_0001.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Alopecia_areata_1.jpg",
+        "alt": "Alopecia areata 1 — reference image",
+        "caption": "Reference image: Alopecia areata 1.",
+        "credit": "Wikimedia Commons (CC BY 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alopecia_areata_1.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "purple-toothpaste-color-corrector-whitening-myth",
@@ -4194,7 +4072,7 @@
         "takeaway": "Systematic review of 71 RCTs confirming home peroxide-based whitening systems effectively lighten natural teeth compared with placebo, with transient mild sensitivity as the primary side effect."
       },
       {
-        "title": "A novel optical approach to achieving tooth whitening (Blue covarine color-correction mechanism)",
+        "title": "A novel optical approach to achieving tooth whitening",
         "publisher": "Journal of Dentistry (Joiner et al.)",
         "year": "2008",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18646364/",
@@ -4217,27 +4095,14 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Gray1005.png",
-        "alt": "Gray1005 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray1005.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Tobacco_diagram.png",
+        "alt": "Tobacco diagram — reference image",
+        "caption": "Reference image: Tobacco diagram.",
         "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray1005.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tobacco_diagram.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "benzoyl-peroxide-benzene-storage-heat-update",
@@ -4482,27 +4347,14 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Aromatic_cations.png",
-        "alt": "Aromatic cations — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Aromatic cations.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aromatic_cations.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Aromatic_molecules.png",
-        "alt": "Aromatic molecules — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Aromatic molecules.",
-        "credit": "Wikimedia Commons (CC0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aromatic_molecules.png"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Benzene-aromatic-linear_molecules_rotational_spectroscopy.png",
         "alt": "Benzene-aromatic-linear molecules rotational spectroscopy — scientific reference image",
         "caption": "Clinical & scientific reference plate: Benzene-aromatic-linear molecules rotational spectroscopy.",
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benzene-aromatic-linear_molecules_rotational_spectroscopy.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "food-sensitivity-igg-blood-tests-allergy-myth",
@@ -4731,14 +4583,14 @@
         "takeaway": "Clear clinical guidance advising patients and clinicians against IgG blood panels due to lack of diagnostic validity and high risk of harmful unnecessary dietary restriction."
       },
       {
-        "title": "CSACI position statement on the testing of food-specific IgG",
+        "title": "CSACI Position statement on the testing of food-specific IgG",
         "publisher": "Allergy, Asthma & Clinical Immunology (Carr et al.)",
         "year": "2012",
         "url": "https://pubmed.ncbi.nlm.nih.gov/22835332/",
         "takeaway": "Canadian Society of Allergy and Clinical Immunology position confirming there is no body of research supporting IgG testing for adverse food reactions."
       },
       {
-        "title": "ACG Clinical Guideline: Diagnosis and Management of Celiac Disease",
+        "title": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease",
         "publisher": "American Journal of Gastroenterology (Rubio-Tapia et al.)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36602836/",
@@ -4747,27 +4599,28 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/PDB_1ogt_EBI.jpg",
-        "alt": "PDB 1ogt EBI — scientific reference image",
-        "caption": "Clinical & scientific reference plate: PDB 1ogt EBI.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Mercury_Toxicity_Model.jpg",
+        "alt": "Mercury Toxicity Model — reference image",
+        "caption": "Reference image: Mercury Toxicity Model.",
         "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PDB_1ogt_EBI.jpg"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercury_Toxicity_Model.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/PDB_1of2_EBI.jpg",
-        "alt": "PDB 1of2 EBI — scientific reference image",
-        "caption": "Clinical & scientific reference plate: PDB 1of2 EBI.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PDB_1of2_EBI.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Effetti_di_diversi_tipi_di_dieta_sul_microbiota_intestinale%2C_sullo_strato_di_muco_e_sulle_cellule_immunitarie.jpg",
+        "alt": "Effetti di diversi tipi di dieta sul microbiota intestinale, sullo strato di muco e sulle cellule immunitarie — reference image",
+        "caption": "Reference image: Effetti di diversi tipi di dieta sul microbiota intestinale, sullo strato di muco e sulle cellule immunitarie.",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Effetti_di_diversi_tipi_di_dieta_sul_microbiota_intestinale,_sullo_strato_di_muco_e_sulle_cellule_immunitarie.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/PDB_1ydp_EBI.jpg",
-        "alt": "PDB 1ydp EBI — scientific reference image",
-        "caption": "Clinical & scientific reference plate: PDB 1ydp EBI.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PDB_1ydp_EBI.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Evolution_of_Terrestrial_antioxidants.jpg",
+        "alt": "Evolution of Terrestrial antioxidants — reference image",
+        "caption": "Reference image: Evolution of Terrestrial antioxidants.",
+        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evolution_of_Terrestrial_antioxidants.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "folate-methylfolate-vs-folic-acid-pregnancy-facts",
@@ -5003,7 +4856,7 @@
         "takeaway": "American College of Medical Genetics guideline explicitly advising against routine MTHFR C677T/A1298C testing due to lack of clinical utility."
       },
       {
-        "title": "Prevention of neural tube defects: results of the Medical Research Council Vitamin Study",
+        "title": "Prevention of neural tube defects: results of the Medical Research Council Vitamin Study. MRC Vitamin Study Research Group",
         "publisher": "The Lancet (MRC Vitamin Study Research Group)",
         "year": "1991",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1677062/",
@@ -5032,7 +4885,8 @@
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Extra-embryonic_membranes_of_the_chick.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "hormone-saliva-dutch-urine-tests-endocrinology",
@@ -5254,21 +5108,21 @@
         "takeaway": "Systematic review of 58 studies proving no scientific substantiation exists for 'adrenal fatigue' and demonstrating inconsistent, non-diagnostic cortisol curve results."
       },
       {
-        "title": "The 2022 Hormone Therapy Position Statement of The North American Menopause Society (The Menopause Society)",
+        "title": "The 2022 hormone therapy position statement of The North American Menopause Society",
         "publisher": "Menopause (NAMS / The Menopause Society)",
         "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35797481/",
         "takeaway": "Explicitly advises against salivary hormone testing and unapproved custom-compounded bioidentical hormones for menopause management due to unreliable dosing and lack of safety data."
       },
       {
-        "title": "Recommendations from the 2023 International Evidence-Based Guideline for the Assessment and Management of Polycystic Ovary Syndrome",
+        "title": "Recommendations From the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome",
         "publisher": "Journal of Clinical Endocrinology & Metabolism (Teede et al.)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37580314/",
         "takeaway": "Establishes standardized timed venous serum total/free testosterone assays and exclusion of thyroid/prolactin disorders—not dried-urine panels—as the diagnostic standard for PCOS."
       },
       {
-        "title": "The Diagnosis of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline",
+        "title": "The diagnosis of Cushing's syndrome: an Endocrine Society Clinical Practice Guideline",
         "publisher": "Journal of Clinical Endocrinology & Metabolism (Nieman et al.)",
         "year": "2008",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18334580/",
@@ -5297,7 +5151,8 @@
         "credit": "Wikimedia Commons (CC BY 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hypothalamic-pituitary-adrenal_axis_diagram.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "nsdr-yoga-nidra-20-minute-mental-recovery-guide",
@@ -5514,30 +5369,30 @@
       {
         "title": "Improved sleep, cognitive processing and enhanced learning and memory task accuracy with Yoga nidra practice in novices",
         "publisher": "PLOS ONE (Datta et al.)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38091317/",
         "takeaway": "Two weeks of 20-minute daytime Yoga Nidra significantly improved objective polysomnographic sleep efficiency, delta power, and cognitive processing speed in novices."
       },
       {
         "title": "Increased dopamine tone during meditation-induced change of consciousness",
         "publisher": "Cognitive Brain Research (Kjaer et al.)",
-        "year": 2002,
+        "year": "2002",
         "url": "https://pubmed.ncbi.nlm.nih.gov/11958969/",
         "takeaway": "Small [11C]raclopride PET study (n=8 veteran teachers) linking Yoga Nidra to ~65% increased ventral striatal dopamine release alongside elevated theta EEG activity."
       },
       {
-        "title": "The acute effects of nonsleep deep rest on perceptual responses, physical, and cognitive performance in physically active participants",
-        "publisher": "Applied Psychology: Health and Well-Being (Boukhris et al.)",
-        "year": 2024,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/38953751/",
-        "takeaway": "Controlled crossover trial demonstrating that a brief 10-minute NSDR session reduced tension and improved cognitive and physical performance metrics."
-      },
-      {
-        "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement",
+        "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society",
         "publisher": "American Academy of Sleep Medicine / Sleep Research Society (Watson et al.)",
-        "year": 2015,
+        "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26039963/",
         "takeaway": "Establishes >=7 hours of nightly sleep as essential for neurocognitive and cardiometabolic health, underscoring why daytime rest complements rather than replaces sleep."
+      },
+      {
+        "title": "Comparing the Effects of a Short Nap and Non-Sleep Deep Rest on Perceptual, Cognitive, and Physical Performance in Active Adults",
+        "publisher": "Clocks & sleep (PubMed)",
+        "year": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42783005/",
+        "takeaway": "In a 60-person trial, a 25-minute nap improved readiness and fatigue, while a 10-minute non-sleep deep rest session showed no significant effects."
       }
     ],
     "visualGallery": [
@@ -5547,22 +5402,9 @@
         "caption": "Clinical & scientific reference plate: When lost in a gap of silence.",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:When_lost_in_a_gap_of_silence.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/William_Crampton_Gore_-_Interior_with_the_Artist%27s_Wife%2C_Yvonne_at_Montreuil-sur-Mer_oil_on_canvas_signed_lower_left_h_76.jpg",
-        "alt": "William Crampton Gore - Interior with the Artist's Wife, Yvonne at Montreuil-sur-Mer oil on canvas signed lower left h 76 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: William Crampton Gore - Interior with the Artist's Wife, Yvonne at Montreuil-sur-Mer oil on canvas signed lower left h 76.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Crampton_Gore_-_Interior_with_the_Artist%27s_Wife,_Yvonne_at_Montreuil-sur-Mer_oil_on_canvas_signed_lower_left_h_76.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "si-joint-pain-pelvic-asymmetry-myth-stability",
@@ -5779,28 +5621,28 @@
       {
         "title": "The sacroiliac joint: an overview of its anatomy, function and potential clinical implications",
         "publisher": "Journal of Anatomy (Vleeming et al.)",
-        "year": 2012,
+        "year": "2012",
         "url": "https://pubmed.ncbi.nlm.nih.gov/22994881/",
         "takeaway": "Definitive anatomical review establishing the form-closure and force-closure model and confirming minimal true motion at the adult SI joint."
       },
       {
         "title": "A radiostereometric analysis of movements of the sacroiliac joints during the standing hip flexion test",
         "publisher": "Spine (Sturesson et al.)",
-        "year": 2000,
+        "year": "2000",
         "url": "https://pubmed.ncbi.nlm.nih.gov/10703111/",
         "takeaway": "Implanted metallic marker imaging showed SI joint motion averages ~0.2–2 degrees, debunking claims that manual palpation detects 'slipped' pelvic bones."
       },
       {
         "title": "Diagnosis of sacroiliac joint pain: validity of individual provocation tests and composites of tests",
         "publisher": "Manual Therapy (Laslett et al.)",
-        "year": 2005,
+        "year": "2005",
         "url": "https://pubmed.ncbi.nlm.nih.gov/16038856/",
         "takeaway": "Established that >=3 positive pain-provocation tests accurately identify fluoroscopically confirmed SI joint pain far better than palpation asymmetry tests."
       },
       {
-        "title": "2019 Update of the American College of Rheumatology/Spondylitis Association of America Recommendations for Ankylosing Spondylitis and Nonradiographic Axial Spondyloarthritis",
+        "title": "2019 Update of the American College of Rheumatology/Spondylitis Association of America/Spondyloarthritis Research and Treatment Network Recommendations for the Treatment of Ankylosing Spondylitis and Nonradiographic Axial Spondyloarthritis",
         "publisher": "Arthritis & Rheumatology (Ward et al.)",
-        "year": 2019,
+        "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31436036/",
         "takeaway": "Guides timely clinical recognition and medical management of inflammatory sacroiliitis when buttock pain shows classic inflammatory red flags."
       }
@@ -5814,20 +5656,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:X-ray_of_sacroiliac_joint_widening_and_calcifications_of_renal_osteodystrophy.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Gray320.png",
-        "alt": "Gray320 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray320.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray320.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Gray344.png",
-        "alt": "Gray344 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray344.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray344.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Dual_Energy_CT_images_with_gout_tophi_shown_in_green.jpg",
+        "alt": "Dual Energy CT images with gout tophi shown in green — reference image",
+        "caption": "Reference image: Dual Energy CT images with gout tophi shown in green.",
+        "credit": "Wikimedia Commons (CC BY 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dual_Energy_CT_images_with_gout_tophi_shown_in_green.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "ocular-migraine-zig-zag-shimmering-vision",
@@ -6042,57 +5878,58 @@
     },
     "references": [
       {
-        "title": "The International Classification of Headache Disorders, 3rd edition (ICHD-3): Migraine with Aura",
+        "title": "Headache Classification Committee of the International Headache Society (IHS) The International Classification of Headache Disorders, 3rd edition",
         "publisher": "International Headache Society / Cephalalgia",
-        "year": 2018,
+        "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29368949/",
         "takeaway": "Defines diagnostic criteria separating typical binocular cortical visual aura (5–60 min gradual spread) from rare monocular retinal migraine."
       },
       {
         "title": "Management of Central Retinal Artery Occlusion: A Scientific Statement From the American Heart Association",
         "publisher": "Stroke / American Heart Association (Mac Grory et al.)",
-        "year": 2021,
+        "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33677974/",
         "takeaway": "Classifies sudden painless monocular retinal ischemia as an acute stroke equivalent requiring immediate emergency stroke-center triage."
       },
       {
-        "title": "Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern",
+        "title": "Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern®",
         "publisher": "Ophthalmology / American Academy of Ophthalmology (Flaxel et al.)",
-        "year": 2020,
+        "year": "2020",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31757500/",
         "takeaway": "Details urgent evaluation criteria for acute monocular flashes and floaters to detect retinal tears before sight-threatening detachment develops."
       },
       {
         "title": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024",
         "publisher": "CDC MMWR Recommendations and Reports (Nguyen et al.)",
-        "year": 2024,
+        "year": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39106314/",
         "takeaway": "Reaffirms Category 4 contraindication for combined estrogen-progestin contraceptives in patients with migraine with aura due to elevated stroke risk."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Brodmann_areas_17_18_19.png",
-        "alt": "Brodmann areas 17 18 19 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Brodmann areas 17 18 19.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brodmann_areas_17_18_19.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Flickering_scotoma.png",
+        "alt": "Flickering scotoma — reference image",
+        "caption": "Reference image: Flickering scotoma.",
+        "credit": "Wikimedia Commons (Public domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickering_scotoma.png"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/FundusPhotoAntha.jpg",
-        "alt": "FundusPhotoAntha — scientific reference image",
-        "caption": "Clinical & scientific reference plate: FundusPhotoAntha.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FundusPhotoAntha.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Scintillating_scotoma_-_play.jpg",
+        "alt": "Scintillating scotoma - play — reference image",
+        "caption": "Reference image: Scintillating scotoma - play.",
+        "credit": "Wikimedia Commons (CC0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scintillating_scotoma_-_play.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/FundusPhotoAnthaL.jpg",
-        "alt": "FundusPhotoAnthaL — scientific reference image",
-        "caption": "Clinical & scientific reference plate: FundusPhotoAnthaL.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FundusPhotoAnthaL.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/ScintillatingScotoma3.jpg",
+        "alt": "ScintillatingScotoma3 — reference image",
+        "caption": "Reference image: ScintillatingScotoma3.",
+        "credit": "Wikimedia Commons (Public domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ScintillatingScotoma3.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "high-lpa-genetic-cholesterol-action-plan",
@@ -6309,40 +6146,33 @@
       {
         "title": "A focused update to the 2019 NLA scientific statement on use of lipoprotein(a) in clinical practice",
         "publisher": "Journal of Clinical Lipidology / National Lipid Association (Koschinsky et al.)",
-        "year": 2024,
+        "year": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38565461/",
         "takeaway": "Recommends universal once-in-a-lifetime adult Lp(a) testing, cascade family screening, and aggressive global LDL-C/risk-factor management for levels >=125 nmol/L."
       },
       {
         "title": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement",
         "publisher": "European Heart Journal (Kronenberg et al.)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36036785/",
         "takeaway": "Quantifies the continuous causal link between Lp(a), coronary events, and aortic stenosis, demonstrating how early global risk reduction offsets inherited risk."
       },
       {
-        "title": "Lipoprotein(a): A Genetically Determined, Causal, and Prevalent Risk Factor for Atherosclerotic Cardiovascular Disease: A Scientific Statement From the AHA",
+        "title": "Lipoprotein(a): A Genetically Determined, Causal, and Prevalent Risk Factor for Atherosclerotic Cardiovascular Disease: A Scientific Statement From the American Heart Association",
         "publisher": "Arteriosclerosis, Thrombosis, and Vascular Biology (Reyes-Soffer et al.)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34647487/",
         "takeaway": "Summarizes LPA genetics, assay standardization in nmol/L, oxidized phospholipid pathology, and emerging RNA-targeted therapeutics."
       },
       {
-        "title": "Effects of Extended-Release Niacin with Laropiprant in High-Risk Patients (HPS2-THRIVE)",
+        "title": "Effects of extended-release niacin with laropiprant in high-risk patients",
         "publisher": "New England Journal of Medicine",
-        "year": 2014,
+        "year": "2014",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25014686/",
         "takeaway": "Landmark randomized trial of 25,673 patients proving niacin failed to lower vascular events while significantly increasing serious adverse effects."
       }
     ],
     "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Reversal_of_Coronary_Artery_Disease.jpg",
-        "alt": "Reversal of Coronary Artery Disease — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Reversal of Coronary Artery Disease.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reversal_of_Coronary_Artery_Disease.jpg"
-      },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Aortic_stenosis_rheumatic%2C_gross_pathology_20G0014_lores.jpg",
         "alt": "Aortic stenosis rheumatic, gross pathology 20G0014 lores — scientific reference image",
@@ -6357,7 +6187,8 @@
         "credit": "Wikimedia Commons (CC BY 2.5)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heart_coronary_artery_lesion.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "rocky-mountain-spotted-fever-dog-tick-urgency",
@@ -6572,16 +6403,16 @@
     },
     "references": [
       {
-        "title": "Diagnosis and Management of Tickborne Rickettsial Diseases: Rocky Mountain Spotted Fever and Other Spotted Fever Group Rickettsioses, Ehrlichioses, and Anaplasmosis — United States",
+        "title": "Diagnosis and Management of Tickborne Rickettsial Diseases: Rocky Mountain Spotted Fever and Other Spotted Fever Group Rickettsioses, Ehrlichioses, and Anaplasmosis - United States",
         "publisher": "CDC MMWR Recommendations and Reports (Biggs et al.)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27172113/",
         "takeaway": "Definitive federal clinical practice guideline directing immediate empiric doxycycline for all ages on clinical suspicion without awaiting rash or serology."
       },
       {
-        "title": "No Visible Dental Staining in Children Treated with Doxycycline for Suspected Rocky Mountain Spotted Fever",
+        "title": "No visible dental staining in children treated with doxycycline for suspected Rocky Mountain Spotted Fever",
         "publisher": "The Journal of Pediatrics (Todd et al.)",
-        "year": 2015,
+        "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25794784/",
         "takeaway": "CDC-led pediatric dental evaluation proving short courses of doxycycline in children under 8 cause zero permanent tooth staining or enamel hypoplasia."
       },
@@ -6602,13 +6433,6 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Rhipicephalus_sanguineus.png",
-        "alt": "Rhipicephalus sanguineus — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Rhipicephalus sanguineus.",
-        "credit": "Wikimedia Commons (Attribution)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhipicephalus_sanguineus.png"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Rocky_mountain_spotted_fever.jpg",
         "alt": "Rocky mountain spotted fever — scientific reference image",
         "caption": "Clinical & scientific reference plate: Rocky mountain spotted fever.",
@@ -6622,7 +6446,8 @@
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Dog_Tick_(Dermacentor_variabilis)_-_Kitchener,_Ontario_2019-06-15_(01).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "essential-oil-diffusers-asthma-pets-voc-safety",
@@ -6837,23 +6662,9 @@
     },
     "references": [
       {
-        "title": "Concentrated Tea Tree Oil Toxicosis in Dogs and Cats: 443 Cases (2002–2012)",
-        "publisher": "Journal of the American Veterinary Medical Association (Khan et al.)",
-        "year": 2014,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/24344859/",
-        "takeaway": "Documents 443 ASPCA Poison Control cases confirming severe neurological depression, ataxia, tremors, and elevated liver enzymes in pets exposed to tea tree oil."
-      },
-      {
-        "title": "Volatile Organic Compounds From Essential Oil Diffusers and Secondary Organic Aerosol Formation",
-        "publisher": "Atmospheric Environment (Su et al.)",
-        "year": 2007,
-        "url": "https://doi.org/10.1016/j.atmosenv.2006.10.025",
-        "takeaway": "Demonstrates that indoor essential oil diffusion releases high monoterpene VOC concentrations that react with ozone to form secondary ultrafine aerosols."
-      },
-      {
-        "title": "Fragranced Consumer Products: Exposures and Effects From Emissions",
+        "title": "Fragranced consumer products: exposures and effects from emissions",
         "publisher": "Air Quality, Atmosphere & Health (Steinemann)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27867426/",
         "takeaway": "Shows 'natural' and essential-oil-based fragranced emissions release comparable hazardous VOCs and trigger significant respiratory and migraine symptoms in sensitive populations."
       },
@@ -6863,31 +6674,24 @@
         "year": 2024,
         "url": "https://www.aspca.org/news/essentials-essential-oils-around-pets",
         "takeaway": "Outlines pet-specific toxicities, feline glucuronidation deficits, bird air-sac hazards, and safe household practices around diffused oils."
+      },
+      {
+        "title": "Volatile organic compound and particle emissions from the use of tea tree oil in essential oil diffusers",
+        "publisher": "Journal of occupational and environmental hygiene (PubMed)",
+        "year": "2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41004428/",
+        "takeaway": "A household simulation found a heat diffuser running tea tree oil raised terpene levels above some long-term exposure limits."
+      },
+      {
+        "title": "Toxicity of melaleuca oil and related essential oils applied topically on dogs and cats",
+        "publisher": "Veterinary and human toxicology (PubMed)",
+        "year": "1994",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8197716/",
+        "takeaway": "Poison-control reports describe melaleuca (tea tree) oil toxicosis in dogs and cats after skin application, with depression, weakness and tremors."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/YlangYlangEssentialOil.png",
-        "alt": "YlangYlangEssentialOil — scientific reference image",
-        "caption": "Clinical & scientific reference plate: YlangYlangEssentialOil.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:YlangYlangEssentialOil.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/OliveOil.png",
-        "alt": "OliveOil — scientific reference image",
-        "caption": "Clinical & scientific reference plate: OliveOil.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:OliveOil.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/SesameSeedOil.png",
-        "alt": "SesameSeedOil — scientific reference image",
-        "caption": "Clinical & scientific reference plate: SesameSeedOil.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SesameSeedOil.png"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "small-talk-deep-conversation-fast-friends-study",
@@ -6997,14 +6801,6 @@
           "thumbnailUrl": "https://i.ytimg.com/vi/MjdyQCxfwrM/hqdefault.jpg"
         },
         {
-          "videoId": "_DXU85ZjA1g",
-          "title": "7 Signs Someone Likes You More Than You Think",
-          "format": "Short",
-          "channelOrAngle": "PsyExplore",
-          "url": "https://www.youtube.com/watch?v=_DXU85ZjA1g",
-          "thumbnailUrl": "https://i.ytimg.com/vi/_DXU85ZjA1g/hqdefault.jpg"
-        },
-        {
           "videoId": "KOe4LQeOfGc",
           "title": "Becoming Social Is Easy (Psychology of Socialising)",
           "format": "Short",
@@ -7104,55 +6900,34 @@
       {
         "title": "The Liking Gap in Conversations: Do People Like Us More Than We Think?",
         "publisher": "Psychological Science (Boothby, Cooney, Sandstrom, & Clark)",
-        "year": 2018,
+        "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30183512/",
         "takeaway": "Five experimental and field studies proving people routinely underestimate how much conversation partners like them across strangers, workshops, and roommates."
       },
       {
-        "title": "Overly Shallow?: Miscalibrated Expectations Create a Barrier to Deeper Conversation",
-        "publisher": "Journal of Personality and Social Psychology (Kardas, Kumar, & Epley)",
-        "year": 2022,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/34591502/",
-        "takeaway": "Twelve experiments (>1,800 participants) showing strangers underestimate how warmly deeper questions will be received and overestimate awkwardness."
-      },
-      {
-        "title": "It Doesn't Hurt to Ask: Question-Asking Increases Liking",
+        "title": "It doesn't hurt to ask: Question-asking increases liking",
         "publisher": "Journal of Personality and Social Psychology (Huang et al.)",
-        "year": 2017,
+        "year": "2017",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28447835/",
         "takeaway": "Demonstrates that asking responsive follow-up questions significantly increases interpersonal liking in both laboratory chats and real-world speed dating."
       },
       {
         "title": "Social Interactions and Well-Being: The Surprising Power of Weak Ties",
         "publisher": "Personality and Social Psychology Bulletin (Sandstrom & Dunn)",
-        "year": 2014,
+        "year": "2014",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24769739/",
         "takeaway": "Shows everyday brief friendly exchanges with acquaintances and strangers reliably increase daily happiness and sense of social belonging."
+      },
+      {
+        "title": "It helps to ask: The cumulative benefits of asking follow-up questions",
+        "publisher": "Journal of personality and social psychology (PubMed)",
+        "year": "2019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31714109/",
+        "takeaway": "The authors report that asking more questions, especially follow-up questions, increased liking of the asker across three studies."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Madge_Cafe_-_Pan_De_Ciosa.jpg",
-        "alt": "Madge Cafe - Pan De Ciosa — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Madge Cafe - Pan De Ciosa.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madge_Cafe_-_Pan_De_Ciosa.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Madge_Cafe_-_Suman_Latik_2.jpg",
-        "alt": "Madge Cafe - Suman Latik 2 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Madge Cafe - Suman Latik 2.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madge_Cafe_-_Suman_Latik_2.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Madge_Cafe_-_Suman_Latik.jpg",
-        "alt": "Madge Cafe - Suman Latik — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Madge Cafe - Suman Latik.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madge_Cafe_-_Suman_Latik.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "managing-underperformance-pip-clarity-fairness",
@@ -7367,57 +7142,36 @@
     },
     "references": [
       {
-        "title": "The Effects of Feedback Interventions on Performance: A Historical Review, a Meta-Analysis, and a Preliminary Feedback Intervention Theory",
+        "title": "The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory",
         "publisher": "Psychological Bulletin (Kluger & DeNisi)",
-        "year": 1996,
+        "year": "1996",
         "url": "https://doi.org/10.1037/0033-2909.119.2.254",
         "takeaway": "Meta-analysis of 131 studies proving task-focused behavioral feedback boosts performance while ego-threatening personal criticism backfires in ~1/3 of interventions."
       },
       {
-        "title": "Building a Practically Useful Theory of Goal Setting and Task Motivation: A 35-Year Odyssey",
+        "title": "Building a practically useful theory of goal setting and task motivation. A 35-year odyssey",
         "publisher": "American Psychologist (Locke & Latham)",
-        "year": 2002,
+        "year": "2002",
         "url": "https://pubmed.ncbi.nlm.nih.gov/12237980/",
         "takeaway": "Synthesizes decades of controlled trials demonstrating that specific, attainable written goals plus timely feedback dramatically outperform vague performance expectations."
       },
       {
-        "title": "Justice at the Millennium: A Meta-Analytic Review of 25 Years of Organizational Justice Research",
+        "title": "Justice at the millennium: a meta-analytic review of 25 years of organizational justice research",
         "publisher": "Journal of Applied Psychology (Colquitt et al.)",
-        "year": 2001,
+        "year": "2001",
         "url": "https://pubmed.ncbi.nlm.nih.gov/11419803/",
         "takeaway": "Establishes how procedural consistency, advance notice, voice, and respectful explanations predict trust and constructive reactions even to tough outcomes."
       },
       {
         "title": "Psychological Safety and Learning Behavior in Work Teams",
         "publisher": "Administrative Science Quarterly (Edmondson)",
-        "year": 1999,
+        "year": "1999",
         "url": "https://doi.org/10.2307/2666999",
         "takeaway": "Shows high-performing teams pair candid error discussion and high accountability with interpersonal respect rather than silent avoidance."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Duke2001PresidentBush.jpg",
-        "alt": "Duke2001PresidentBush — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Duke2001PresidentBush.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duke2001PresidentBush.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "dopamine-menu-healthy-breaks-screen-free-rest",
@@ -7632,32 +7386,32 @@
     },
     "references": [
       {
-        "title": "'Give me a break!' A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance",
+        "title": "\"Give me a break!\" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance",
         "publisher": "PLOS ONE (Albulescu et al.)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36044424/",
         "takeaway": "Meta-analysis of 22 studies (N=2,335) proving micro-breaks <=10 minutes significantly increase vigor and reduce fatigue, with longer detached breaks aiding complex performance."
       },
       {
-        "title": "Why cell phone breaks don't recharge the brain: The depleting effect of smartphone breaks during cognitive tasks",
-        "publisher": "Journal of Behavioral Addictions (Kang & Kurtzberg)",
-        "year": 2019,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/31257925/",
-        "takeaway": "Controlled experiment demonstrating smartphone breaks resulted in 22% fewer solved problems and 19% slower speed—mirroring taking no break at all."
-      },
-      {
-        "title": "Give Your Ideas Some Legs: The Positive Effect of Walking on Creative Thinking",
+        "title": "Give your ideas some legs: the positive effect of walking on creative thinking",
         "publisher": "Journal of Experimental Psychology: Learning, Memory, and Cognition (Oppezzo & Schwartz)",
-        "year": 2014,
+        "year": "2014",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24749966/",
         "takeaway": "Four Stanford experiments showing brief walking (indoors or outdoors) increased creative divergent thinking output by an average of ~60% over sitting."
       },
       {
-        "title": "Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity",
+        "title": "Brain Drain: The Mere Presence of One’s Own Smartphone Reduces Available Cognitive Capacity",
         "publisher": "Journal of the Association for Consumer Research (Ward et al.)",
-        "year": 2017,
+        "year": "2017",
         "url": "https://doi.org/10.1086/691462",
         "takeaway": "Demonstrates that keeping a smartphone in another room—rather than face-down on the desk—measurably frees working memory and fluid attention."
+      },
+      {
+        "title": "Fatigue, boredom and objectively measured smartphone use at work",
+        "publisher": "Royal Society open science (PubMed)",
+        "year": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34295513/",
+        "takeaway": "In 83 PhD candidates, fatigue and boredom were reported as higher after smartphone use at work, suggesting phone breaks may have costs."
       }
     ],
     "visualGallery": [
@@ -7669,20 +7423,21 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_matrix.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Keylogger-screen-capture-example.png",
+        "alt": "Keylogger-screen-capture-example — reference image",
+        "caption": "Reference image: Keylogger-screen-capture-example.",
+        "credit": "Wikimedia Commons (MPL 1.1)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keylogger-screen-capture-example.png"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/RestingStateModels.jpg",
+        "alt": "RestingStateModels — reference image",
+        "caption": "Reference image: RestingStateModels.",
+        "credit": "Wikimedia Commons (CC BY 2.5)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RestingStateModels.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "polyvagal-theory-pop-psychology-vs-autonomic-facts",
@@ -7899,28 +7654,28 @@
       {
         "title": "Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory",
         "publisher": "Biological Psychology (Grossman)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37230290/",
         "takeaway": "Rigorous physiological and evolutionary evaluation demonstrating that Polyvagal Theory's core anatomical and RSA claims contradict established vertebrate neuroscience."
       },
       {
         "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
         "publisher": "Cell Reports Medicine (Balban et al.)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36630953/",
         "takeaway": "Stanford RCT proving 5 minutes/day of cyclic physiological sighing lowers resting respiratory rate and improves daily mood more strongly than mindfulness meditation."
       },
       {
-        "title": "Heart Rate Variability Biofeedback Improves Emotional and Physical Health and Performance: A Systematic Review and Meta-Analysis",
+        "title": "Heart Rate Variability Biofeedback Improves Emotional and Physical Health and Performance: A Systematic Review and Meta Analysis",
         "publisher": "Applied Psychophysiology and Biofeedback (Lehrer et al.)",
-        "year": 2020,
+        "year": "2020",
         "url": "https://pubmed.ncbi.nlm.nih.gov/32385728/",
         "takeaway": "Meta-analysis of 58 trials confirming slow resonance-frequency breathing reliably lowers stress, anxiety, and depressive symptoms via established baroreflex mechanisms."
       },
       {
         "title": "Autonomic determinism: the modes of autonomic control, the doctrine of autonomic space, and the laws of autonomic constraint",
         "publisher": "Psychological Review (Berntson, Cacioppo, & Quigley)",
-        "year": 1991,
+        "year": "1991",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1660159/",
         "takeaway": "Foundational mainstream neuroscience framework proving sympathetic and parasympathetic systems operate dynamically in co-activation rather than as a rigid one-way ladder."
       }
@@ -7934,19 +7689,20 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_brainstem_anterior_view_description_2.JPG"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Langley%27s_Classification_Tree_his_book_%22The_Autonomic_Nervous_System%22_%281921%29.png",
-        "alt": "Langley's Classification Tree his book \"The Autonomic Nervous System\" (1921) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Langley's Classification Tree his book \"The Autonomic Nervous System\" (1921).",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Langley%27s_Classification_Tree_his_book_%22The_Autonomic_Nervous_System%22_(1921).png"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/The_Autonomic_Nervous_System_ku.jpg",
         "alt": "The Autonomic Nervous System ku — scientific reference image",
         "caption": "Clinical & scientific reference plate: The Autonomic Nervous System ku.",
         "credit": "Wikimedia Commons (CC0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Autonomic_Nervous_System_ku.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Fimmu-11-01648-g002.jpg",
+        "alt": "Fimmu-11-01648-g002 — reference image",
+        "caption": "Reference image: Fimmu-11-01648-g002.",
+        "credit": "Wikimedia Commons (CC BY 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fimmu-11-01648-g002.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   }
 ]

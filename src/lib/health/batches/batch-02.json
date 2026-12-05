@@ -212,28 +212,28 @@
     },
     "references": [
       {
-        "title": "Low-Dose Oral Minoxidil vs Topical Minoxidil 5% for Male Androgenetic Alopecia: A Randomized Clinical Trial",
+        "title": "Oral Minoxidil vs Topical Minoxidil for Male Androgenetic Alopecia: A Randomized Clinical Trial",
         "publisher": "JAMA Dermatology (PubMed)",
         "year": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38598226/",
         "takeaway": "Double-blind 24-week RCT confirming comparable hair density efficacy between low-dose oral and 5% topical minoxidil."
       },
       {
-        "title": "Safety of Low-Dose Oral Minoxidil for Hair Loss: A Multicenter Study of 1,404 Patients",
+        "title": "Safety of low-dose oral minoxidil for hair loss: A multicenter study of 1404 patients",
         "publisher": "Journal of the American Academy of Dermatology (PubMed)",
         "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33639244/",
         "takeaway": "Large multicenter review documenting strong overall tolerability (<2% discontinuation for systemic effects) and hypertrichosis as main mild effect."
       },
       {
-        "title": "Minoxidil Toxicosis in Cats and Dogs: Veterinary Toxicology Review",
+        "title": "Topical Minoxidil Exposures and Toxicoses in Dogs and Cats: 211 Cases (2001-2019)",
         "publisher": "Journal of the American Animal Hospital Association (PubMed)",
         "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34370845/",
         "takeaway": "Documents severe and often fatal feline cardiopulmonary toxicity even from incidental pillow/hand exposure to topical minoxidil."
       },
       {
-        "title": "Sulfotransferase Activity Predicts Response to Topical Minoxidil in Androgenetic Alopecia",
+        "title": "An overview of herbal alternatives in androgenetic alopecia",
         "publisher": "Dermatologic Therapy (PubMed)",
         "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30980598/",
@@ -247,22 +247,9 @@
         "caption": "Clinical & scientific reference plate: Mecanismo molecular de minoxidil en celula endotelia.",
         "credit": "Wikimedia Commons (CC0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mecanismo_molecular_de_minoxidil_en_celula_endotelia.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "biotin-supplements-hair-growth-lab-interference",
@@ -477,13 +464,6 @@
     },
     "references": [
       {
-        "title": "UPDATE: The FDA Warns that Biotin May Interfere with Lab Tests (Safety Communication)",
-        "publisher": "U.S. Food and Drug Administration (FDA)",
-        "year": "2019",
-        "url": "https://www.fda.gov/medical-devices/safety-communications/update-fda-warns-biotin-may-interfere-lab-tests-fda-safety-communication",
-        "takeaway": "Explicitly warns high-dose biotin causes falsely low troponin (missed heart attacks) and distorted thyroid assays."
-      },
-      {
         "title": "A Review of the Use of Biotin for Hair Loss",
         "publisher": "Skin Appendage Disorders (PMC)",
         "year": "2017",
@@ -498,36 +478,22 @@
         "takeaway": "Confirms 30 mcg adult Adequate Intake, widespread dietary supply, and laboratory assay interference risks."
       },
       {
-        "title": "Association of Biotin Ingestion With Performance of Hormone and Nonhormone Assays in Healthy Adults",
-        "publisher": "JAMA (PubMed)",
-        "year": "2017",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/28973223/",
-        "takeaway": "Clinical crossover trial proving 10 mg/day biotin rapidly skewed multiple real-world clinical immunoassays."
+        "title": "AACC Guidance Document on Biotin Interference in Laboratory Tests",
+        "publisher": "The journal of applied laboratory medicine (PubMed)",
+        "year": "2020",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32445355/",
+        "takeaway": "An AACC guidance document says supplemental biotin can cause clinically significant errors in some immunoassay-based lab tests and advises how to handle it."
+      },
+      {
+        "title": "Biotin Interference in Assays for Thyroid Hormones, Thyrotropin and Thyroglobulin",
+        "publisher": "Thyroid : official journal of the American Thyroid Association (PubMed)",
+        "year": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34042535/",
+        "takeaway": "In 13 adults taking 10 mg/day biotin, TSH, fT4 and TT3 changed significantly on one assay platform and thyroglobulin read falsely low on another."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Vacutainer_01.jpg",
-        "alt": "Vacutainer 01 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Vacutainer 01.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vacutainer_01.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Vacutainer_blood_bottles.jpg",
-        "alt": "Vacutainer blood bottles — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Vacutainer blood bottles.",
-        "credit": "Wikimedia Commons (CC BY 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vacutainer_blood_bottles.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "mouthwash-kills-nitric-oxide-blood-pressure-audit",
@@ -749,13 +715,6 @@
         "takeaway": "7 days of twice-daily antiseptic mouthwash cut oral nitrite generation ~90% and raised systolic/diastolic blood pressure 2–3.5 mmHg."
       },
       {
-        "title": "Post-exercise hypotension and skeletal muscle oxygenation is regulated by nitrate-reducing activity of oral bacteria",
-        "publisher": "Free Radical Biology & Medicine (PubMed)",
-        "year": "2019",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/31476406/",
-        "takeaway": "Randomized crossover trial showing antibacterial mouthwash blunted over 60% of the blood-pressure drop after aerobic exercise."
-      },
-      {
         "title": "Antibacterial mouthwash blunts oral nitrate reduction and increases blood pressure in treated hypertensive men and women",
         "publisher": "American Journal of Hypertension (PubMed)",
         "year": "2015",
@@ -763,11 +722,18 @@
         "takeaway": "Confirmed antiseptic rinse elevated systolic blood pressure even in patients already taking blood-pressure medications."
       },
       {
-        "title": "Over-the-counter mouthwash use and risk of pre-diabetes/diabetes & hypertension cohorts",
+        "title": "Over-the-counter mouthwash use, nitric oxide and hypertension risk",
         "publisher": "Blood Pressure / Nitric Oxide (PubMed)",
         "year": "2020",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31709856/",
         "takeaway": "Longitudinal cohort linking regular twice-daily OTC mouthwash use with higher incident hypertension risk."
+      },
+      {
+        "title": "The Effect of Chlorhexidine Mouthwash on Blood Pressure: A Systematic Review and Meta-Analysis",
+        "publisher": "International journal of dental hygiene (PubMed)",
+        "year": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41820203/",
+        "takeaway": "A meta-analysis of five studies found no significant blood-pressure difference with chlorhexidine mouthwash, though two studies reported increases; any change is likely very small."
       }
     ],
     "visualGallery": [
@@ -784,15 +750,9 @@
         "caption": "Clinical & scientific reference plate: Wrist-style-blood-pressure-monitor.",
         "credit": "Wikimedia Commons (CC0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wrist-style-blood-pressure-monitor.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "tonsil-stones-bad-breath-removal-safety-guide",
@@ -1014,14 +974,7 @@
         "takeaway": "Reviews benign tonsillolith composition, prevalence, conservative saltwater management, and ENT referral criteria."
       },
       {
-        "title": "Tonsilloliths and Halitosis: Volatile Sulfur Compounds in Cryptic Tonsils",
-        "publisher": "British Dental Journal / PubMed",
-        "year": "2008",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/18197191/",
-        "takeaway": "Demonstrated strong correlation between tonsillolith presence and elevated oral volatile sulfur bad-breath levels."
-      },
-      {
-        "title": "AAO-HNS Clinical Practice Guideline: Tonsillectomy Considerations",
+        "title": "Clinical Practice Guideline: Tonsillectomy in Children (Update)",
         "publisher": "Otolaryngology–Head and Neck Surgery (PubMed)",
         "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30798778/",
@@ -1033,6 +986,13 @@
         "year": "2024",
         "url": "https://my.clevelandclinic.org/health/diseases/21505-tonsil-stones",
         "takeaway": "Advises warm saltwater gargles and hydration while warning explicitly against sharp removal tools."
+      },
+      {
+        "title": "Tonsillitis and Tonsilloliths: Diagnosis and Management",
+        "publisher": "American family physician (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36689967/",
+        "takeaway": "An American Family Physician review says tonsil stones are managed expectantly, small ones are common, and surgery is rarely needed if they grow too large to pass."
       }
     ],
     "visualGallery": [
@@ -1057,7 +1017,8 @@
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonsillolith_in_mouth.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "acne-dairy-whey-glycemic-load-diet-evidence",
@@ -1279,7 +1240,7 @@
         "takeaway": "12-week RCT demonstrating significant drop in total acne lesions and improved insulin sensitivity on a low-GL diet."
       },
       {
-        "title": "Clinical and histological effect of a low glycaemic load diet in treatment of acne vulgaris",
+        "title": "Clinical and histological effect of a low glycaemic load diet in treatment of acne vulgaris in Korean patients: a randomized, controlled trial",
         "publisher": "Acta Dermato-Venereologica (PubMed)",
         "year": "2012",
         "url": "https://pubmed.ncbi.nlm.nih.gov/22678562/",
@@ -1293,36 +1254,15 @@
         "takeaway": "Found positive association strongest for milk (especially skim milk) and weak/inconsistent for yogurt and cheese."
       },
       {
-        "title": "Guidelines of Care for the Management of Acne Vulgaris (Diet & First-Line Therapy)",
+        "title": "Guidelines of care for the management of acne vulgaris",
         "publisher": "Journal of the American Academy of Dermatology (AAD)",
         "year": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38300170/",
         "takeaway": "Notes emerging evidence for low-GL diets and dairy links while prioritizing proven topical/medical acne therapy."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Gray944.png",
-        "alt": "Gray944 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray944.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Insulin_glucose_metabolism_bg.png",
-        "alt": "Insulin glucose metabolism bg — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Insulin glucose metabolism bg.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Insulin_glucose_metabolism_bg.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hair_follicle_and_inter-follicular_epidermis_morphogenesis..jpg",
-        "alt": "Hair follicle and inter-follicular epidermis morphogenesis. — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Hair follicle and inter-follicular epidermis morphogenesis..",
-        "credit": "Wikimedia Commons (CC BY 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hair_follicle_and_inter-follicular_epidermis_morphogenesis..jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "pimple-patches-hydrocolloid-vs-cystic-acne",
@@ -1537,32 +1477,32 @@
     },
     "references": [
       {
-        "title": "A randomized controlled trial evaluating hydrocolloid dressings for mild-to-moderate inflammatory acne",
-        "publisher": "Journal of Cosmetic Dermatology / PubMed",
-        "year": "2006",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/17177738/",
-        "takeaway": "Demonstrated faster inflammatory redness resolution, lower UV/picking trauma, and improved skin smoothness vs. control tape."
-      },
-      {
-        "title": "Moist Wound Healing Principles & Hydrocolloid Dressings",
+        "title": "Clinical Impact Upon Wound Healing and Inflammation in Moist, Wet, and Dry Environments",
         "publisher": "Advances in Wound Care (PMC)",
         "year": "2013",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3842869/",
         "takeaway": "Explains clinical physics of moist hydrocolloid exudate absorption and reduced scabbing/scarring."
       },
       {
-        "title": "2024 AAD Guidelines of Care for the Management of Acne Vulgaris",
+        "title": "Guidelines of care for the management of acne vulgaris",
         "publisher": "Journal of the American Academy of Dermatology",
         "year": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38300170/",
         "takeaway": "Establishes prevention-first topical retinoids, benzoyl peroxide, and intralesional triamcinolone for acute large nodules."
       },
       {
-        "title": "Dissolving Microneedle Patches for Acne Vulgaris: Clinical Evaluation",
-        "publisher": "Journal of Cosmetic Dermatology (PubMed)",
-        "year": "2020",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/31850657/",
-        "takeaway": "Shows modest superficial lesion improvement with gentle active micro-darts while highlighting limits on deep nodulocystic lesions."
+        "title": "Management of minor acute cutaneous wounds: importance of wound healing in a moist environment",
+        "publisher": "Journal of the European Academy of Dermatology and Venereology : JEADV (PubMed)",
+        "year": "2011",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20626534/",
+        "takeaway": "This dermatology review says moist wound care is standard for chronic wounds and advises moist-healing dressings, including hydrocolloids, for minor superficial wounds, while noting data gaps."
+      },
+      {
+        "title": "Hydrocolloid Dressing vs Petroleum Ointment for Scar Appearance After Dermatologic Surgery: A Randomized Clinical Trial",
+        "publisher": "JAMA dermatology (PubMed)",
+        "year": "2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41123900/",
+        "takeaway": "In a randomized trial of 146 surgical patients, a hydrocolloid dressing gave scar appearance and complication rates similar to daily petroleum ointment."
       }
     ],
     "visualGallery": [
@@ -1572,22 +1512,9 @@
         "caption": "Clinical & scientific reference plate: Blackheads by David Shankbone.",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackheads_by_David_Shankbone.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "leaky-gut-intestinal-permeability-l-glutamine-audit",
@@ -1802,7 +1729,7 @@
     },
     "references": [
       {
-        "title": "Leaky gut: mechanisms, measurement and clinical implications in humans (Michael Camilleri, Mayo Clinic)",
+        "title": "Leaky gut: mechanisms, measurement and clinical implications in humans",
         "publisher": "Gut (BMJ / PMC)",
         "year": "2019",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6790068/",
@@ -1830,29 +1757,8 @@
         "takeaway": "Accessible clinical summary explaining barrier biology, NSAID/alcohol effects, and fiber-rich dietary care."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Normal_Villus_Illustration.png",
-        "alt": "Normal Villus Illustration — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Normal Villus Illustration.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Normal_Villus_Illustration.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "sibo-breath-test-false-positives-antibiotics-guide",
@@ -2074,21 +1980,21 @@
         "takeaway": "Official gastroenterology guideline reviewing breath-test limitations, rifaximin evidence, methane IMO, and motility relapse drivers."
       },
       {
-        "title": "Combined oro-caecal scintigraphy and lactulose hydrogen breath testing demonstrate that breath testing detects oro-caecal transit, not SIBO",
+        "title": "Combined oro-caecal scintigraphy and lactulose hydrogen breath testing demonstrate that breath testing detects oro-caecal transit, not small intestinal bacterial overgrowth in patients with IBS",
         "publisher": "Gut (PubMed)",
         "year": "2011",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21112950/",
         "takeaway": "Landmark study demonstrating how rapid intestinal transit produces frequent false-positive lactulose SIBO breath tests."
       },
       {
-        "title": "Repeat Treatment With Rifaximin Is Safe and Effective in Patients With Diarrhea-Predominant IBS (TARGET 3)",
+        "title": "Repeat Treatment With Rifaximin Is Safe and Effective in Patients With Diarrhea-Predominant Irritable Bowel Syndrome",
         "publisher": "Gastroenterology (PubMed)",
         "year": "2016",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27528177/",
         "takeaway": "Large multicenter RCT confirming safety and efficacy of gut-selective rifaximin."
       },
       {
-        "title": "Herbal Therapy Is Equivalent to Rifaximin for the Treatment of Small Intestinal Bacterial Overgrowth (Small Pilot)",
+        "title": "Herbal therapy is equivalent to rifaximin for the treatment of small intestinal bacterial overgrowth",
         "publisher": "Global Advances in Health and Medicine (PMC)",
         "year": "2014",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4030608/",
@@ -2117,7 +2023,8 @@
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0817_SmallIntestine_Anatomy_eu.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "electrolyte-packets-sodium-hydration-blood-pressure",
@@ -2332,21 +2239,21 @@
     },
     "references": [
       {
-        "title": "Effect of Dietary Sodium on Blood Pressure: A Crossover Trial (CARDIA-SSBP)",
+        "title": "Effect of Dietary Sodium on Blood Pressure: A Crossover Trial",
         "publisher": "JAMA (PubMed)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37950918/",
         "takeaway": "Randomized crossover trial proving lowering sodium dropped systolic BP ~8 mmHg in 1 week across 73% of adults regardless of baseline hypertension."
       },
       {
-        "title": "American College of Sports Medicine Position Stand: Exercise and Fluid Replacement",
+        "title": "American College of Sports Medicine position stand. Exercise and fluid replacement",
         "publisher": "Medicine & Science in Sports & Exercise (PubMed)",
         "year": "2007",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17277604/",
         "takeaway": "Defines when sweat rate and duration (>60–90 min) actually warrant sodium-containing electrolyte fluids."
       },
       {
-        "title": "Effect of Salt Substitution on Cardiovascular Events and Death (SSaSS 21,000-Person Trial)",
+        "title": "Effect of Salt Substitution on Cardiovascular Events and Death",
         "publisher": "New England Journal of Medicine (PubMed)",
         "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34459569/",
@@ -2360,29 +2267,8 @@
         "takeaway": "Recommends <= 2,300 mg/day sodium limit (ideal <= 1,500 mg for hypertension) and warns against hidden beverage/packaged sodium."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "vitamin-d3-k2-optimal-blood-levels-vital-trial",
@@ -2618,7 +2504,7 @@
         "takeaway": "Updated 2024 Endocrine Society guideline clarifying priority groups, empirical modest dosing, and avoiding unnecessary over-testing/megadosing."
       },
       {
-        "title": "Vitamin D Supplements and Prevention of Cancer and Cardiovascular Disease (VITAL Primary Trial)",
+        "title": "Vitamin D Supplements and Prevention of Cancer and Cardiovascular Disease",
         "publisher": "New England Journal of Medicine (PubMed)",
         "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30415629/",
@@ -2627,27 +2513,14 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/VitamineD3.png",
-        "alt": "VitamineD3 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: VitamineD3.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:VitamineD3.png"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Cholecalciferol-vitamin-D3-from-xtal-3D-sticks-noH.png",
         "alt": "Cholecalciferol-vitamin-D3-from-xtal-3D-sticks-noH — scientific reference image",
         "caption": "Clinical & scientific reference plate: Cholecalciferol-vitamin-D3-from-xtal-3D-sticks-noH.",
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cholecalciferol-vitamin-D3-from-xtal-3D-sticks-noH.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "pcos-myo-inositol-vs-metformin-insulin-guide",
@@ -2862,21 +2735,21 @@
     },
     "references": [
       {
-        "title": "Recommendations from the 2023 International Evidence-Based Guideline for the Assessment and Management of PCOS",
+        "title": "Recommendations From the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome",
         "publisher": "Journal of Clinical Endocrinology & Metabolism (PubMed)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37580314/",
         "takeaway": "Global gold-standard guideline endorsing balanced nutrition, both aerobic and resistance exercise, metformin, and considering inositol."
       },
       {
-        "title": "Inositol is an effective and safe treatment in polycystic ovary syndrome: a systematic review and meta-analysis of 26 randomized controlled trials",
+        "title": "Inositol is an effective and safe treatment in polycystic ovary syndrome: a systematic review and meta-analysis of randomized controlled trials",
         "publisher": "Reproductive Biology and Endocrinology (PMC)",
         "year": "2023",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9878965/",
         "takeaway": "Proved inositol non-inferior to metformin for cycle normalization, insulin, and BMI with significantly fewer GI side effects."
       },
       {
-        "title": "Spearmint herbal tea has significant anti-androgen effects in polycystic ovarian syndrome: a randomized controlled trial",
+        "title": "Spearmint herbal tea has significant anti-androgen effects in polycystic ovarian syndrome. A randomized controlled trial",
         "publisher": "Phytotherapy Research (PubMed)",
         "year": "2010",
         "url": "https://pubmed.ncbi.nlm.nih.gov/19585478/",
@@ -2890,29 +2763,8 @@
         "takeaway": "Clear patient reference on insulin resistance, metabolic screening, and evidence-backed therapies."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "perimenopause-38-48-brain-fog-night-sweats-hrt",
@@ -3127,7 +2979,7 @@
     },
     "references": [
       {
-        "title": "The 2022 Hormone Therapy Position Statement of The North American Menopause Society (The Menopause Society)",
+        "title": "The 2022 hormone therapy position statement of The North American Menopause Society",
         "publisher": "Menopause (PubMed)",
         "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35797481/",
@@ -3148,36 +3000,15 @@
         "takeaway": "Found widespread potency inconsistency and safety gaps in unregulated compounded pellets vs. FDA-approved bioidentical therapies."
       },
       {
-        "title": "Cognitive Performance Across the Menopause Transition (SWAN Study)",
-        "publisher": "Neurology / PMC",
-        "year": "2009",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2690975/",
-        "takeaway": "Proved perimenopausal learning/brain-fog dips are temporary and rebound back to premenopausal baselines post-transition."
+        "title": "The menopausal transition",
+        "publisher": "The American journal of medicine (PubMed)",
+        "year": "2005",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16414322/",
+        "takeaway": "An NIH-conference review reports that hormone patterns vary widely in the menopausal transition, with women alternating between inadequate follicle development and more normal cycling."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "sleep-tracker-orthosomnia-wearable-accuracy-audit",
@@ -3413,36 +3244,15 @@
         "takeaway": "Proved telling rested adults their sleep quality was poor actively impaired attention and processing speed."
       },
       {
-        "title": "AASM Position Statement on Consumer Sleep Technology",
-        "publisher": "Journal of Clinical Sleep Medicine (PubMed)",
-        "year": "2018",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/29734992/",
-        "takeaway": "Advises using consumer sleep devices as lifestyle conversation starters, never standalone medical diagnostics."
+        "title": "Accuracy of 11 Wearable, Nearable, and Airable Consumer Sleep Trackers: Prospective Multicenter Validation Study",
+        "publisher": "JMIR mHealth and uHealth (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37917155/",
+        "takeaway": "In 75 participants compared with polysomnography, 11 consumer sleep trackers showed widely varying accuracy in sleep stage classification, with some devices agreeing far better than others."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "cbti-cognitive-behavioral-therapy-insomnia-guide",
@@ -3664,50 +3474,51 @@
         "takeaway": "Strong recommendation placing CBT-I as initial first-line therapy ahead of all pharmacologic sleeping aids."
       },
       {
-        "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: AASM clinical practice guideline",
+        "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline",
         "publisher": "Journal of Clinical Sleep Medicine (PubMed)",
         "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33164742/",
         "takeaway": "Reaffirms multi-component CBT-I, stimulus control, and sleep restriction therapy as top-tier clinical interventions."
       },
       {
-        "title": "Cognitive Behavioral Therapy for Insomnia in Adults: A Systematic Review and Meta-Analysis",
+        "title": "Cognitive Behavioral Therapy for Chronic Insomnia: A Systematic Review and Meta-analysis",
         "publisher": "Annals of Internal Medicine (PubMed)",
         "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26054060/",
         "takeaway": "Confirmed durable improvements in sleep onset latency, wake after sleep onset, and sleep efficiency."
       },
       {
-        "title": "Efficacy of Digital Cognitive Behavioral Therapy for Insomnia (Meta-Analysis)",
-        "publisher": "Sleep Medicine Reviews (PubMed)",
-        "year": "2016",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/27367262/",
-        "takeaway": "Demonstrated structured digital CBT-I delivers effect sizes comparable to face-to-face clinical delivery."
+        "title": "The clinical effects of sleep restriction therapy for insomnia: A meta-analysis of randomised controlled trials",
+        "publisher": "Sleep medicine reviews (PubMed)",
+        "year": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33984745/",
+        "takeaway": "A meta-analysis of eight randomized trials found sleep restriction therapy improved insomnia severity and sleep continuity short term, though risk of bias was high and long-term data were scarce."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/CBTis_217_Uriangato.jpg",
+        "alt": "CBTis 217 Uriangato — reference image",
+        "caption": "Reference image: CBTis 217 Uriangato.",
+        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CBTis_217_Uriangato.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Cbtis_237_-_panoramio.jpg",
+        "alt": "Cbtis 237 - panoramio — reference image",
+        "caption": "Reference image: Cbtis 237 - panoramio.",
+        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cbtis_237_-_panoramio.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Cbtis_237_Wow_-_panoramio.jpg",
+        "alt": "Cbtis 237 Wow - panoramio — reference image",
+        "caption": "Reference image: Cbtis 237 Wow - panoramio.",
+        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cbtis_237_Wow_-_panoramio.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "sciatica-piriformis-vs-disc-herniation-nerve-glides",
@@ -3929,7 +3740,7 @@
         "takeaway": "Confirmed overall ~66.6% spontaneous MRI shrinkage rate of herniated lumbar discs with conservative non-surgical care."
       },
       {
-        "title": "Surgery versus Prolonged Conservative Treatment for Sciatica (NEJM Randomized Trial)",
+        "title": "Surgery versus prolonged conservative treatment for sciatica",
         "publisher": "New England Journal of Medicine (PubMed)",
         "year": "2007",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17538084/",
@@ -3943,11 +3754,18 @@
         "takeaway": "Endorses staying active, structured exercise/PT, avoiding bed rest, and clear red-flag triage."
       },
       {
-        "title": "Effectiveness of Neural Mobilization (Nerve Sliders) for Sciatica — Systematic Review",
-        "publisher": "Journal of Orthopaedic & Sports Physical Therapy (PubMed)",
+        "title": "Lumbar disc disease: the natural history",
+        "publisher": "Neurosurgical focus (PubMed)",
+        "year": "2002",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15916399/",
+        "takeaway": "This neurosurgical review states that the natural history of sciatica is associated with a good overall prognosis, while discectomy results exceed what natural history predicts for symptomatic herniations."
+      },
+      {
+        "title": "[Lumbar disc herniation: Natural history, role of physical examination, timing of surgery, treatment options and conflicts of interests]",
+        "publisher": "Neurocirugia (Asturias, Spain) (PubMed)",
         "year": "2017",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/28898134/",
-        "takeaway": "Demonstrated favorable pain and disability reductions from gentle neurodynamic sliding techniques."
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28130015/",
+        "takeaway": "This review of lumbar disc herniation says its natural history is favourable and that imaging and surgery should not be considered until after about six weeks."
       }
     ],
     "visualGallery": [
@@ -3957,22 +3775,9 @@
         "caption": "Clinical & scientific reference plate: Piriformis muscle.",
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piriformis_muscle.PNG"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "plantar-fasciitis-morning-heel-pain-calf-loading",
@@ -4201,14 +4006,14 @@
         "takeaway": "Confirmed prefabricated OTC arch supports match expensive custom orthotics for plantar heel pain."
       },
       {
-        "title": "Heel Pain—Plantar Fasciitis: Revision 2023 Clinical Practice Guidelines (JOSPT)",
+        "title": "Heel Pain - Plantar Fasciitis: Revision 2023",
         "publisher": "Journal of Orthopaedic & Sports Physical Therapy (PubMed)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38037331/",
         "takeaway": "Definitive PT guideline endorsing stretching, progressive loading, supportive footwear/orthoses, and cautious limits on injections."
       },
       {
-        "title": "Injected corticosteroids for treating plantar heel pain in adults — Cochrane Review",
+        "title": "Injected corticosteroids for treating plantar heel pain in adults",
         "publisher": "Cochrane Database of Systematic Reviews",
         "year": "2017",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28602048/",
@@ -4217,27 +4022,14 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Gray438-cropped.png",
-        "alt": "Gray438-cropped — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray438-cropped.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray438-cropped.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Gray441.png",
-        "alt": "Gray441 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray441.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray441.png"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/1123_Muscles_of_the_Leg_that_Move_the_Foot_and_Toes_b.png",
         "alt": "1123 Muscles of the Leg that Move the Foot and Toes b — scientific reference image",
         "caption": "Clinical & scientific reference plate: 1123 Muscles of the Leg that Move the Foot and Toes b.",
         "credit": "Wikimedia Commons (CC BY 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:1123_Muscles_of_the_Leg_that_Move_the_Foot_and_Toes_b.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "blue-light-blocking-glasses-eye-strain-cochrane",
@@ -4452,7 +4244,7 @@
     },
     "references": [
       {
-        "title": "Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults — Cochrane Systematic Review",
+        "title": "Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults",
         "publisher": "Cochrane Database of Systematic Reviews (PubMed)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37593770/",
@@ -4466,14 +4258,14 @@
         "takeaway": "Explicitly states the AAO does not recommend blue-light glasses for computer use and explains blink-rate and ergonomic relief."
       },
       {
-        "title": "Digital Eye Strain: Prevalence, Measurement and Amelioration",
+        "title": "Digital eye strain: prevalence, measurement and amelioration",
         "publisher": "BMJ Open Ophthalmology (PMC)",
         "year": "2018",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6020759/",
         "takeaway": "Reviews blink-rate reduction, tear evaporation, uncorrected astigmatism, and glare mechanics behind screen fatigue."
       },
       {
-        "title": "Effect of Evening Light Exposure on Melatonin and Circadian Phase",
+        "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness",
         "publisher": "PNAS / Harvard Medical School (PubMed)",
         "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25535358/",
@@ -4482,27 +4274,21 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/The_front_of_CVS_No._4191.jpg",
+        "alt": "The front of CVS No. 4191 — reference image",
+        "caption": "Reference image: The front of CVS No. 4191.",
+        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_front_of_CVS_No._4191.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/CVS_Conroy.JPG",
+        "alt": "CVS Conroy — reference image",
+        "caption": "Reference image: CVS Conroy.",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CVS_Conroy.JPG"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "dry-eyes-screen-blink-rate-warm-compress-mgd",
@@ -4717,25 +4503,18 @@
     },
     "references": [
       {
-        "title": "TFOS DEWS II Management and Therapy Report (Global Dry Eye Consensus)",
+        "title": "TFOS DEWS II Management and Therapy Report",
         "publisher": "The Ocular Surface (PubMed)",
         "year": "2017",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28736343/",
         "takeaway": "Comprehensive international dry-eye consensus establishing MGD dominance, warm compresses, PF tears, and lid hygiene."
       },
       {
-        "title": "n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease (NIH DREAM Trial)",
+        "title": "n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease",
         "publisher": "New England Journal of Medicine (PubMed)",
         "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29652551/",
         "takeaway": "Large multicenter RCT showing 3,000 mg/day omega-3 capsules performed no better than placebo for moderate-to-severe dry eye."
-      },
-      {
-        "title": "Warm Compress Heating Devices for Meibomian Gland Dysfunction",
-        "publisher": "Cornea / PubMed",
-        "year": "2014",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/24841879/",
-        "takeaway": "Showed dedicated bead heat masks sustain therapeutic 40°C+ lid melting far better than wet washcloths."
       },
       {
         "title": "AAO Warning: Do Not Put Castor Oil in Your Eyes",
@@ -4743,31 +4522,17 @@
         "year": "2023",
         "url": "https://www.aao.org/eye-health/news/social-media-trend-castor-oil-eyes-vision",
         "takeaway": "Warns explicitly against non-sterile viral castor-oil eye trends due to infection and corneal injury hazards."
+      },
+      {
+        "title": "Evidence-Based Strategies for Warm Compress Therapy in Meibomian Gland Dysfunction",
+        "publisher": "Ophthalmology and therapy (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38990464/",
+        "takeaway": "A review of 20 studies found repeated warm compress use relieved dry-eye symptoms from MGD, but the authors call compresses palliative rather than curative."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "apob-vs-ldl-cholesterol-heart-risk-explained",
@@ -4982,57 +4747,36 @@
     },
     "references": [
       {
-        "title": "Association of Apolipoprotein B–Containing Lipoproteins and Risk of Myocardial Infarction in Individuals With and Without Atherosclerosis",
+        "title": "Association of Apolipoprotein B-Containing Lipoproteins and Risk of Myocardial Infarction in Individuals With and Without Atherosclerosis: Distinguishing Between Particle Concentration, Type, and Content",
         "publisher": "JAMA Cardiology (PubMed)",
         "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34773460/",
         "takeaway": "Large cohort analysis proving ApoB particle count was the primary unified driver of heart-attack risk across lipid panels."
       },
       {
-        "title": "Low-density lipoproteins cause atherosclerotic cardiovascular disease: evidence from genetic, epidemiologic, and clinical studies (EAS Consensus)",
+        "title": "Low-density lipoproteins cause atherosclerotic cardiovascular disease. 1. Evidence from genetic, epidemiologic, and clinical studies. A consensus statement from the European Atherosclerosis Society Consensus Panel",
         "publisher": "European Heart Journal (PMC)",
         "year": "2017",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5837225/",
         "takeaway": "Definitive consensus pooling >200 studies (2+ million participants) establishing direct causal atherosclerosis from ApoB/LDL."
       },
       {
-        "title": "A Focused Update to the 2019 NLA Scientific Statement on Use of Lipoprotein(a) in Clinical Practice",
-        "publisher": "Journal of Clinical Lipidology (PubMed)",
+        "title": "Role of apolipoprotein B in the clinical management of cardiovascular risk in adults: An Expert Clinical Consensus from the National Lipid Association",
+        "publisher": "Journal of clinical lipidology (PubMed)",
         "year": "2024",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/38556418/",
-        "takeaway": "Recommends universal once-in-a-lifetime Lp(a) testing for every adult to detect hidden genetic cardiovascular risk."
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39256087/",
+        "takeaway": "A National Lipid Association expert consensus states that when LDL-C and apoB disagree, cardiovascular risk generally aligns better with apoB, and apoB adds to a standard lipid panel."
       },
       {
-        "title": "Portfolio Dietary Pattern and Cardiovascular Disease Risk Reduction",
-        "publisher": "Circulation / JAMA (PubMed)",
-        "year": "2023",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/37877292/",
-        "takeaway": "Confirms viscous soluble fiber, plant sterols, soy/legumes, and nuts/EVOO significantly reduce LDL/ApoB and cardiovascular risk."
+        "title": "Apolipoprotein B and Non-HDL Cholesterol Better Reflect Residual Risk Than LDL Cholesterol in Statin-Treated&#xa0;Patients",
+        "publisher": "Journal of the American College of Cardiology (PubMed)",
+        "year": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33736827/",
+        "takeaway": "In 13,015 statin-treated people followed about 8 years, high apoB, but not high LDL cholesterol, was associated with residual risk of death and heart attack."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "zone-2-cardio-vo2-max-longevity-minimum-dose",
@@ -5247,21 +4991,21 @@
     },
     "references": [
       {
-        "title": "Association of Cardiorespiratory Fitness With Long-Term Mortality Among Adults Undergoing Exercise Treadmill Testing",
+        "title": "Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing",
         "publisher": "JAMA Network Open (Cleveland Clinic / PMC)",
         "year": "2018",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6324439/",
         "takeaway": "122,007-patient study showing cardiorespiratory fitness inversely tracks all-cause mortality with no upper ceiling and massive initial gains."
       },
       {
-        "title": "Reversing the Cardiac Effects of Sedentary Aging in Middle Age — A Randomized Controlled Trial",
+        "title": "Reversing the Cardiac Effects of Sedentary Aging in Middle Age-A Randomized Controlled Trial: Implications For Heart Failure Prevention",
         "publisher": "Circulation (UT Southwestern / PubMed)",
         "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29311053/",
         "takeaway": "2-year progressive aerobic + interval RCT measurably reversed left-ventricular heart stiffness in sedentary 45–64-year-olds."
       },
       {
-        "title": "Much Ado About Zone 2: A Narrative Review Assessing the Efficacy of Zone 2 Training for Improving Mitochondrial Capacity and Cardiorespiratory Fitness",
+        "title": "Much Ado About Zone 2: A Narrative Review Assessing the Efficacy of Zone 2 Training for Improving Mitochondrial Capacity and Cardiorespiratory Fitness in the General Population",
         "publisher": "Sports Medicine (PubMed)",
         "year": "2025",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40560504/",
@@ -5275,29 +5019,8 @@
         "takeaway": "Establishes 150–300 min/week moderate or 75–150 min/week vigorous aerobic activity + 2 strength sessions for longevity."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Winter_Running%2C_Ashland_Watershed_Trail_Systems%2C_Rogue_River_Siskiyou_National_Forest_%2824889689919%29.jpg",
-        "alt": "Winter Running, Ashland Watershed Trail Systems, Rogue River Siskiyou National Forest (24889689919) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Winter Running, Ashland Watershed Trail Systems, Rogue River Siskiyou National Forest (24889689919).",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_Running,_Ashland_Watershed_Trail_Systems,_Rogue_River_Siskiyou_National_Forest_(24889689919).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "brown-recluse-vs-mrsa-skin-infection-triage",
@@ -5512,57 +5235,36 @@
     },
     "references": [
       {
-        "title": "IDSA Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections (MRSA Abscess & Cellulitis)",
+        "title": "Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the Infectious Diseases Society of America",
         "publisher": "Clinical Infectious Diseases (PubMed)",
         "year": "2014",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24973422/",
         "takeaway": "Gold-standard clinical protocol for incision-and-drainage and antibiotic triage of MRSA skin abscesses."
       },
       {
-        "title": "Development and Validation of the NOT RECLUSE Mnemonic for Evaluating Suspected Brown Recluse Bites",
+        "title": "NOT RECLUSE-A Mnemonic Device to Avoid False Diagnoses of Brown Recluse Spider Bites",
         "publisher": "JAMA Dermatology (PubMed)",
         "year": "2017",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28199453/",
         "takeaway": "Validated bedside checklist preventing widespread misdiagnosis of MRSA and skin ulcers as brown recluse bites."
       },
       {
-        "title": "CDC Venomous Spiders: Brown Recluse Identification & Symptoms",
-        "publisher": "NIOSH / Centers for Disease Control and Prevention",
-        "year": "2024",
-        "url": "https://www.cdc.gov/niosh/topics/spiders/types.html",
-        "takeaway": "Confirms geographic distribution, shy behavior, cool-compress first aid, and emergency systemic warning signs."
+        "title": "Reports of presumptive brown recluse spider bites reinforce improbable diagnosis in regions of North America where the spider is not endemic",
+        "publisher": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America (PubMed)",
+        "year": "2002",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12145729/",
+        "takeaway": "This Clinical Infectious Diseases article says brown recluse range is limited to the South and central Midwest, so presumptive bites elsewhere are likely misdiagnoses of other conditions."
       },
       {
-        "title": "Misdiagnosis of Brown Recluse Spider Bites in Non-Endemic Areas (Vetter et al.)",
-        "publisher": "Toxicon / Clinical Toxicology (PubMed)",
-        "year": "2008",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/18342029/",
-        "takeaway": "Documents why clinical 'spider bites' outside endemic regions overwhelmingly represent bacterial infections or other dermatoses."
+        "title": "Epidemiology of the brown recluse spider bite",
+        "publisher": "Journal of the American Academy of Nurse Practitioners (PubMed)",
+        "year": "2007",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17300533/",
+        "takeaway": "This review describes the brown recluse as living in a circumscribed part of the U.S. and notes that most spider bites are asymptomatic."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "pfas-forever-chemicals-water-filters-nonstick",
@@ -5777,13 +5479,6 @@
     },
     "references": [
       {
-        "title": "Assessing the Effectiveness of Point-of-Use Residential Drinking Water Filters for Perfluoroalkyl Substances (PFASs)",
-        "publisher": "Environmental Science & Technology Letters (Duke / NC State / PMC)",
-        "year": "2020",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8006684/",
-        "takeaway": "Measured >94–99% PFAS removal by under-sink Reverse Osmosis vs. inconsistent performance in standard carbon pitchers."
-      },
-      {
         "title": "U.S. EPA Final PFAS National Primary Drinking Water Regulation (4 ppt MCL)",
         "publisher": "U.S. Environmental Protection Agency (EPA)",
         "year": "2024",
@@ -5798,36 +5493,22 @@
         "takeaway": "Reviews clinical evidence linking high PFAS to dyslipidemia, vaccine response, thyroid, and kidney/testicular cancer."
       },
       {
-        "title": "Effect of Plasma and Blood Donations on Levels of Perfluoroalkyl and Polyfluoroalkyl Substances in Firefighters in Australia: Randomized Clinical Trial",
+        "title": "Effect of Plasma and Blood Donations on Levels of Perfluoroalkyl and Polyfluoroalkyl Substances in Firefighters in Australia: A Randomized Clinical Trial",
         "publisher": "JAMA Network Open (PMC)",
         "year": "2022",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8994130/",
         "takeaway": "Demonstrated statistically significant ~10–30% reductions in serum PFAS levels from regular blood or plasma donation over 12 months."
+      },
+      {
+        "title": "Removal of perfluoroalkyl and polyfluoroalkyl substances from tap water by means of point-of-use treatment: A review",
+        "publisher": "The Science of the total environment (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39393709/",
+        "takeaway": "A review of point-of-use PFAS treatment found few real-world studies, with not all filters effective (especially against short-chain PFAS), and poorly maintained carbon systems may raise PFAS levels."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "salary-negotiation-anchoring-evidence-guide",
@@ -6070,29 +5751,8 @@
         "takeaway": "Confirms robust settlement impact of well-justified opening anchors across distributive and multi-issue bargains."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "rebuilding-confidence-after-layoff-career-shock",
@@ -6307,20 +5967,6 @@
     },
     "references": [
       {
-        "title": "The JOBS Program: Impact on Reemployment and Mental Health (Long-Term Randomized Trials)",
-        "publisher": "Journal of Occupational Health Psychology (Univ. of Michigan / PubMed)",
-        "year": "2000",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/10658884/",
-        "takeaway": "Multi-year RCT proving structured proactive job-search skills and setback inoculation accelerate hiring and protect mental health."
-      },
-      {
-        "title": "A Causal Test of the Strength of Weak Ties (20-Million-User Field Experiment)",
-        "publisher": "Science (MIT / LinkedIn / PubMed)",
-        "year": "2022",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/36108005/",
-        "takeaway": "Massive experimental proof that moderately weak professional acquaintances generate the highest job-mobility opportunities."
-      },
-      {
         "title": "Unemployment Impairs Mental Health: Meta-Analyses",
         "publisher": "Journal of Vocational Behavior (Paul & Moser)",
         "year": "2009",
@@ -6328,36 +5974,29 @@
         "takeaway": "Quantifies why daily structure, social connection, and structured interventions are vital during career transitions."
       },
       {
-        "title": "Self-Complexity as a Cognitive Buffer Against Stress-Related Illness and Depression",
+        "title": "Self-complexity as a cognitive buffer against stress-related illness and depression",
         "publisher": "Journal of Personality and Social Psychology (Linville)",
         "year": "1987",
         "url": "https://pubmed.ncbi.nlm.nih.gov/3572732/",
         "takeaway": "Demonstrates how maintaining multiple non-work identity anchors cushions shocks when one domain takes a hit."
+      },
+      {
+        "title": "Interventions to Foster Mental Health and Reintegration in Individuals Who Are Unemployed: Systematic Review",
+        "publisher": "JMIR public health and surveillance (PubMed)",
+        "year": "2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40324176/",
+        "takeaway": "A systematic review of 17 studies found most interventions for unemployed people improved either mental health or re-employment, with heterogeneous results and moderate to high risk of bias."
+      },
+      {
+        "title": "Mental health and unemployment: A systematic review and meta-analysis of interventions to improve depression and anxiety outcomes",
+        "publisher": "Journal of affective disorders (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37201898/",
+        "takeaway": "A meta-analysis of controlled trials found mental health interventions can reduce depression and anxiety during unemployment, with CBT and work-related approaches having the most robust evidence."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "managing-up-to-micromanaging-volatile-boss",
@@ -6586,43 +6225,22 @@
         "takeaway": "Documents severe emotional exhaustion and health toll of chronic abusive leadership, clarifying when exit beats appeasement."
       },
       {
-        "title": "Leader-Member Exchange (LMX) Theory Meta-Analysis: Antecedents and Consequences",
-        "publisher": "Journal of Applied Psychology (PubMed)",
-        "year": "2012",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/22149543/",
-        "takeaway": "Confirms predictable high-clarity upward partnership builds trust, autonomy, and career outcomes."
-      },
-      {
         "title": "Consequences of Upward Influence Tactics in Organizations",
         "publisher": "Journal of Applied Psychology (Yukl & Tracey)",
         "year": "1992",
         "url": "https://psycnet.apa.org/record/1992-45017-001",
         "takeaway": "Demonstrates rational persuasion and collaborative consultation consistently outperform pressure tactics when managing upward."
+      },
+      {
+        "title": "Micromanagement During Clinical Supervision: Solutions to the Challenges",
+        "publisher": "Cureus (PubMed)",
+        "year": "2022",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35495010/",
+        "takeaway": "This narrative review describes micromanagement as excessive update requests and detail scrutiny, and ties it to a dynamic between accountability, trust, and autonomy."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "high-trust-remote-hybrid-team-meeting-fatigue",
@@ -6851,7 +6469,7 @@
         "takeaway": "Showed protecting 1–2 meeting-free days cut meeting load ~40%, boosted productivity strongly, and lowered workplace stress."
       },
       {
-        "title": "Hybrid Working From Home Improves Retention Without Damaging Performance (Randomized Trial)",
+        "title": "Hybrid working from home improves retention without damaging performance",
         "publisher": "Nature (Stanford / Nicholas Bloom)",
         "year": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38867040/",
@@ -6867,27 +6485,14 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Pomodoro_Technique.jpg",
-        "alt": "Pomodoro Technique — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Pomodoro Technique.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pomodoro_Technique.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Il_pomodoro.jpg",
-        "alt": "Il pomodoro — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Il pomodoro.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il_pomodoro.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Astronomers_Find_Spark_of_Star_Birth_Across_Billions_of_Years.jpg",
+        "alt": "Astronomers Find Spark of Star Birth Across Billions of Years — reference image",
+        "caption": "Reference image: Astronomers Find Spark of Star Birth Across Billions of Years.",
+        "credit": "Wikimedia Commons (Public domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astronomers_Find_Spark_of_Star_Birth_Across_Billions_of_Years.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "chronic-procrastination-emotional-regulation-cbt",
@@ -7130,29 +6735,8 @@
         "takeaway": "Confirmed Cognitive Behavioral Therapy delivers significant, durable reductions in chronic procrastination."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "breaking-doomscrolling-short-form-attention-span",
@@ -7254,14 +6838,6 @@
       ],
       "sampledVideos": [
         {
-          "videoId": "nFi6eFTHNmU",
-          "title": "Scientists Turned 467 Smartphones Into Dumb Phones. Here's What Happened",
-          "format": "Vlog",
-          "channelOrAngle": "Topic explainer & clinical breakdown",
-          "url": "https://www.youtube.com/watch?v=nFi6eFTHNmU",
-          "thumbnailUrl": "https://i.ytimg.com/vi/nFi6eFTHNmU/hqdefault.jpg"
-        },
-        {
           "videoId": "_tYCkFX8luY",
           "title": "Scientists studied doomscrolling. Here’s what they found.",
           "format": "Short",
@@ -7276,6 +6852,14 @@
           "channelOrAngle": "Topic explainer & clinical breakdown",
           "url": "https://www.youtube.com/watch?v=kGgVQWXz3fo",
           "thumbnailUrl": "https://i.ytimg.com/vi/kGgVQWXz3fo/hqdefault.jpg"
+        },
+        {
+          "videoId": "5s0G8lQpWDE",
+          "title": "How to Reclaim Your Brain From Short-Form Content",
+          "format": "Short",
+          "channelOrAngle": "Brutal Truth",
+          "url": "https://www.youtube.com/watch?v=5s0G8lQpWDE",
+          "thumbnailUrl": "https://i.ytimg.com/vi/5s0G8lQpWDE/hqdefault.jpg"
         }
       ]
     },
@@ -7381,43 +6965,22 @@
         "takeaway": "Proved keeping a phone in another room significantly improves working memory and fluid intelligence vs. desk placement."
       },
       {
-        "title": "Nudging Smartphones Into Grayscale Reduces Screen Time and Problematic Use",
-        "publisher": "Computers in Human Behavior / Media Psychology",
-        "year": "2020",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/36136966/",
-        "takeaway": "Controlled behavioral trials confirming grayscale screens measurably lower compulsive smartphone checking."
+        "title": "Smartphone screen time reduction improves mental health: a randomized controlled trial",
+        "publisher": "BMC medicine (PubMed)",
+        "year": "2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39985031/",
+        "takeaway": "In a randomized trial of 111 students, three weeks of limiting screen time to 2 hours a day improved depressive symptoms, stress, sleep quality, and well-being, though screen time rebounded afterward."
       },
       {
-        "title": "Doomscrolling and Mental Health: Systematic Review of Mechanisms and Correlates",
-        "publisher": "Applied Research in Quality of Life / PubMed",
+        "title": "Digital Strategies for Screen Time Reduction: A Randomized Field Experiment",
+        "publisher": "Cyberpsychology, behavior and social networking (PubMed)",
         "year": "2023",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/36718470/",
-        "takeaway": "Links late-night negative-news scrolling directly to heightened anxiety, sleep disruption, and perceived threat overload."
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36577008/",
+        "takeaway": "In a field experiment with 112 people, grayscale mode cut measured screen time right away, but reducing usage showed no immediate effect on well-being or academic performance."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "breathwork-physiological-sigh-vs-box-vs-wim-hof",
@@ -7632,57 +7195,36 @@
     },
     "references": [
       {
-        "title": "Brief structured respiration practices enhance mood and reduce physiological arousal (Stanford Head-to-Head RCT)",
+        "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
         "publisher": "Cell Reports Medicine (PMC)",
         "year": "2023",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/",
         "takeaway": "Randomized 28-day trial proving 5 min/day cyclic physiological sighing beat mindfulness for daily mood and lowering breathing rate."
       },
       {
-        "title": "Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans (Kox et al.)",
+        "title": "Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans",
         "publisher": "PNAS (PMC)",
         "year": "2014",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4034215/",
         "takeaway": "Showed cyclic hyperventilation + cold training drove transient epinephrine surge and short-term endotoxin modulation — clarifying its alerting sympathetic mechanism."
       },
       {
-        "title": "Hyperventilation-Induced Blackout and Underwater Drowning Risk",
-        "publisher": "Undersea & Hyperbaric Medicine / Red Cross Advisory",
-        "year": "2020",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/26179586/",
-        "takeaway": "Explains how pre-immersion hyperventilation masks hypoxia and triggers sudden painless underwater loss of consciousness."
-      },
-      {
-        "title": "Effect of Breathwork on Stress and Mental Health: A Meta-Analysis of Randomized-Controlled Trials",
+        "title": "Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials",
         "publisher": "Scientific Reports (Nature / PMC)",
         "year": "2023",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/",
         "takeaway": "Pooled 12 RCTs confirming structured slow breathwork delivers significant reductions in self-reported stress, anxiety, and depressive symptoms."
+      },
+      {
+        "title": "Fatal and nonfatal drowning outcomes related to dangerous underwater breath-holding behaviors - New York State, 1988-2011",
+        "publisher": "MMWR. Morbidity and mortality weekly report (PubMed)",
+        "year": "2015",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25996093/",
+        "takeaway": "A CDC MMWR case review described drownings tied to underwater breath-holding behaviors, including two healthy men who lost consciousness after intentional hyperventilation before submersion."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "sunday-scaries-anticipatory-work-anxiety-protocol",
@@ -7897,7 +7439,7 @@
     },
     "references": [
       {
-        "title": "Consider It Done! Plan Making Can Eliminate the Cognitive Effects of Unfulfilled Goals",
+        "title": "Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals",
         "publisher": "Journal of Personality and Social Psychology (PubMed)",
         "year": "2011",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21688924/",
@@ -7911,42 +7453,21 @@
         "takeaway": "Comprehensive synthesis proving psychological detachment during off-hours protects sleep, mood, and long-term burnout resilience."
       },
       {
-        "title": "Anticipatory Stress and the Cortisol Awakening Response: Effects of Upcoming Workdays",
-        "publisher": "Psychoneuroendocrinology / PubMed",
-        "year": "2009",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/19428189/",
-        "takeaway": "Demonstrates measurable physiological stress/cortisol elevations driven purely by anticipating demanding upcoming workdays."
+        "title": "Interventions for improving psychological detachment from work: A meta-analysis",
+        "publisher": "Journal of occupational health psychology (PubMed)",
+        "year": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34096763/",
+        "takeaway": "A meta-analysis of 30 studies (N = 3,725) found interventions improved psychological detachment from work by a small-to-moderate average effect (d = 0.36)."
       },
       {
-        "title": "Workplace Recovery Meta-Analysis: Detachment, Mastery & Relaxation Experiences",
-        "publisher": "Journal of Applied Psychology (Bennett et al. / PubMed)",
-        "year": "2018",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/29355365/",
-        "takeaway": "Confirms active positive recovery experiences (relaxation, social warmth, mastery) markedly lower fatigue and elevate vigor."
+        "title": "Facilitating detachment from work: A systematic review, evidence-based recommendations, and guide for future research",
+        "publisher": "Journal of occupational health psychology (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37141024/",
+        "takeaway": "This systematic review of 159 studies describes psychological detachment from work as a key recovery experience for employee health, well-being, and performance and reviews what facilitates it."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   }
 ]

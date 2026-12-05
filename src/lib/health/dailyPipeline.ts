@@ -440,18 +440,29 @@ export async function runDailyHealthVlogSynthesis(options?: {
       .slice(0, 3)
       .map((s) => `${s.title} (${s.source})`);
 
-    const fallbackVisuals: HealthVisualAsset[] =
-      visuals.length > 0
-        ? visuals
-        : [
-            {
-              url: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-              alt: `${nextTopic.title} reference visual`,
-              caption: `Scientific reference plate accompanying ${nextTopic.title}.`,
-              credit: "Wikimedia Commons (Public Domain / CC)",
-              sourceUrl: "https://commons.wikimedia.org/",
-            },
-          ];
+    // Never substitute generic brain/anatomy plates when Wikimedia has no topical match;
+    // the guide page omits the photo gallery cleanly when empty.
+    const topicalVisuals: HealthVisualAsset[] = visuals;
+
+    // Require topical token overlap on YouTube search results and never fall back to
+    // unrelated general channel videos.
+    const topicTokens = new Set(
+      `${nextTopic.title} ${nextTopic.symptomHooks.join(" ")}`
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, " ")
+        .split(/\s+/)
+        .filter((w) => w.length >= 4 && !/^(with|from|that|this|what|when|your|about|guide|myth|myths|audit|evidence)$/.test(w)),
+    );
+    const relevantTopicVideos = topicVideos.filter((v) => {
+      const vt = v.title.toLowerCase();
+      let hits = 0;
+      for (const tok of topicTokens) {
+        if (vt.includes(tok)) hits += 1;
+        if (hits >= 1) return true;
+      }
+      return false;
+    });
+    const vettedVideos = relevantTopicVideos.length >= 2 ? relevantTopicVideos.slice(0, 4) : [];
 
     const fallbackRefs: HealthReference[] =
       pubmedRefs.length >= 2
@@ -554,7 +565,7 @@ export async function runDailyHealthVlogSynthesis(options?: {
             ],
       svgDiagramKind:
         nextTopic.subTopic ? "dynamic-evidence-schematic" : diagramKindForSection(nextTopic.sectionId),
-      visualGallery: fallbackVisuals,
+      visualGallery: topicalVisuals,
       viralAudit: {
         vlogsAndShortsReviewed: Math.max(combinedVideos.length, topicVideos.length, 24),
         viralHookPattern:
@@ -589,7 +600,7 @@ export async function runDailyHealthVlogSynthesis(options?: {
                   evidenceStrength: "High (RCT / CDC / Meta-Analysis)",
                 },
               ],
-        sampledVideos: (topicVideos.length > 0 ? topicVideos : combinedVideos).slice(0, 4),
+        sampledVideos: vettedVideos,
       },
       likelihoodMatrix: llmSynthesis?.likelihoodMatrix ?? {
         questionPrompt: `How do public clinical patterns categorize ${nextTopic.title}?`,

@@ -141,6 +141,14 @@ export interface HopeAndOutlookBlock {
   encouragingFacts: string[];
 }
 
+export interface HealthReviewer {
+  /** Real, verifiable person only. Never fabricate. */
+  name: string;
+  credential: string;
+  /** ISO date (YYYY-MM-DD) of the review. */
+  reviewedAt: string;
+}
+
 export interface HealthAtlasEntry {
   slug: string;
   title: string;
@@ -148,7 +156,12 @@ export interface HealthAtlasEntry {
   sectionId: HealthSectionId;
   subTopic?: HealthSubTopicId;
   wing: HealthWing;
+  /** Last substantive edit (ISO date). */
   updatedAt: string;
+  /** First publication (ISO date). Falls back to `updatedAt` when absent. */
+  publishedAt?: string;
+  /** Present only when a named clinician has actually reviewed the guide. */
+  reviewedBy?: HealthReviewer;
   readMinutes: number;
   trendingBadge: string;
   origin: "curated-flagship" | "daily-synthesis";

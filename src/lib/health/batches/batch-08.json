@@ -221,14 +221,14 @@
       {
         "title": "Saline irrigation for chronic rhinosinusitis",
         "publisher": "Cochrane Database of Systematic Reviews (Chong et al.)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27115216/",
         "takeaway": "Systematic review demonstrating clinically meaningful symptom improvements from daily large-volume saline irrigation compared with no irrigation in chronic rhinosinusitis."
       },
       {
         "title": "Saline irrigation for allergic rhinitis",
         "publisher": "Cochrane Database of Systematic Reviews (Head et al.)",
-        "year": 2018,
+        "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29932206/",
         "takeaway": "Meta-analysis confirming saline nasal irrigation reduces patient-reported allergic rhinitis severity in adults and children with minimal adverse effects."
       },
@@ -249,20 +249,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:724_Paranasal_Sinuses.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Gray855.png",
-        "alt": "Gray855 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray855.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray855.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Naegleria_Fowleri.jpg",
-        "alt": "Naegleria Fowleri — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Naegleria Fowleri.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naegleria_Fowleri.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/FACT-_Rinsing_your_nose_with_saline_does_NOT_prevent_COVID-19_%28cropped%29.png",
+        "alt": "FACT- Rinsing your nose with saline does NOT prevent COVID-19 (cropped) — reference image",
+        "caption": "Reference image: FACT- Rinsing your nose with saline does NOT prevent COVID-19 (cropped).",
+        "credit": "Wikimedia Commons (CC BY-SA 3.0 igo)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:FACT-_Rinsing_your_nose_with_saline_does_NOT_prevent_COVID-19_(cropped).png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "rapamycin-metformin-longevity-off-label-audit",
@@ -477,30 +471,30 @@
     },
     "references": [
       {
-        "title": "Metformin blunts muscle hypertrophy in response to progressive resistance exercise training in older adults: The MASTERS trial",
+        "title": "Metformin blunts muscle hypertrophy in response to progressive resistance exercise training in older adults: A randomized, double-blind, placebo-controlled, multicenter trial: The MASTERS trial",
         "publisher": "Aging Cell (Walton et al.)",
-        "year": 2019,
+        "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31557380/",
         "takeaway": "Double-blind multicenter RCT showing older adults taking metformin gained significantly less lean and thigh muscle mass during progressive resistance training than placebo."
       },
       {
         "title": "Rapamycin fed late in life extends lifespan in genetically heterogeneous mice",
         "publisher": "Nature (Harrison et al., NIA Interventions Testing Program)",
-        "year": 2009,
+        "year": "2009",
         "url": "https://pubmed.ncbi.nlm.nih.gov/19587680/",
         "takeaway": "Landmark multi-site preclinical trial establishing reproducible median and maximal mammalian lifespan extension through late-life mTOR inhibition."
       },
       {
         "title": "TORC1 inhibition enhances immune function and reduces infections in the elderly",
         "publisher": "Science Translational Medicine (Mannick et al.)",
-        "year": 2018,
+        "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29997249/",
         "takeaway": "Randomized human phase 2a trial demonstrating that low-dose intermittent mTORC1 inhibition improved influenza vaccine responses and lowered annual infection rates in older adults."
       },
       {
         "title": "Metformin inhibits mitochondrial adaptations to aerobic exercise training in older adults",
         "publisher": "Aging Cell (Konopka et al.)",
-        "year": 2019,
+        "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30548390/",
         "takeaway": "Randomized trial showing metformin abolished exercise-mediated improvements in skeletal muscle mitochondrial respiration and whole-body insulin sensitivity in healthy older adults."
       }
@@ -512,22 +506,9 @@
         "caption": "Clinical & scientific reference plate: MTOR signal pathway.",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:MTOR_signal_pathway.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "uti-cranberry-d-mannose-antibiotic-triage",
@@ -742,57 +723,36 @@
     },
     "references": [
       {
-        "title": "d-Mannose for Prevention of Recurrent Urinary Tract Infection Among Women: A Randomized Clinical Trial",
-        "publisher": "JAMA Internal Medicine (Hayward et al.)",
-        "year": 2024,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/38592656/",
-        "takeaway": "Double-blind placebo-controlled trial (n=598) showing daily 2 g D-mannose did not reduce medically attended recurrent UTIs compared with placebo."
-      },
-      {
         "title": "Cranberries for preventing urinary tract infections",
         "publisher": "Cochrane Database of Systematic Reviews (Williams et al.)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37068952/",
         "takeaway": "Updated 50-trial meta-analysis concluding standardized cranberry products reduce symptomatic culture-verified UTIs in women with recurrent UTIs, children, and post-intervention patients."
       },
       {
         "title": "Effect of Increased Daily Water Intake in Premenopausal Women With Recurrent Urinary Tract Infections: A Randomized Clinical Trial",
         "publisher": "JAMA Internal Medicine (Hooton et al.)",
-        "year": 2018,
+        "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30285042/",
         "takeaway": "12-month RCT proving an additional 1.5 L/day of water cut recurrent cystitis episodes by 48% and lowered antibiotic courses among low-volume drinkers."
       },
       {
-        "title": "Alternative to prophylactic antibiotics for the treatment of recurrent urinary tract infections in women (ALTAR): multicentre, open label, randomised non-inferiority trial",
+        "title": "Alternative to prophylactic antibiotics for the treatment of recurrent urinary tract infections in women: multicentre, open label, randomised, non-inferiority trial",
         "publisher": "BMJ (Harding et al.)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35264408/",
         "takeaway": "Demonstrated that non-antibiotic methenamine hippurate was non-inferior to daily low-dose antibiotics for preventing recurrent UTIs over 12 months."
+      },
+      {
+        "title": "d-Mannose for Prevention of Recurrent Urinary Tract Infection Among Women: A Randomized Clinical Trial",
+        "publisher": "JAMA internal medicine (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38587819/",
+        "takeaway": "In a placebo-controlled trial of 598 UK women, 2 g daily d-mannose for 6 months did not reduce clinically suspected recurrent UTIs."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Urinary_System_of_Dog.JPG",
-        "alt": "Urinary System of Dog — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Urinary System of Dog.",
-        "credit": "Wikimedia Commons (CC BY 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urinary_System_of_Dog.JPG"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Escherichia_coli_electron_microscopy.jpg",
-        "alt": "Escherichia coli electron microscopy — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Escherichia coli electron microscopy.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Escherichia_coli_electron_microscopy.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Illu_urinary_system_el.png",
-        "alt": "Illu urinary system el — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Illu urinary system el.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illu_urinary_system_el.png"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "artificial-sweeteners-aspartame-sucralose-erythritol",
@@ -1009,14 +969,14 @@
       {
         "title": "Personalized microbiome-driven effects of non-nutritive sweeteners on human glucose tolerance",
         "publisher": "Cell (Suez et al.)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35987213/",
         "takeaway": "Randomized human trial (n=120) demonstrating that saccharin and sucralose altered gut microbiome composition and impaired glucose tolerance in responder individuals over 2 weeks."
       },
       {
         "title": "The artificial sweetener erythritol and cardiovascular event risk",
         "publisher": "Nature Medicine (Witkowski et al.)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36849732/",
         "takeaway": "Linked circulating erythritol levels to MACE across multi-center cohorts and demonstrated prolonged plasma spikes plus enhanced platelet reactivity after a 30 g oral bolus."
       },
@@ -1030,34 +990,13 @@
       {
         "title": "Association of Low- and No-Calorie Sweetened Beverages as a Replacement for Sugar-Sweetened Beverages With Body Weight and Cardiometabolic Risk: A Systematic Review and Meta-analysis",
         "publisher": "JAMA Network Open (McGlynn et al.)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35285920/",
         "takeaway": "Meta-analysis of randomized substitution trials finding modest weight, BMI, and liver-fat reductions when replacing sugary drinks with low-calorie beverages."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "over-apologizing-hedging-language-habit-fix",
@@ -1274,55 +1213,56 @@
       {
         "title": "The power of powerless speech: The effects of speech style and task interdependence on status conferral",
         "publisher": "Organizational Behavior and Human Decision Processes (Fragale)",
-        "year": 2006,
+        "year": "2006",
         "url": "https://doi.org/10.1016/j.obhdp.2006.01.004",
         "takeaway": "Experimental research showing how hedged, powerless speech styles reduce perceived competence and status when independent judgment is evaluated."
       },
       {
         "title": "The subtle suspension of backlash: A meta-analysis of penalties for women's implicit and explicit dominance behavior",
         "publisher": "Psychological Bulletin (Williams & Tiedens)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26689089/",
         "takeaway": "Meta-analysis of 63 studies confirming explicit dominance without warmth incurs likeability penalties, underscoring why warm-direct communication outperforms bluntness."
       },
       {
-        "title": "Why Women Apologize More Than Men: Gender Differences in Thresholds for Perceiving Offensive Behavior",
+        "title": "Why women apologize more than men: gender differences in thresholds for perceiving offensive behavior",
         "publisher": "Psychological Science (Schumann & Ross)",
-        "year": 2010,
+        "year": "2010",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20855900/",
         "takeaway": "Demonstrated that higher apology frequency stems from a lower internal threshold for labeling everyday friction as an offense rather than reluctance to admit fault."
       },
       {
         "title": "An Exploration of the Structure of Effective Apologies",
         "publisher": "Negotiation and Conflict Management Research (Lewicki, Polin & Lount)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://doi.org/10.1111/ncmr.12073",
         "takeaway": "Empirical study identifying acknowledgment of responsibility and an explicit offer of repair as the highest-impact elements of a trust-restoring apology."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Crashed_computer.jpg",
-        "alt": "Crashed computer — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Crashed computer.",
-        "credit": "Wikimedia Commons (CC BY-SA 2.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crashed_computer.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Fatfield_from_Penshaw_Station_%2814959813770%29.jpg",
+        "alt": "Fatfield from Penshaw Station (14959813770) — reference image",
+        "caption": "Reference image: Fatfield from Penshaw Station (14959813770).",
+        "credit": "Wikimedia Commons (No restrictions)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fatfield_from_Penshaw_Station_(14959813770).jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Richard_Nixon_Foundation_and_the_United_States_Institute_of_Peace_%28USIP%29_on_March_7th%2C_2012_marked_the_40th_Anniversary_of_President_Nixon%E2%80%99s_extraordinary_meetings_with_leaders_of_the_People%E2%80%99s_Republic_of_China_-_3.jpg",
-        "alt": "Richard Nixon Foundation and the United States Institute of Peace (USIP) on March 7th, 2012 marked the 40th Anniversary of President Nixon’s extraordinary meetings with leaders of the People’s Republic of China - 3 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Richard Nixon Foundation and the United States Institute of Peace (USIP) on March 7th, 2012 marked the 40th Anniversary of President Nixon’s extraordinary meetings with leaders of the People’s Republic of China - 3.",
-        "credit": "Wikimedia Commons (CC BY 2.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Richard_Nixon_Foundation_and_the_United_States_Institute_of_Peace_(USIP)_on_March_7th,_2012_marked_the_40th_Anniversary_of_President_Nixon%E2%80%99s_extraordinary_meetings_with_leaders_of_the_People%E2%80%99s_Republic_of_China_-_3.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Je_plantes_mes_piquets.jpg",
+        "alt": "Je plantes mes piquets — reference image",
+        "caption": "Reference image: Je plantes mes piquets.",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Je_plantes_mes_piquets.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Richard_Nixon_Foundation_and_the_United_States_Institute_of_Peace_%28USIP%29_on_March_7th%2C_2012_marked_the_40th_Anniversary_of_President_Nixon%E2%80%99s_extraordinary_meetings_with_leaders_of_the_People%E2%80%99s_Republic_of_China_-_1.jpg",
-        "alt": "Richard Nixon Foundation and the United States Institute of Peace (USIP) on March 7th, 2012 marked the 40th Anniversary of President Nixon’s extraordinary meetings with leaders of the People’s Republic of China - 1 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Richard Nixon Foundation and the United States Institute of Peace (USIP) on March 7th, 2012 marked the 40th Anniversary of President Nixon’s extraordinary meetings with leaders of the People’s Republic of China - 1.",
-        "credit": "Wikimedia Commons (CC BY 2.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Richard_Nixon_Foundation_and_the_United_States_Institute_of_Peace_(USIP)_on_March_7th,_2012_marked_the_40th_Anniversary_of_President_Nixon%E2%80%99s_extraordinary_meetings_with_leaders_of_the_People%E2%80%99s_Republic_of_China_-_1.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/I_am_on_my_own_side_but_I_can_listen.jpg",
+        "alt": "I am on my own side but I can listen — reference image",
+        "caption": "Reference image: I am on my own side but I can listen.",
+        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:I_am_on_my_own_side_but_I_can_listen.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "cross-functional-influence-without-authority",
@@ -1539,55 +1479,34 @@
       {
         "title": "Consequences of influence tactics used with subordinates, peers, and the boss",
         "publisher": "Journal of Applied Psychology (Yukl & Tracey)",
-        "year": 1992,
+        "year": "1992",
         "url": "https://doi.org/10.1037/0021-9010.77.4.525",
         "takeaway": "Empirical workplace study demonstrating that rational persuasion, consultation, and inspirational appeal achieve the highest commitment across lateral and hierarchical relationships."
       },
       {
         "title": "The IKEA effect: When labor leads to love",
         "publisher": "Journal of Consumer Psychology (Norton, Mochon & Ariely)",
-        "year": 2012,
+        "year": "2011",
         "url": "https://doi.org/10.1016/j.jcps.2011.08.002",
         "takeaway": "Experimental series showing people assign significantly greater value and endorsement to outputs they actively help assemble or co-create."
       },
       {
         "title": "Psychological Safety and Learning Behavior in Work Teams",
         "publisher": "Administrative Science Quarterly (Edmondson)",
-        "year": 1999,
+        "year": "1999",
         "url": "https://doi.org/10.2307/2666999",
         "takeaway": "Foundational field study demonstrating how candid, low-threat dialogue drives cross-functional error detection, learning, and team performance."
       },
       {
-        "title": "Influence Tactics and Objectives in Upward, Downward, and Lateral Influence Attempts",
-        "publisher": "Journal of Applied Psychology (Yukl, Guinan & Sottolano)",
-        "year": 1995,
-        "url": "https://doi.org/10.1037/0021-9010.80.1.25",
-        "takeaway": "Clarifies why lateral peer influence depends heavily on consultation, personal appeal, and exchange of mutual value rather than authority claims."
+        "title": "The role of leader influence tactics and safety climate in engaging employees' safety participation",
+        "publisher": "Risk analysis : an official publication of the Society for Risk Analysis (PubMed)",
+        "year": "2006",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17054524/",
+        "takeaway": "In a UK manufacturer, leader influence tactics such as consultation and rational persuasion were linked to higher employee safety participation."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Infinitely_intersecting_circles_%28Taxicab_geometry%29.PNG",
-        "alt": "Infinitely intersecting circles (Taxicab geometry) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Infinitely intersecting circles (Taxicab geometry).",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Infinitely_intersecting_circles_(Taxicab_geometry).PNG"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/NASA_NF_533_reporting_structure.jpg",
-        "alt": "NASA NF 533 reporting structure — scientific reference image",
-        "caption": "Clinical & scientific reference plate: NASA NF 533 reporting structure.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA_NF_533_reporting_structure.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Perunova_svetinja_-_simbol.jpg",
-        "alt": "Perunova svetinja - simbol — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Perunova svetinja - simbol.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perunova_svetinja_-_simbol.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "adult-adhd-late-diagnosis-vs-screen-overload",
@@ -1804,28 +1723,28 @@
       {
         "title": "TikTok and Attention-Deficit/Hyperactivity Disorder: A Cross-Sectional Study of Social Media Content Quality",
         "publisher": "Canadian Journal of Psychiatry (Yeung, Ng & Abi-Jaoude)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35196157/",
         "takeaway": "Audited the top 100 #ADHD TikTok videos (>280M views), finding 52% were misleading and only 21% clinically useful."
       },
       {
         "title": "The World Federation of ADHD International Consensus Statement: 208 Evidence-based conclusions about the disorder",
         "publisher": "Neuroscience & Biobehavioral Reviews (Faraone et al.)",
-        "year": 2021,
+        "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33549739/",
         "takeaway": "Authoritative international synthesis covering ADHD genetics, lifespan trajectory, neurobiology, differential diagnosis, and multimodal treatment efficacy."
       },
       {
         "title": "A meta-analysis of the impact of short-term sleep deprivation on cognitive variables",
         "publisher": "Psychological Bulletin (Lim & Dinges)",
-        "year": 2010,
+        "year": "2010",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20438143/",
         "takeaway": "Meta-analysis establishing large negative effects of sleep restriction on sustained attention, vigilance, and working memory that mimic executive-function disorders."
       },
       {
-        "title": "Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity",
+        "title": "Brain Drain: The Mere Presence of One’s Own Smartphone Reduces Available Cognitive Capacity",
         "publisher": "Journal of the Association for Consumer Research (Ward et al.)",
-        "year": 2017,
+        "year": "2017",
         "url": "https://doi.org/10.1086/691462",
         "takeaway": "Experimental proof that keeping a silent smartphone within reach on a desk significantly reduces available working memory and fluid attention compared to leaving it in another room."
       }
@@ -1852,7 +1771,8 @@
         "credit": "Wikimedia Commons (CC BY 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fnbeh-08-00171-g002.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "loneliness-epidemic-health-risk-practical-remedies",
@@ -2074,50 +1994,44 @@
         "takeaway": "Comprehensive national public-health synthesis quantifying cardiovascular, dementia, mental-health, and premature mortality risks of isolation alongside community-building pillars."
       },
       {
-        "title": "Social Relationships and Mortality Risk: A Meta-analytic Review",
+        "title": "Social relationships and mortality risk: a meta-analytic review",
         "publisher": "PLoS Medicine (Holt-Lunstad, Smith & Layton)",
-        "year": 2010,
+        "year": "2010",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20668659/",
         "takeaway": "Meta-analysis of 148 studies (n=308,849) showing stronger social relationships predicted a 50% greater likelihood of survival—comparable to major established medical risk factors."
       },
       {
-        "title": "A Meta-Analysis of Interventions to Reduce Loneliness",
+        "title": "A meta-analysis of interventions to reduce loneliness",
         "publisher": "Personality and Social Psychology Review (Masi et al.)",
-        "year": 2011,
+        "year": "2011",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20716644/",
         "takeaway": "Found that interventions addressing maladaptive social cognition outperformed simple social-contact mixers alone."
       },
       {
         "title": "How many hours does it take to make a friend?",
         "publisher": "Journal of Social and Personal Relationships (Hall)",
-        "year": 2019,
+        "year": "2018",
         "url": "https://doi.org/10.1177/0265407518761225",
         "takeaway": "Quantified that transitioning from acquaintance to casual friend requires ~50 shared hours, ~90 hours for real friendship, and 200+ hours for close friendship."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/HPA_Axis_Diagram_%28Brian_M_Sweis_2012%29-IT.png",
-        "alt": "HPA Axis Diagram (Brian M Sweis 2012)-IT — scientific reference image",
-        "caption": "Clinical & scientific reference plate: HPA Axis Diagram (Brian M Sweis 2012)-IT.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HPA_Axis_Diagram_(Brian_M_Sweis_2012)-IT.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Lickey_Hills_Community_Orchard_Third_Annual_Wassail_Event_-_geograph.org.uk_-_4316786.jpg",
+        "alt": "Lickey Hills Community Orchard Third Annual Wassail Event - geograph.org.uk - 4316786 — reference image",
+        "caption": "Reference image: Lickey Hills Community Orchard Third Annual Wassail Event - geograph.org.uk - 4316786.",
+        "credit": "Wikimedia Commons (CC BY-SA 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lickey_Hills_Community_Orchard_Third_Annual_Wassail_Event_-_geograph.org.uk_-_4316786.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/%E0%AE%85%E0%AE%9F%E0%AF%8D%E0%AE%B0%E0%AE%BF%E0%AE%A9%E0%AF%8B_%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AE%BF%E0%AE%B0%E0%AF%8B%E0%AE%AA%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%87%E0%AE%AF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A8%E0%AF%80%E0%AE%B0%E0%AF%8D_%E0%AE%8E%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%8D%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%82%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D1.png",
-        "alt": "அட்ரினோ கார்டிகோடிரோபிக் இயக்குநீர் எதிர்ப்பின்னூட்டம்1 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: அட்ரினோ கார்டிகோடிரோபிக் இயக்குநீர் எதிர்ப்பின்னூட்டம்1.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%AE%85%E0%AE%9F%E0%AF%8D%E0%AE%B0%E0%AE%BF%E0%AE%A9%E0%AF%8B_%E0%AE%95%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%9F%E0%AE%BF%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AE%BF%E0%AE%B0%E0%AF%8B%E0%AE%AA%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%87%E0%AE%AF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%A8%E0%AF%80%E0%AE%B0%E0%AF%8D_%E0%AE%8E%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%8D%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%82%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D1.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Hypothalamic-pituitary-adrenal_axis_diagram.jpg",
-        "alt": "Hypothalamic-pituitary-adrenal axis diagram — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Hypothalamic-pituitary-adrenal axis diagram.",
-        "credit": "Wikimedia Commons (CC BY 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hypothalamic-pituitary-adrenal_axis_diagram.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Lickey_Hills_Community_Orchard_Third_Annual_Wassail_Event_-_geograph.org.uk_-_4316794.jpg",
+        "alt": "Lickey Hills Community Orchard Third Annual Wassail Event - geograph.org.uk - 4316794 — reference image",
+        "caption": "Reference image: Lickey Hills Community Orchard Third Annual Wassail Event - geograph.org.uk - 4316794.",
+        "credit": "Wikimedia Commons (CC BY-SA 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lickey_Hills_Community_Orchard_Third_Annual_Wassail_Event_-_geograph.org.uk_-_4316794.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "scalp-oiling-seborrheic-dermatitis-malassezia",
@@ -2334,21 +2248,21 @@
       {
         "title": "Topical antifungals for seborrhoeic dermatitis",
         "publisher": "Cochrane Database of Systematic Reviews (Okokon et al.)",
-        "year": 2015,
+        "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25933684/",
         "takeaway": "Meta-analysis of 51 trials (n=9,052) establishing ketoconazole and ciclopirox as highly effective, well-tolerated topical therapies for clearing scalp seborrheic dermatitis."
       },
       {
-        "title": "Malassezia globosa and restricta: Breakthrough Understanding of the Etiology and Treatment of Dandruff and Seborrheic Dermatitis through Whole-Genome Analysis",
+        "title": "Malassezia globosa and restricta: breakthrough understanding of the etiology and treatment of dandruff and seborrheic dermatitis through whole-genome analysis",
         "publisher": "Journal of Investigative Dermatology Symposium Proceedings (Dawson)",
-        "year": 2007,
+        "year": "2007",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18004291/",
         "takeaway": "Revealed Malassezia's absence of fatty-acid synthase and reliance on extracellular lipases that cleave triglycerides into barrier-disrupting free oleic acid."
       },
       {
         "title": "Seborrheic Dermatitis and Dandruff: A Comprehensive Review",
         "publisher": "Journal of Clinical and Investigative Dermatology (Borda & Wikramanayake)",
-        "year": 2015,
+        "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27148560/",
         "takeaway": "Reviews pathophysiology linking sebum composition, Malassezia lipases, and host susceptibility alongside evidence-based antifungal and anti-inflammatory regimens."
       },
@@ -2369,20 +2283,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malassezia_furfur_in_skin_scale_from_a_patient_with_tinea_versicolor_PHIL_3938_lores.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Baby_With_Cradle_Cap.jpg",
-        "alt": "Baby With Cradle Cap — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Baby With Cradle Cap.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baby_With_Cradle_Cap.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Gray944.png",
-        "alt": "Gray944 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray944.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cradle_cap_new_photo_help_in_diagnosis.jpg",
+        "alt": "Cradle cap new photo help in diagnosis — reference image",
+        "caption": "Reference image: Cradle cap new photo help in diagnosis.",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cradle_cap_new_photo_help_in_diagnosis.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "root-canal-toxicity-netflix-documentary-myth",
@@ -2604,25 +2512,25 @@
         "takeaway": "Summarizes joint ADA/AAE/AADR scientific consensus refuting Weston Price's 1920s focal infection claims and confirming root canal safety."
       },
       {
-        "title": "Dental Caries and Head and Neck Cancers",
-        "publisher": "JAMA Otolaryngology–Head & Neck Surgery (Tezal et al.)",
-        "year": 2013,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/24030723/",
-        "takeaway": "Case-control study finding patients with prior endodontic treatments had NO elevated head-and-neck cancer risk (and lower odds), contradicting focal-infection cancer claims."
-      },
-      {
-        "title": "Endodontic treatment outcomes in a large patient population in the USA: an epidemiological study",
-        "publisher": "Journal of Endodontics (Salehrabi & Rotstein)",
-        "year": 2004,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/15564866/",
-        "takeaway": "Analyzed 1.46 million root-canaled teeth across 8 years, documenting 97% tooth retention and underscoring the protective role of prompt permanent crowns."
-      },
-      {
         "title": "A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health",
         "publisher": "International Endodontic Journal (Ng, Mann & Gulabivala)",
-        "year": 2011,
+        "year": "2011",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21366626/",
         "takeaway": "Prospective clinical cohort demonstrating high periapical healing rates with modern disinfection, patency, and quality coronal restorations."
+      },
+      {
+        "title": "Tooth survival following non-surgical root canal treatment: a systematic review of the literature",
+        "publisher": "International endodontic journal (PubMed)",
+        "year": "2010",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20158529/",
+        "takeaway": "A systematic review found 86% to 93% of root-filled teeth survived over 2 to 10 years, and a crown after treatment improved survival."
+      },
+      {
+        "title": "A prospective study of the factors affecting outcomes of non-surgical root canal treatment: part 2: tooth survival",
+        "publisher": "International endodontic journal (PubMed)",
+        "year": "2011",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21366627/",
+        "takeaway": "A prospective study of university endodontic cases reported about 95% four-year tooth survival after primary or secondary root canal treatment."
       }
     ],
     "visualGallery": [
@@ -2647,7 +2555,8 @@
         "credit": "Wikimedia Commons (CC BY 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomy_and_physiology_of_animals_Stucture_of_tooth.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "double-cleansing-oil-cleanser-sebaceous-filaments",
@@ -2877,7 +2786,7 @@
         "takeaway": "Establishes topical retinoids (including adapalene) and multimodal topical care as foundational evidence-based interventions for follicular hyperkeratosis and comedones."
       },
       {
-        "title": "Cleansing Without Compromise: The Impact of Cleansers on the Skin Barrier and the Technology of Mild Cleansing",
+        "title": "Cleansing without compromise: the impact of cleansers on the skin barrier and the technology of mild cleansing",
         "publisher": "Dermatologic Therapy (Ananthapadmanabhan et al.)",
         "year": "2004",
         "url": "https://pubmed.ncbi.nlm.nih.gov/14728695/",
@@ -2898,22 +2807,9 @@
         "caption": "Clinical & scientific reference plate: Anatomy of the skin.",
         "credit": "Wikimedia Commons (CC BY 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_skin.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Blausen_0437_HairFollicleAnatomy.png",
-        "alt": "Blausen 0437 HairFollicleAnatomy — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Blausen 0437 HairFollicleAnatomy.",
-        "credit": "Wikimedia Commons (CC BY 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0437_HairFollicleAnatomy.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Gray944.png",
-        "alt": "Gray944 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray944.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "h-pylori-stomach-ulcer-testing-natural-mastic",
@@ -3143,7 +3039,7 @@
         "takeaway": "Summarizes urea breath testing, stool antigen assays, endoscopy indications, and eradication protocols for H. pylori- and NSAID-associated ulcers."
       },
       {
-        "title": "The Effect of Mastic Gum on Helicobacter pylori: A Randomized Pilot Study",
+        "title": "The effect of mastic gum on Helicobacter pylori: a randomized pilot study",
         "publisher": "Phytomedicine (Dabos et al.)",
         "year": "2010",
         "url": "https://pubmed.ncbi.nlm.nih.gov/19879118/",
@@ -3171,15 +3067,9 @@
         "caption": "Clinical & scientific reference plate: H pylori ulcer diagram ja.",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:H_pylori_ulcer_diagram_ja.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Hpylori.jpg",
-        "alt": "Hpylori — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Hpylori.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hpylori.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "ashwagandha-ksm66-anxiety-thyroid-liver-safety",
@@ -3409,7 +3299,7 @@
         "takeaway": "Documents confirmed cases of cholestatic and mixed hepatotoxicity occurring 2–12 weeks after starting ashwagandha products, typically resolving after discontinuation."
       },
       {
-        "title": "An Investigation Into the Stress-Relieving and Pharmacological Actions of an Ashwagandha (Withania somnifera) Extract: A Randomized, Double-Blind, Placebo-Controlled Study",
+        "title": "An investigation into the stress-relieving and pharmacological actions of an ashwagandha (Withania somnifera) extract: A randomized, double-blind, placebo-controlled study",
         "publisher": "Medicine (Lopresti et al.)",
         "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31517876/",
@@ -3425,13 +3315,6 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Aswagandhaherb11.jpg",
-        "alt": "Aswagandhaherb11 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Aswagandhaherb11.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aswagandhaherb11.jpg"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Anatomy_and_physiology_of_animals_Thyroid_%26_parathyroid_glands.jpg",
         "alt": "Anatomy and physiology of animals Thyroid & parathyroid glands — scientific reference image",
         "caption": "Clinical & scientific reference plate: Anatomy and physiology of animals Thyroid & parathyroid glands.",
@@ -3445,7 +3328,8 @@
         "credit": "Wikimedia Commons (CC BY 2.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ashwagandha_(Withania_somnifera).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "post-pill-acne-period-recovery-timeline-guide",
@@ -3661,21 +3545,14 @@
     },
     "references": [
       {
-        "title": "Combined Hormonal Birth Control: Pill, Patch, and Ring",
-        "publisher": "American College of Obstetricians and Gynecologists (ACOG)",
-        "year": "2024",
-        "url": "https://www.acog.org/womens-health/faqs/combined-hormonal-birth-control-pill-patch-and-ring",
-        "takeaway": "Explains mechanism of ovulation suppression, rapid return to baseline fertility after stopping, and non-contraceptive skin and cycle benefits that may recede upon cessation."
-      },
-      {
-        "title": "Return of Fertility After Discontinuation of Contraception: A Systematic Review and Meta-Analysis",
+        "title": "Return of fertility after discontinuation of contraception: a systematic review and meta-analysis",
         "publisher": "Contraception and Reproductive Medicine (Girum & Wasie)",
         "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30062044/",
         "takeaway": "Pooled 22 studies (14,884 women) showing an 83.1% pregnancy rate within 12 months of stopping contraception, confirming no lasting fertility penalty from prior pill use."
       },
       {
-        "title": "Cycle Characteristics After Discontinuation of Oral Contraceptives",
+        "title": "Cycle characteristics after discontinuation of oral contraceptives",
         "publisher": "Gynecological Endocrinology (Gnoth et al.)",
         "year": "2002",
         "url": "https://pubmed.ncbi.nlm.nih.gov/12396560/",
@@ -3687,31 +3564,17 @@
         "year": "2023",
         "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication",
         "takeaway": "Recommends 0.4–0.8 mg daily folic acid for all individuals capable of becoming pregnant—vital immediately when stopping hormonal contraception."
+      },
+      {
+        "title": "Determining the time androgens and sex hormone-binding globulin take to return to baseline after discontinuation of oral contraceptives in women with polycystic ovary syndrome: a prospective study",
+        "publisher": "Fertility and sterility (PubMed)",
+        "year": "2007",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17118366/",
+        "takeaway": "In women with PCOS, androgens and sex hormone-binding globulin returned to baseline about 8 weeks after stopping oral contraceptive pills."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Teotl_Theorem.jpg",
-        "alt": "Teotl Theorem — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Teotl Theorem.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teotl_Theorem.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/MenstrualCycle2.png",
-        "alt": "MenstrualCycle2 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: MenstrualCycle2.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MenstrualCycle2.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Hypothalamic%E2%80%93pituitary%E2%80%93gonadal_axis_in_females.png",
-        "alt": "Hypothalamic–pituitary–gonadal axis in females — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Hypothalamic–pituitary–gonadal axis in females.",
-        "credit": "Wikimedia Commons (CC BY 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hypothalamic%E2%80%93pituitary%E2%80%93gonadal_axis_in_females.png"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "positional-sleep-apnea-side-sleeping-pillows",
@@ -3927,7 +3790,7 @@
     },
     "references": [
       {
-        "title": "Positional Therapy for Obstructive Sleep Apnoea",
+        "title": "Positional therapy for obstructive sleep apnoea",
         "publisher": "Cochrane Database of Systematic Reviews (Srijithesh et al.)",
         "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31041813/",
@@ -3941,7 +3804,7 @@
         "takeaway": "Establishes diagnostic confirmation standards and clinical indications for CPAP alongside adjunctive behavioral and positional management in adult OSA."
       },
       {
-        "title": "A Randomized, Controlled Trial of Positional Therapy Versus Oral Appliance Therapy for Position-Dependent Sleep Apnea",
+        "title": "A randomized, controlled trial of positional therapy versus oral appliance therapy for position-dependent sleep apnea",
         "publisher": "Sleep Medicine (Benoist et al.)",
         "year": "2017",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28522078/",
@@ -3955,29 +3818,8 @@
         "takeaway": "Outlines how supine airway obstruction occurs, cardiovascular consequences of untreated OSA, and evidence-based behavioral, positional, oral-appliance, and CPAP options."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Mr-yoga-infinity-pose.jpg",
-        "alt": "Mr-yoga-infinity-pose — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Mr-yoga-infinity-pose.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mr-yoga-infinity-pose.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Coat_of_Arms_of_Osa_%28Perm_krai%29_%281989%29.png",
-        "alt": "Coat of Arms of Osa (Perm krai) (1989) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Coat of Arms of Osa (Perm krai) (1989).",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Osa_(Perm_krai)_(1989).png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mr-yoga-half-lotus-infinity-pose.jpg",
-        "alt": "Mr-yoga-half-lotus-infinity-pose — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Mr-yoga-half-lotus-infinity-pose.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mr-yoga-half-lotus-infinity-pose.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "lower-back-pain-mri-bulging-disc-fear-myth",
@@ -4193,28 +4035,28 @@
     },
     "references": [
       {
-        "title": "Systematic Literature Review of Imaging Features of Spinal Degeneration in Asymptomatic Populations",
+        "title": "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations",
         "publisher": "AJNR American Journal of Neuroradiology (Brinjikji et al.)",
         "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25430861/",
         "takeaway": "Analyzed 3,110 pain-free individuals across 33 studies, proving disc bulges (30% at age 20; 50% at 40; 84% at 80) and degeneration are extremely common normal aging features."
       },
       {
-        "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline",
+        "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain: A Clinical Practice Guideline From the American College of Physicians",
         "publisher": "American College of Physicians (Annals of Internal Medicine, Qaseem et al.)",
         "year": "2017",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28192789/",
         "takeaway": "Recommends staying active, superficial heat, and structured exercise while avoiding routine early imaging and opioids for uncomplicated low back pain."
       },
       {
-        "title": "The Probability of Spontaneous Regression of Lumbar Herniated Disc: A Systematic Review",
+        "title": "The probability of spontaneous regression of lumbar herniated disc: a systematic review",
         "publisher": "Clinical Rehabilitation (Chiu et al.)",
         "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25009200/",
         "takeaway": "Documented spontaneous MRI regression rates of 96% for disc sequestration, 70% for extrusion, and 41% for protrusion under conservative non-surgical management."
       },
       {
-        "title": "Imaging Strategies for Low-Back Pain: Systematic Review and Meta-Analysis",
+        "title": "Imaging strategies for low-back pain: systematic review and meta-analysis",
         "publisher": "The Lancet (Chou et al.)",
         "year": "2009",
         "url": "https://pubmed.ncbi.nlm.nih.gov/19200918/",
@@ -4230,20 +4072,21 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lumbar_Spine_111353-rgbcb.png"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Gray66.png",
-        "alt": "Gray66 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray66.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray66.png"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/LUMBAR_DISC_HERNIATION.jpg",
         "alt": "LUMBAR DISC HERNIATION — scientific reference image",
         "caption": "Clinical & scientific reference plate: LUMBAR DISC HERNIATION.",
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:LUMBAR_DISC_HERNIATION.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Hernie_discale_L4_L5.png",
+        "alt": "Hernie discale L4 L5 — reference image",
+        "caption": "Reference image: Hernie discale L4 L5.",
+        "credit": "Wikimedia Commons (CC0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hernie_discale_L4_L5.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "lutein-zeaxanthin-macular-health-vision-claims",
@@ -4466,7 +4309,7 @@
         "takeaway": "Summarizes the landmark randomized trials showing 10 mg lutein + 2 mg zeaxanthin reduces progression from intermediate to late AMD by ~25% without beta-carotene lung-cancer hazard."
       },
       {
-        "title": "Long-Term Outcomes of Adding Lutein/Zeaxanthin and Omega-3 Fatty Acids to the AREDS Supplements on Age-Related Macular Degeneration Progression: AREDS2 Report 28",
+        "title": "Long-term Outcomes of Adding Lutein/Zeaxanthin and ω-3 Fatty Acids to the AREDS Supplements on Age-Related Macular Degeneration Progression: AREDS2 Report 28",
         "publisher": "JAMA Ophthalmology (Chew et al.)",
         "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35653117/",
@@ -4494,22 +4337,9 @@
         "caption": "Clinical & scientific reference plate: OCT of small Macular hole on the left eye.",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:OCT_of_small_Macular_hole_on_the_left_eye.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Human_eye_cross-sectional_view_grayscale.png",
-        "alt": "Human eye cross-sectional view grayscale — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Human eye cross-sectional view grayscale.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_eye_cross-sectional_view_grayscale.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Human_eye_cross-sectional_view_grayscale_sv.png",
-        "alt": "Human eye cross-sectional view grayscale sv — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Human eye cross-sectional view grayscale sv.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_eye_cross-sectional_view_grayscale_sv.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "garlic-extract-aged-blood-pressure-cholesterol",
@@ -4620,14 +4450,6 @@
           "thumbnailUrl": "https://i.ytimg.com/vi/vKx_8hvchkU/hqdefault.jpg"
         },
         {
-          "videoId": "f6MJVSsKd-I",
-          "title": "This Biblical Powder UNCLOGS Your Arteries Permanently (Doctor Explains)",
-          "format": "Vlog",
-          "channelOrAngle": "Dr. Mitch Rice",
-          "url": "https://www.youtube.com/watch?v=f6MJVSsKd-I",
-          "thumbnailUrl": "https://i.ytimg.com/vi/f6MJVSsKd-I/hqdefault.jpg"
-        },
-        {
           "videoId": "PaDP7XvFfeg",
           "title": "I Ate the Wrong Garlic for Years (The One That Actually Reverses Plaque)",
           "format": "Vlog",
@@ -4725,7 +4547,7 @@
     },
     "references": [
       {
-        "title": "Garlic Lowers Blood Pressure in Hypertensive Subjects, Improves Arterial Stiffness and Gut Microbiota: A Review and Meta-Analysis",
+        "title": "Garlic lowers blood pressure in hypertensive subjects, improves arterial stiffness and gut microbiota: A review and meta-analysis",
         "publisher": "Experimental and Therapeutic Medicine (Ried)",
         "year": "2020",
         "url": "https://pubmed.ncbi.nlm.nih.gov/32010325/",
@@ -4762,20 +4584,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blood_pressure_sphygmomanometer_1ede124095e511e397fb0eaf6d89903c_8.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Piffi_allkrydda.jpg",
-        "alt": "Piffi allkrydda — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Piffi allkrydda.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piffi_allkrydda.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Wild_garlic%2C_Allium_ursinum_-_geograph.org.uk_-_420104.jpg",
+        "alt": "Wild garlic, Allium ursinum - geograph.org.uk - 420104 — reference image",
+        "caption": "Reference image: Wild garlic, Allium ursinum - geograph.org.uk - 420104.",
+        "credit": "Wikimedia Commons (CC BY-SA 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_garlic,_Allium_ursinum_-_geograph.org.uk_-_420104.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "strep-throat-vs-viral-sore-throat-centor-score",
@@ -4998,21 +4814,21 @@
         "takeaway": "Details Centor triage criteria, why cough/rhinorrhea point toward viral causes, mandatory RADT confirmation, and penicillin/amoxicillin first-line therapy."
       },
       {
-        "title": "Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis",
+        "title": "Clinical practice guideline for the diagnosis and management of group A streptococcal pharyngitis: 2012 update by the Infectious Diseases Society of America",
         "publisher": "Infectious Diseases Society of America (Clinical Infectious Diseases, Shulman et al.)",
         "year": "2012",
         "url": "https://pubmed.ncbi.nlm.nih.gov/22965026/",
         "takeaway": "Authoritative guideline advising against visual-only diagnosis, mandating RADT (plus backup pediatric culture), and prioritizing narrow-spectrum beta-lactams."
       },
       {
-        "title": "Antibiotics for People With a Sore Throat",
+        "title": "Antibiotics for treatment of sore throat in children and adults",
         "publisher": "Cochrane Database of Systematic Reviews (Spinks et al.)",
         "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34881426/",
         "takeaway": "Confirms modest ~16-hour symptom shortening overall alongside meaningful reduction in acute rheumatic fever and suppurative complications when GAS is confirmed."
       },
       {
-        "title": "Empirical Validation of Guidelines for the Management of Pharyngitis in Children and Adults (McIsaac Score)",
+        "title": "Empirical validation of guidelines for the management of pharyngitis in children and adults",
         "publisher": "JAMA (McIsaac et al.)",
         "year": "2004",
         "url": "https://pubmed.ncbi.nlm.nih.gov/15069046/",
@@ -5021,27 +4837,21 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Streptococcus_pyogenes.jpg",
-        "alt": "Streptococcus pyogenes — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Streptococcus pyogenes.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streptococcus_pyogenes.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Cat_scratch_disease_new_photo_for_diagnosis.jpg",
+        "alt": "Cat scratch disease new photo for diagnosis — reference image",
+        "caption": "Reference image: Cat scratch disease new photo for diagnosis.",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cat_scratch_disease_new_photo_for_diagnosis.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Streptococcus_pyogenes_01_thumbnail.png",
-        "alt": "Streptococcus pyogenes 01 thumbnail — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Streptococcus pyogenes 01 thumbnail.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streptococcus_pyogenes_01_thumbnail.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Gram_stain_of_Streptococcus_pyogenes.jpg",
-        "alt": "Gram stain of Streptococcus pyogenes — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gram stain of Streptococcus pyogenes.",
-        "credit": "Wikimedia Commons (CC BY 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gram_stain_of_Streptococcus_pyogenes.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Pink_Amoxicillin_Pills_%28875_mg%29_%28RX_763%29_%2831253739%29.jpg",
+        "alt": "Pink Amoxicillin Pills (875 mg) (RX 763) (31253739) — reference image",
+        "caption": "Reference image: Pink Amoxicillin Pills (875 mg) (RX 763) (31253739).",
+        "credit": "Wikimedia Commons (CC BY-SA 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink_Amoxicillin_Pills_(875_mg)_(RX_763)_(31253739).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "red-40-synthetic-food-dyes-adhd-behavior-trials",
@@ -5257,7 +5067,7 @@
     },
     "references": [
       {
-        "title": "Meta-Analysis of Attention-Deficit/Hyperactivity Disorder or Attention-Deficit/Hyperactivity Disorder Symptoms, Restriction Diet, and Synthetic Food Color Additives",
+        "title": "Meta-analysis of attention-deficit/hyperactivity disorder or attention-deficit/hyperactivity disorder symptoms, restriction diet, and synthetic food color additives",
         "publisher": "Journal of the American Academy of Child & Adolescent Psychiatry (Nigg et al.)",
         "year": "2012",
         "url": "https://pubmed.ncbi.nlm.nih.gov/22176942/",
@@ -5271,7 +5081,7 @@
         "takeaway": "Comprehensive evaluation of 27 human clinical trials concluding synthetic food dyes can cause or exacerbate neurobehavioral effects in a subset of sensitive children."
       },
       {
-        "title": "Food Additives and Hyperactive Behaviour in 3-Year-Old and 8/9-Year-Old Children in the Community: A Randomised, Double-Blinded, Placebo-Controlled Trial (Southampton Study)",
+        "title": "Food additives and hyperactive behaviour in 3-year-old and 8/9-year-old children in the community: a randomised, double-blinded, placebo-controlled trial",
         "publisher": "The Lancet (McCann et al.)",
         "year": "2007",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17825405/",
@@ -5285,29 +5095,8 @@
         "takeaway": "Outlines U.S. regulatory oversight of certified synthetic color additives, including revocation of FD&C Red No. 3 in foods and ongoing safety reviews."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "body-language-myths-crossed-arms-eye-contact",
@@ -5523,57 +5312,36 @@
     },
     "references": [
       {
-        "title": "Cues to Deception",
+        "title": "Cues to deception",
         "publisher": "Psychological Bulletin (DePaulo et al.)",
-        "year": 2003,
+        "year": "2003",
         "url": "https://pubmed.ncbi.nlm.nih.gov/12555795/",
         "takeaway": "Meta-analysis of 120 independent samples and 158 cues showed popular visual 'tells' like gaze aversion and fidgeting have negligible links to lying."
       },
       {
-        "title": "Accuracy of Deception Judgments",
+        "title": "Accuracy of deception judgments",
         "publisher": "Personality and Social Psychology Review (Bond & DePaulo)",
-        "year": 2006,
+        "year": "2006",
         "url": "https://pubmed.ncbi.nlm.nih.gov/16859438/",
         "takeaway": "Across 206 studies and 24,483 judges, visual lie-detection accuracy averaged 54%, barely above chance regardless of professional confidence."
       },
       {
-        "title": "The Eyes Don't Have It: Lie Detection and Neuro-Linguistic Programming",
-        "publisher": "PLOS ONE (Wiseman et al.)",
-        "year": 2012,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/22808122/",
-        "takeaway": "Controlled experiments falsified the popular NLP claim that looking left versus right indicates truth or fabrication."
-      },
-      {
         "title": "Reading Lies: Nonverbal Communication and Deception",
         "publisher": "Annual Review of Psychology (Vrij, Hartwig & Granhag)",
-        "year": 2019,
+        "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30609913/",
         "takeaway": "Comprehensive review concluding that structured verbal interviewing and verifiable details vastly outperform nonverbal cue reading."
+      },
+      {
+        "title": "The eyes don't have it: lie detection and Neuro-Linguistic Programming",
+        "publisher": "PloS one (PubMed)",
+        "year": "2012",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22808128/",
+        "takeaway": "Three studies found that the popular claim that looking up and to the right signals lying did not match actual liars' or truth tellers' eye movements."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Plesiosaurus%C3%A9chelle.PNG",
-        "alt": "Plesiosauruséchelle — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Plesiosauruséchelle.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plesiosaurus%C3%A9chelle.PNG"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Anhanguera_scale.png",
-        "alt": "Anhanguera scale — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Anhanguera scale.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anhanguera_scale.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "accountability-without-micromanagement-cadence",
@@ -5803,9 +5571,9 @@
         "takeaway": "Meta-analysis of 136 independent workplace samples proving psychological safety strongly predicts voice, knowledge sharing, and task performance."
       },
       {
-        "title": "Building a Practically Useful Theory of Goal Setting and Task Motivation: A 35-Year Odyssey",
+        "title": "Building a practically useful theory of goal setting and task motivation. A 35-year odyssey",
         "publisher": "American Psychologist (Locke & Latham)",
-        "year": 2002,
+        "year": "2002",
         "url": "https://pubmed.ncbi.nlm.nih.gov/12237980/",
         "takeaway": "Landmark synthesis showing specific, challenging goals paired with clear feedback substantially outperform vague exhortations."
       },
@@ -5819,27 +5587,21 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Safety_and_work.jpg",
+        "alt": "Safety and work — reference image",
+        "caption": "Reference image: Safety and work.",
+        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Safety_and_work.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Safety_Net_-_geograph.org.uk_-_975426.jpg",
+        "alt": "Safety Net - geograph.org.uk - 975426 — reference image",
+        "caption": "Reference image: Safety Net - geograph.org.uk - 975426.",
+        "credit": "Wikimedia Commons (CC BY-SA 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Safety_Net_-_geograph.org.uk_-_975426.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "implementation-intentions-if-then-planning-meta",
@@ -6069,43 +5831,44 @@
         "takeaway": "Explains the neurocognitive mechanism of strategic automaticity—how linking situational cues to behaviors conserves executive willpower."
       },
       {
-        "title": "A Meta-Analysis on the Effectiveness of Mental Contrasting With Implementation Intentions (MCII)",
-        "publisher": "Frontiers in Psychology (Wang, Gai & Clark)",
-        "year": 2021,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/34093314/",
-        "takeaway": "Confirmed across controlled trials that pairing obstacle contrast with If-Then planning improves health, academic, and self-regulation outcomes."
-      },
-      {
-        "title": "Does Changing Behavioral Intentions Engender Behavior Change? A Meta-Analysis of the Experimental Evidence",
+        "title": "Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence",
         "publisher": "Psychological Bulletin (Webb & Sheeran)",
-        "year": 2006,
+        "year": "2006",
         "url": "https://pubmed.ncbi.nlm.nih.gov/16536643/",
         "takeaway": "Showed that large shifts in motivation produce only small-to-medium shifts in real behavior unless bridged by concrete action plans."
+      },
+      {
+        "title": "A Meta-Analysis of the Effects of Mental Contrasting With Implementation Intentions on Goal Attainment",
+        "publisher": "Frontiers in psychology (PubMed)",
+        "year": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34054628/",
+        "takeaway": "A meta-analysis of 21 studies found mental contrasting with implementation intentions modestly improved goal attainment, with possible publication bias."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/HK_FPA_Poster_1952.jpg",
+        "alt": "HK FPA Poster 1952 — reference image",
+        "caption": "Reference image: HK FPA Poster 1952.",
+        "credit": "Wikimedia Commons (Public domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_FPA_Poster_1952.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Planned_Parenthood_steals_souls%2C_March_for_Life_2009_%283224103416%29.jpg",
+        "alt": "Planned Parenthood steals souls, March for Life 2009 (3224103416) — reference image",
+        "caption": "Reference image: Planned Parenthood steals souls, March for Life 2009 (3224103416).",
+        "credit": "Wikimedia Commons (CC BY-SA 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Planned_Parenthood_steals_souls,_March_for_Life_2009_(3224103416).jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Ukrainian_President_Petro_Poroshenko_and_Foreign_Affairs_of_Canada_Chrystia_Freeland.jpg",
+        "alt": "Ukrainian President Petro Poroshenko and Foreign Affairs of Canada Chrystia Freeland — reference image",
+        "caption": "Reference image: Ukrainian President Petro Poroshenko and Foreign Affairs of Canada Chrystia Freeland.",
+        "credit": "Wikimedia Commons (CC BY 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ukrainian_President_Petro_Poroshenko_and_Foreign_Affairs_of_Canada_Chrystia_Freeland.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "anger-venting-rage-rooms-catharsis-myth-debunked",
@@ -6321,13 +6084,6 @@
     },
     "references": [
       {
-        "title": "A Meta-Analytic Review of Anger Management Activities That Increase or Decrease Arousal: What Fuels or Douses Rage?",
-        "publisher": "Clinical Psychology Review (Kjærvik & Bushman)",
-        "year": 2024,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/38490131/",
-        "takeaway": "Meta-analysis of 154 studies (10,189 participants) proving arousal-decreasing practices strongly cut anger while venting and rage activities fail."
-      },
-      {
         "title": "Does Venting Anger Feed or Extinguish the Flame? Catharsis, Rumination, Distraction, Anger, and Aggressive Responding",
         "publisher": "Personality and Social Psychology Bulletin (Bushman)",
         "year": 2002,
@@ -6335,9 +6091,9 @@
         "takeaway": "Landmark controlled experiment demonstrating that hitting a punching bag while thinking of a provocateur made participants angrier and more aggressive than sitting quietly."
       },
       {
-        "title": "Brief Structured Respiration Practices Enhance Mood and Reduce Physiological Arousal",
+        "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
         "publisher": "Cell Reports Medicine (Balban et al.)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36630953/",
         "takeaway": "Randomized controlled trial showing 5 minutes daily of exhale-extended cyclic sighing rapidly lowers respiratory rate and physiological arousal."
       },
@@ -6347,6 +6103,13 @@
         "year": 2022,
         "url": "https://www.apa.org/topics/anger/control",
         "takeaway": "Clinical guidance endorsing relaxation, cognitive restructuring, and structured timeouts over cathartic venting."
+      },
+      {
+        "title": "A meta-analytic review of anger management activities that increase or decrease arousal: What fuels or douses rage?",
+        "publisher": "Clinical psychology review (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38518585/",
+        "takeaway": "A 2024 meta-analysis of 154 studies found arousal-lowering activities reduced anger and aggression, while arousal-increasing activities such as venting did not."
       }
     ],
     "visualGallery": [
@@ -6356,22 +6119,9 @@
         "caption": "Clinical & scientific reference plate: Lake with Calm Reflection and Cloudy Sky.",
         "credit": "Wikimedia Commons (CC0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_with_Calm_Reflection_and_Cloudy_Sky.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Reflections_in_the_lake_-_geograph.org.uk_-_716193.jpg",
-        "alt": "Reflections in the lake - geograph.org.uk - 716193 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Reflections in the lake - geograph.org.uk - 716193.",
-        "credit": "Wikimedia Commons (CC BY-SA 2.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reflections_in_the_lake_-_geograph.org.uk_-_716193.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "traction-alopecia-tight-braids-ponytails-guide",
@@ -6587,16 +6337,16 @@
     },
     "references": [
       {
-        "title": "Traction Alopecia: The Root of the Problem",
+        "title": "Traction alopecia: the root of the problem",
         "publisher": "Clinical, Cosmetic and Investigational Dermatology (Billero & Miteva)",
-        "year": 2018,
+        "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29670386/",
         "takeaway": "Comprehensive clinical review detailing biphasic early reversible vs. late scarring traction alopecia, the fringe sign, and treatment options."
       },
       {
-        "title": "All Hairstyles Are Not Created Equal: What the Dermatologist Needs to Know About Black Hairstyling Practices and the Risk of Traction Alopecia",
+        "title": "All hairstyles are not created equal: What the dermatologist needs to know about black hairstyling practices and the risk of traction alopecia (TA)",
         "publisher": "Journal of the American Academy of Dermatology (Haskin & Aguh)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27114262/",
         "takeaway": "Stratifies low-, moderate-, and high-tension hairstyles and highlights heightened risk when tight styling overlaps chemical relaxers."
       },
@@ -6608,36 +6358,23 @@
         "takeaway": "Official patient guideline warning that pain is an immediate signal to loosen styles and advising rotation and 2-month maximum braid duration."
       },
       {
-        "title": "Determinants of Marginal Traction Alopecia in African Girls and Women",
-        "publisher": "Journal of the American Academy of Dermatology (Khumalo et al.)",
-        "year": 2008,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/18694676/",
-        "takeaway": "Epidemiological study quantifying the steep surge in traction alopecia when tight braids or extensions are applied over relaxed hair."
+        "title": "Hair Loss: Diagnosis and Treatment",
+        "publisher": "American family physician (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39283847/",
+        "takeaway": "A family-physician review of hair loss states that traction alopecia is treated by decreasing tension on the hair."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Gray945.png",
-        "alt": "Gray945 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray945.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray945.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Traction_alopecia.jpg",
+        "alt": "Traction alopecia — reference image",
+        "caption": "Reference image: Traction alopecia.",
+        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traction_alopecia.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "dental-amalgam-silver-fillings-mercury-removal",
@@ -6860,16 +6597,16 @@
         "takeaway": "Official guidance advising against removing sound amalgam fillings while recommending non-mercury alternatives for new cavities in higher-risk groups."
       },
       {
-        "title": "Neuropsychological and Renal Effects of Dental Amalgam in Children: A Randomized Clinical Trial",
+        "title": "Neuropsychological and renal effects of dental amalgam in children: a randomized clinical trial",
         "publisher": "JAMA (Bellinger et al. — New England Children's Amalgam Trial)",
-        "year": 2006,
+        "year": "2006",
         "url": "https://pubmed.ncbi.nlm.nih.gov/16622139/",
         "takeaway": "Five-year RCT of 534 children showing no statistically significant differences in IQ, memory, visuomotor skills, or renal markers between amalgam and composite."
       },
       {
-        "title": "Neurobehavioral Effects of Dental Amalgam in Children: A Randomized Clinical Trial",
+        "title": "Neurobehavioral effects of dental amalgam in children: a randomized clinical trial",
         "publisher": "JAMA (DeRouen et al. — Casa Pia Trial)",
-        "year": 2006,
+        "year": "2006",
         "url": "https://pubmed.ncbi.nlm.nih.gov/16622140/",
         "takeaway": "Seven-year RCT of 507 children confirming no neurobehavioral or nerve-conduction deficits from dental amalgam restorations."
       },
@@ -6903,7 +6640,8 @@
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amalgam.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "pore-shrinking-ice-water-toner-myths-salicylic",
@@ -7121,14 +6859,14 @@
       {
         "title": "Facial Pores: Definition, Causes, and Treatment Options",
         "publisher": "Dermatologic Surgery (Lee, Seok, Jeong et al.)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26918966/",
         "takeaway": "Authoritative dermatology review detailing the three core biological causes of enlarged pores—sebum, reduced elasticity, and follicle volume—and evidence-based therapies."
       },
       {
-        "title": "Facial Skin Pores: A Multiethnic Study",
+        "title": "Facial skin pores: a multiethnic study",
         "publisher": "Clinical, Cosmetic and Investigational Dermatology (Flament et al.)",
-        "year": 2015,
+        "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25733918/",
         "takeaway": "Quantified how facial pore size varies across age, photoaging, and ethnicity, highlighting structural elasticity changes over time."
       },
@@ -7140,36 +6878,23 @@
         "takeaway": "Clinical patient guide endorsing non-comedogenic products, daily sunscreen, gentle exfoliation, and retinol while discouraging squeezing and harsh scrubs."
       },
       {
-        "title": "The Effect of 2% Niacinamide on Facial Sebum Production",
+        "title": "The effect of 2% niacinamide on facial sebum production",
         "publisher": "Journal of Cosmetic and Laser Therapy (Draelos, Matsubara & Smiles)",
-        "year": 2006,
+        "year": "2006",
         "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
         "takeaway": "Double-blind randomized controlled trial showing 2% topical niacinamide significantly lowered facial sebum excretion rates after 2 to 4 weeks."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%D0%9F%D0%BE%D1%80%D1%8B_%D0%BD%D0%B0_%D0%BB%D0%B8%D1%86%D0%B5_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0.jpg",
-        "alt": "Поры на лице человека — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Поры на лице человека.",
-        "credit": "Wikimedia Commons (CC BY 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%80%D1%8B_%D0%BD%D0%B0_%D0%BB%D0%B8%D1%86%D0%B5_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0.jpg"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Electron-microscopy-of-the-structure-of-Chitosan-SRT-and-pore-size.jpg",
         "alt": "Electron-microscopy-of-the-structure-of-Chitosan-SRT-and-pore-size — scientific reference image",
         "caption": "Clinical & scientific reference plate: Electron-microscopy-of-the-structure-of-Chitosan-SRT-and-pore-size.",
         "credit": "Wikimedia Commons (CC BY 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electron-microscopy-of-the-structure-of-Chitosan-SRT-and-pore-size.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "post-infectious-ibs-food-poisoning-gut-nerves",
@@ -7385,57 +7110,36 @@
     },
     "references": [
       {
-        "title": "Prevalence, Risk Factors, and Outcomes of Irritable Bowel Syndrome After Infectious Enteritis: A Systematic Review and Meta-Analysis",
+        "title": "Prevalence, Risk Factors, and Outcomes of Irritable Bowel Syndrome After Infectious Enteritis: A Systematic Review and Meta-analysis",
         "publisher": "Gastroenterology (Klem et al.)",
-        "year": 2017,
+        "year": "2017",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28069350/",
         "takeaway": "Pooled 45 studies (>21,000 individuals) establishing a 10.1% 12-month PI-IBS prevalence and identifying severe enteritis and antibiotic exposure as risk factors."
       },
       {
-        "title": "Rome Foundation Working Team Report on Post-Infection Irritable Bowel Syndrome",
-        "publisher": "Gastroenterology (Barbara et al.)",
-        "year": 2019,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/30240755/",
-        "takeaway": "Details the neuro-immune mechanisms of PI-IBS, including barrier permeability, mast-cell nerve proximity, and visceral hypersensitivity."
-      },
-      {
         "title": "ACG Clinical Guideline: Management of Irritable Bowel Syndrome",
         "publisher": "American Journal of Gastroenterology (Lacy et al.)",
-        "year": 2021,
+        "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33315591/",
         "takeaway": "Evidence-graded recommendations covering diagnostic exclusion testing, soluble fiber, peppermint oil, time-limited low-FODMAP, gut-directed psychotherapy, and medications."
       },
       {
-        "title": "Eight Year Prognosis of Postinfectious Irritable Bowel Syndrome Following Waterborne Bacterial Dysentery",
+        "title": "Eight year prognosis of postinfectious irritable bowel syndrome following waterborne bacterial dysentery",
         "publisher": "Gut (Marshall et al. — Walkerton Health Study)",
-        "year": 2010,
+        "year": "2010",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20427395/",
         "takeaway": "Longitudinal cohort proving PI-IBS prevalence drops substantially over multi-year follow-up as mucosal recovery progresses."
+      },
+      {
+        "title": "Postinfectious irritable bowel syndrome",
+        "publisher": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America (PubMed)",
+        "year": "2008",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18205536/",
+        "takeaway": "A review reports prolonged gut complaints in up to one-third of patients after bacterial gastroenteritis, linked to altered gut immune function, permeability and motility."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/SNEnterico_Plexos.jpg",
-        "alt": "SNEnterico Plexos — scientific reference image",
-        "caption": "Clinical & scientific reference plate: SNEnterico Plexos.",
-        "credit": "Wikimedia Commons (CC BY 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SNEnterico_Plexos.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Essentials_of_physiology%2C_arranged_in_the_form_of_questions_and_answers%2C_prepared_especially_for_students_of_medicine_%281899%29_%2814581424670%29.jpg",
-        "alt": "Essentials of physiology, arranged in the form of questions and answers, prepared especially for students of medicine (1899) (14581424670) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Essentials of physiology, arranged in the form of questions and answers, prepared especially for students of medicine (1899) (14581424670).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Essentials_of_physiology,_arranged_in_the_form_of_questions_and_answers,_prepared_especially_for_students_of_medicine_(1899)_(14581424670).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/SNE_Plexo-Mienterico.jpg",
-        "alt": "SNE Plexo-Mienterico — scientific reference image",
-        "caption": "Clinical & scientific reference plate: SNE Plexo-Mienterico.",
-        "credit": "Wikimedia Commons (CC BY 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SNE_Plexo-Mienterico.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "lions-mane-mushroom-cognition-nerve-growth-audit",
@@ -7651,57 +7355,36 @@
     },
     "references": [
       {
-        "title": "Improving Effects of the Mushroom Yamabushitake (Hericium erinaceus) on Mild Cognitive Impairment: A Double-Blind Placebo-Controlled Clinical Trial",
+        "title": "Improving effects of the mushroom Yamabushitake (Hericium erinaceus) on mild cognitive impairment: a double-blind placebo-controlled clinical trial",
         "publisher": "Phytotherapy Research (Mori et al.)",
-        "year": 2009,
+        "year": "2009",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18844328/",
         "takeaway": "Small 30-person RCT in adults aged 50–80 with MCI showing modest cognitive gains on 3 g/day over 16 weeks that reversed within 4 weeks of stopping."
       },
       {
         "title": "The Acute and Chronic Effects of Lion's Mane Mushroom Supplementation on Cognitive Function, Stress and Mood in Young Adults: A Double-Blind, Parallel Groups, Pilot Study",
         "publisher": "Nutrients (Docherty, Doughty & Smith)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38004235/",
         "takeaway": "41-person pilot RCT finding faster performance on a single Stroop task and a slight stress-reduction trend, with null results across most other cognitive measures."
       },
       {
-        "title": "Improvement of Cognitive Functions by Oral Intake of Hericium erinaceus",
+        "title": "Improvement of cognitive functions by oral intake of Hericium erinaceus",
         "publisher": "Biomedical Research (Saitsu et al.)",
-        "year": 2019,
+        "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31413233/",
         "takeaway": "Tiny 12-week trial (31 healthy adults >50) showing narrow MMSE score changes while other memory metrics remained unchanged."
       },
       {
-        "title": "Hericerin Derivatives Activates a Pan-Neurotrophic Pathway in Central Hippocampal Neurons Converging to ERK1/2 Signaling Enhancing Spatial Memory",
+        "title": "Hericerin derivatives activates a pan-neurotrophic pathway in central hippocampal neurons converging to ERK1/2 signaling enhancing spatial memory",
         "publisher": "Journal of Neurochemistry (Martínez-Mármol et al.)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36660878/",
         "takeaway": "Preclinical cell and mouse study demonstrating neurotrophic neurite-outgrowth biology—explaining the scientific excitement while underscoring it is not yet human proof."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "endometriosis-severe-period-pain-7-year-delay",
@@ -7917,9 +7600,9 @@
     },
     "references": [
       {
-        "title": "ESHRE Guideline: Endometriosis",
+        "title": "ESHRE guideline: endometriosis",
         "publisher": "Human Reproduction Open (Becker et al. — ESHRE Endometriosis Guideline Group)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35350465/",
         "takeaway": "Definitive international guideline affirming normal imaging does not exclude endometriosis and recommending early empirical medical therapy without mandatory diagnostic surgery."
       },
@@ -7931,42 +7614,29 @@
         "takeaway": "Global epidemiological summary confirming ~10% prevalence (190 million women and girls) and emphasizing timely symptom-based care."
       },
       {
-        "title": "Imaging Modalities for the Non-Invasive Diagnosis of Endometriosis",
+        "title": "Imaging modalities for the non-invasive diagnosis of endometriosis",
         "publisher": "Cochrane Database of Systematic Reviews (Nisenblat et al.)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26919512/",
         "takeaway": "Systematic review proving routine ultrasound detects ovarian endometriomas well but lacks sensitivity to rule out superficial peritoneal endometriosis."
       },
       {
-        "title": "Impact of Endometriosis on Quality of Life and Work Productivity: A Multicenter Study Across Ten Countries",
+        "title": "Impact of endometriosis on quality of life and work productivity: a multicenter study across ten countries",
         "publisher": "Fertility and Sterility (Nnoaham et al.)",
-        "year": 2011,
+        "year": "2011",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21718982/",
         "takeaway": "Landmark 10-country multicenter study documenting the average 6.7-year diagnostic delay and substantial productivity loss driven by unaddressed pelvic pain."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Hymanella_retenuova_CA.jpg",
-        "alt": "Hymanella retenuova CA — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Hymanella retenuova CA.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hymanella_retenuova_CA.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/The_anatomy_of_the_domestic_animals_%281914%29_%2820553749470%29.jpg",
-        "alt": "The anatomy of the domestic animals (1914) (20553749470) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: The anatomy of the domestic animals (1914) (20553749470).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_anatomy_of_the_domestic_animals_(1914)_(20553749470).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/The_anatomy_of_the_domestic_animals_%281914%29_%2818168962156%29.jpg",
-        "alt": "The anatomy of the domestic animals (1914) (18168962156) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: The anatomy of the domestic animals (1914) (18168962156).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_anatomy_of_the_domestic_animals_(1914)_(18168962156).jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Dismenorrea.jpg",
+        "alt": "Dismenorrea — reference image",
+        "caption": "Reference image: Dismenorrea.",
+        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dismenorrea.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   }
 ]

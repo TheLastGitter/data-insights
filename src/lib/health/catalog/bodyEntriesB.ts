@@ -8,6 +8,7 @@ export const BODY_ENTRIES_B: readonly HealthAtlasEntry[] = [
       "Separating the genuine harm of repeatedly heated ultra-processed fast-food fryers from human randomized controlled trials on home-cooked liquid plant oils.",
     sectionId: "nutrition-metabolism",
     wing: "body",
+    publishedAt: "2026-12-04",
     updatedAt: "2026-12-04",
     readMinutes: 8,
     trendingBadge: "Nutrition & Lipids",
@@ -285,7 +286,8 @@ export const BODY_ENTRIES_B: readonly HealthAtlasEntry[] = [
       "What peer-reviewed vascular and brain-tissue studies actually found — and why viral blood-washing clinics and 'plastic cleanse' pills have zero human proof.",
     sectionId: "nutrition-metabolism",
     wing: "body",
-    updatedAt: "2026-12-04",
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-05",
     readMinutes: 7,
     trendingBadge: "Emerging Research",
     origin: "curated-flagship",
@@ -352,15 +354,6 @@ export const BODY_ENTRIES_B: readonly HealthAtlasEntry[] = [
         credit: "Wikimedia Commons (CC BY-SA)",
         sourceUrl:
           "https://commons.wikimedia.org/wiki/File:Microplastics-_an_emerging_pollutant_in_an_aquatic_ecosystem.png",
-      },
-      {
-        url: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        alt: "Human brain connectivity diagram illustrating neurovascular interface",
-        caption:
-          "Recent post-mortem studies detected nanoplastic polymer signals in human olfactory bulb and brain tissue, driving active NIH toxicology research.",
-        credit: "Wikimedia Commons (CC BY)",
-        sourceUrl:
-          "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
       },
     ],
     viralAudit: {
@@ -559,7 +552,8 @@ export const BODY_ENTRIES_B: readonly HealthAtlasEntry[] = [
       "Separating legitimate nasal-breathing physiology and targeted magnesium evidence from dangerous airway obstruction risks in unscreened snorers.",
     sectionId: "sleep-longevity",
     wing: "body",
-    updatedAt: "2026-12-04",
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-05",
     readMinutes: 7,
     trendingBadge: "Airway Safety",
     origin: "curated-flagship",
@@ -800,11 +794,11 @@ export const BODY_ENTRIES_B: readonly HealthAtlasEntry[] = [
     },
     references: [
       {
-        title: "Breaking Social Media Fads and Uncovering the Safety and Efficacy of Mouth Taping in Patients With Mouth Breathing, Snoring, or OSA",
-        publisher: "PLOS ONE (Systematic Review)",
+        title: "Breaking social media fads and uncovering the safety and efficacy of mouth taping in patients with mouth breathing, sleep disordered breathing, or obstructive sleep apnea: A systematic review",
+        publisher: "PLOS ONE (PubMed)",
         year: "2025",
-        url: "https://pubmed.ncbi.nlm.nih.gov/40397906/",
-        takeaway: "Systematic clinical review highlighting limited benefit and potential asphyxiation/hypoxia hazards in obstructed airways.",
+        url: "https://pubmed.ncbi.nlm.nih.gov/40397877/",
+        takeaway: "Systematic review evaluating mouth taping in mouth breathing, snoring, and OSA, highlighting limited clinical benefit and potential airway hazards.",
       },
       {
         title: "NIH Office of Dietary Supplements: Magnesium Fact Sheet for Health Professionals",
@@ -821,11 +815,11 @@ export const BODY_ENTRIES_B: readonly HealthAtlasEntry[] = [
         takeaway: "Gold-standard screening and diagnostic pathways for obstructive sleep apnea.",
       },
       {
-        title: "Morning Light Exposure and Human Circadian Phase Entrainment",
-        publisher: "Sleep Medicine Reviews / NIH PMC",
-        year: "2023",
-        url: "https://pubmed.ncbi.nlm.nih.gov/30502497/",
-        takeaway: "Demonstrates how daytime light intensity and morning timing stabilize circadian melatonin rhythms.",
+        title: "Entrainment of the human circadian clock to the natural light-dark cycle",
+        publisher: "Current Biology (PubMed)",
+        year: "2013",
+        url: "https://pubmed.ncbi.nlm.nih.gov/23910656/",
+        takeaway: "Demonstrates that natural daylight exposure synchronizes internal circadian melatonin timing to solar sunrise and sunset while reducing circadian delay.",
       },
     ],
   },

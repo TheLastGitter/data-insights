@@ -212,32 +212,32 @@
     },
     "references": [
       {
-        "title": "Efficacy and Safety of Topical Finasteride Spray Solution for Male Androgenetic Alopecia: A Phase III, Randomized, Controlled Clinical Trial",
+        "title": "Efficacy and safety of topical finasteride spray solution for male androgenetic alopecia: a phase III, randomized, controlled clinical trial",
         "publisher": "JEADV (PubMed)",
         "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34634163/",
         "takeaway": "Multicenter 458-patient RCT proving 0.25% topical spray matched oral 1 mg efficacy with significantly lower serum DHT suppression."
       },
       {
-        "title": "Long-Term (10-Year) Efficacy of Finasteride in 523 Japanese Men With Androgenetic Alopecia",
-        "publisher": "Clinical Research and Trials / Dermatology (PubMed)",
-        "year": "2019",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/31495932/",
-        "takeaway": "Demonstrated 91.5% improvement and 99.1% prevention of disease progression across 10 years of continuous therapy."
-      },
-      {
-        "title": "Nocebo Effect in Finasteride Sexual Side Effects: Randomized Counseling Study",
+        "title": "Finasteride 5 mg and sexual side effects: how many of these are related to a nocebo phenomenon?",
         "publisher": "Journal of Sexual Medicine (PubMed)",
         "year": "2007",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17655657/",
         "takeaway": "Patients primed to expect sexual side effects reported nearly triple the rate compared with identically medicated blinded controls."
       },
       {
-        "title": "Evidence-Based (S3) Guideline for the Treatment of Androgenetic Alopecia in Women and Men",
+        "title": "Evidence-based (S3) guideline for the treatment of androgenetic alopecia in women and in men - short version",
         "publisher": "European Dermatology Forum / JEADV (PubMed)",
         "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29178529/",
         "takeaway": "Consensus clinical ranking confirming finasteride and minoxidil as top Level-1 evidence interventions."
+      },
+      {
+        "title": "Effects of a novel finasteride 0.25% topical solution on scalp and serum dihydrotestosterone in healthy men with androgenetic alopecia",
+        "publisher": "International journal of clinical pharmacology and therapeutics (PubMed)",
+        "year": "2016",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26636418/",
+        "takeaway": "In a one-week study of 50 men, topical finasteride 0.25% lowered scalp DHT and also reduced serum DHT (by about 24 to 48% depending on dose), so systemic exposure was not zero."
       }
     ],
     "visualGallery": [
@@ -262,7 +262,8 @@
         "credit": "Wikimedia Commons (CC BY 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blausen_0437_HairFollicleAnatomy.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "ketoconazole-shampoo-dandruff-hair-density",
@@ -476,32 +477,32 @@
     },
     "references": [
       {
-        "title": "Ketoconazole Shampoo: Effect of Long-Term Use in Androgenic Alopecia",
+        "title": "Ketoconazole shampoo: effect of long-term use in androgenic alopecia",
         "publisher": "Dermatology (PubMed)",
         "year": "1998",
         "url": "https://pubmed.ncbi.nlm.nih.gov/9669136/",
         "takeaway": "Controlled human study observing improved hair density and anagen follicle proportion with 2% ketoconazole shampoo."
       },
       {
-        "title": "Topical Antifungals for Seborrheic Dermatitis: Cochrane Systematic Review",
+        "title": "Topical antifungals for seborrhoeic dermatitis",
         "publisher": "Cochrane Database of Systematic Reviews (PubMed)",
         "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25933684/",
         "takeaway": "Meta-analysis confirming high-certainty efficacy of topical ketoconazole in achieving complete clearance of seborrheic dermatitis."
       },
       {
-        "title": "Systematic Review of Topical Ketoconazole for Androgenetic Alopecia",
+        "title": "Topical ketoconazole for the treatment of androgenetic alopecia: A systematic review",
         "publisher": "Dermatologic Therapy (PubMed)",
         "year": "2020",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31858672/",
         "takeaway": "Evaluates modest shaft-diameter gains and clarifies ketoconazole's role as an evidence-based adjunct rather than monotherapy."
       },
       {
-        "title": "Prophylactic Treatment of Seborrheic Dermatitis With 2% Ketoconazole Shampoo",
-        "publisher": "Archives of Dermatology (PubMed)",
-        "year": "2002",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/12119023/",
-        "takeaway": "Demonstrated weekly maintenance dosing cut 6-month relapse rates drastically compared with placebo wash."
+        "title": "A randomized, double-blind, placebo-controlled trial of ketoconazole 2% shampoo versus selenium sulfide 2.5% shampoo in the treatment of moderate to severe dandruff",
+        "publisher": "Journal of the American Academy of Dermatology (PubMed)",
+        "year": "1993",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8245236/",
+        "takeaway": "In a placebo-controlled trial of 246 patients, ketoconazole 2% shampoo significantly reduced dandruff and itching compared with placebo and was better tolerated than selenium sulfide."
       }
     ],
     "visualGallery": [
@@ -511,22 +512,9 @@
         "caption": "Clinical & scientific reference plate: Ketoconazole.",
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ketoconazole.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Baby_With_Cradle_Cap.jpg",
-        "alt": "Baby With Cradle Cap — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Baby With Cradle Cap.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baby_With_Cradle_Cap.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ketoconazole2.png",
-        "alt": "Ketoconazole2 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Ketoconazole2.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ketoconazole2.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "reversing-early-cavities-white-spot-lesions",
@@ -741,57 +729,36 @@
     },
     "references": [
       {
-        "title": "Evidence-Based Clinical Practice Guideline on Nonrestorative Treatments for Carious Lesions",
+        "title": "Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions: A report from the American Dental Association",
         "publisher": "Journal of the American Dental Association (PubMed)",
         "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30261951/",
         "takeaway": "Official ADA clinical framework endorsing fluoride varnish, 5,000 ppm paste, and sealants to arrest noncavitated enamel decay."
       },
       {
-        "title": "Remineralization Potential of Hydroxyapatite vs Fluoride Toothpaste on Early Enamel Lesions",
+        "title": "Comparative efficacy of a hydroxyapatite and a fluoride toothpaste for prevention and remineralization of dental caries in children",
         "publisher": "BDJ Open / Nature (PMC)",
         "year": "2019",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6901576/",
         "takeaway": "Randomized clinical evidence demonstrating early enamel remineralization parity for 10% microcrystalline hydroxyapatite."
       },
       {
-        "title": "Resin Infiltration for Arresting Proximal Non-Cavitated Caries Lesions: Systematic Review",
-        "publisher": "Journal of Dentistry (PubMed)",
-        "year": "2015",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/25797704/",
-        "takeaway": "Confirms minimally invasive resin infiltration markedly reduces progression of early between-tooth enamel lesions."
+        "title": "Comparison of therapies of white spot lesions: a systematic review and network meta-analysis",
+        "publisher": "BMC oral health (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37264364/",
+        "takeaway": "A network meta-analysis describes white spot lesions as the earliest enamel demineralization, amenable to remineralization or arrest, with some therapies outperforming fluoride varnish alone."
       },
       {
-        "title": "Post-Brushing Rinsing Behavior and Caries Increment",
-        "publisher": "Caries Research (PubMed)",
-        "year": "2002",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/12065963/",
-        "takeaway": "Demonstrates higher caries protection when patients spit toothpaste slurry without vigorous water rinsing."
+        "title": "Enamel remineralization therapies for treating postorthodontic white-spot lesions: A systematic review",
+        "publisher": "Journal of the American Dental Association (1939) (PubMed)",
+        "year": "2018",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30007454/",
+        "takeaway": "A systematic review of 10 studies found 5% sodium fluoride varnish significantly improved remineralization of post-orthodontic white-spot enamel lesions beyond standard fluoride toothpaste."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "tongue-scraping-halitosis-morning-breath-evidence",
@@ -1005,57 +972,36 @@
     },
     "references": [
       {
-        "title": "Tongue-Cleaning Methods: A Comparative Clinical Trial Employing a Toothbrush and a Tongue Scraper",
+        "title": "Tongue-cleaning methods: a comparative clinical trial employing a toothbrush and a tongue scraper",
         "publisher": "Journal of Periodontology (PubMed)",
         "year": "2004",
         "url": "https://pubmed.ncbi.nlm.nih.gov/15341360/",
         "takeaway": "Crossover trial demonstrating 75% volatile sulfur compound reduction with a tongue scraper vs. 45% with a toothbrush."
       },
       {
-        "title": "Interventions for Managing Halitosis (Cochrane Systematic Review)",
+        "title": "Interventions for managing halitosis",
         "publisher": "Cochrane Database of Systematic Reviews (PubMed)",
         "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31825092/",
         "takeaway": "Reviews mechanical tongue cleaning and oral hygiene interventions for reducing organoleptic and VSC halitosis."
       },
       {
-        "title": "Intra-Oral Halitosis: Finding the Source and Evidence-Based Treatment",
-        "publisher": "Journal of Breath Research (PubMed)",
-        "year": "2016",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/27579786/",
-        "takeaway": "Confirms 85%–90% of halitosis originates from dorsal tongue coating and periodontal pockets."
+        "title": "Aetiology and associations of halitosis: A systematic review",
+        "publisher": "Oral diseases (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35212093/",
+        "takeaway": "A systematic review reports that 80 to 90 percent of halitosis arises from intra-oral factors, mainly coated tongue, periodontal disease, and poor oral hygiene, and 10 to 20 percent from extra-oral causes."
       },
       {
-        "title": "Effect of Mechanical Tongue Cleaning on Oral Microbiome and Malodor",
-        "publisher": "Clinical Oral Investigations (PubMed)",
-        "year": "2018",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/29150712/",
-        "takeaway": "Shows gentle mechanical cleaning reduces malodor-linked anaerobes without harming beneficial commensal flora."
+        "title": "Tongue scraping for treating halitosis",
+        "publisher": "The Cochrane database of systematic reviews (PubMed)",
+        "year": "2006",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16625641/",
+        "takeaway": "A Cochrane review of two small trials found tongue scrapers reduced volatile sulfur compounds slightly more than toothbrushes, but rated the evidence weak and unreliable."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Anatomy_of_the_cat_%281991%29_%2817571500764%29.jpg",
-        "alt": "Anatomy of the cat (1991) (17571500764) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Anatomy of the cat (1991) (17571500764).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_cat_(1991)_(17571500764).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "niacinamide-percentage-irritation-barrier-science",
@@ -1269,28 +1215,28 @@
     },
     "references": [
       {
-        "title": "Niacinamide: A B Vitamin That Improves Aging Facial Skin Appearance",
+        "title": "Niacinamide: A B vitamin that improves aging facial skin appearance",
         "publisher": "Dermatologic Surgery (PubMed)",
         "year": "2005",
         "url": "https://pubmed.ncbi.nlm.nih.gov/16029679/",
         "takeaway": "12-week double-blind split-face RCT proving 5% topical niacinamide improves hyperpigmentation, blotchiness, fine lines, and elasticity."
       },
       {
-        "title": "The Effect of 2% Niacinamide on Facial Sebum Production",
+        "title": "The effect of 2% niacinamide on facial sebum production",
         "publisher": "Journal of Cosmetic and Laser Therapy (PubMed)",
         "year": "2006",
         "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
         "takeaway": "Randomized clinical study showing just 2% niacinamide meaningfully lowered sebum excretion rates within 4 weeks."
       },
       {
-        "title": "The Effect of Niacinamide on Reducing Cutaneous Pigmentation and Suppression of Melanosome Transfer",
+        "title": "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer",
         "publisher": "British Journal of Dermatology (PubMed)",
         "year": "2002",
         "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
         "takeaway": "Demonstrates 5% niacinamide significantly decreases hyperpigmentation via reduced melanosome transfer without melanocyte toxicity."
       },
       {
-        "title": "Nicotinamide Increases Biosynthesis of Ceramides as Well as Other Stratum Corneum Lipids",
+        "title": "Nicotinamide increases biosynthesis of ceramides as well as other stratum corneum lipids to improve the epidermal permeability barrier",
         "publisher": "British Journal of Dermatology (PubMed)",
         "year": "2000",
         "url": "https://pubmed.ncbi.nlm.nih.gov/10971324/",
@@ -1313,13 +1259,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batrachochytrium_amphibian_skin_histology.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Uber_schlaf.PNG",
+        "alt": "Uber schlaf — reference image",
+        "caption": "Reference image: Uber schlaf.",
+        "credit": "Wikimedia Commons (Public domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uber_schlaf.PNG"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "slugging-vaseline-petrolatum-pores-acne-myth",
@@ -1533,57 +1480,36 @@
     },
     "references": [
       {
-        "title": "Effects of Petrolatum on Stratum Corneum Structure and Function",
+        "title": "Effects of petrolatum on stratum corneum structure and function",
         "publisher": "Journal of the American Academy of Dermatology (PubMed)",
         "year": "1992",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1564142/",
         "takeaway": "Landmark biophysical study proving petrolatum accelerates barrier recovery and dramatically suppresses transepidermal water loss."
       },
       {
-        "title": "White Petrolatum vs Bacitracin Ointment in Post-Surgical Wound Care: Randomized Trial",
+        "title": "Infection and allergy incidence in ambulatory surgery patients using white petrolatum vs bacitracin ointment. A randomized controlled trial",
         "publisher": "JAMA (PubMed)",
         "year": "1996",
         "url": "https://pubmed.ncbi.nlm.nih.gov/8805732/",
         "takeaway": "Iconic JAMA RCT showing plain white petrolatum matched antibiotic ointment on infection rates with zero allergic contact dermatitis."
       },
       {
-        "title": "Petrolatum Is Not Comedogenic in Rabbits or Humans: A Critical Reappraisal",
-        "publisher": "Journal of the Society of Cosmetic Chemists / Dermatology (PubMed)",
-        "year": "1996",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/8709702/",
-        "takeaway": "Demonstrates refined cosmetic petrolatum does not induce follicular comedones on its own."
-      },
-      {
-        "title": "Guidelines of Care for the Management of Atopic Dermatitis: Topical Moisturizers",
+        "title": "Guidelines of care for the management of atopic dermatitis in adults with topical therapies",
         "publisher": "Journal of the American Academy of Dermatology (PubMed)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36641009/",
         "takeaway": "Confirms plain fragrance-free ointments and emollients as cornerstone barrier repair therapy."
+      },
+      {
+        "title": "Petroleum jelly: A comprehensive review of its history, uses, and safety",
+        "publisher": "Journal of the American Academy of Dermatology (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37315800/",
+        "takeaway": "A 2024 JAAD review of petroleum jelly's uses and safety found data on flammability, allergenicity, and comedogenicity that dispel the misconception that petrolatum causes acne."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Besoften.jpg",
-        "alt": "Besoften — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Besoften.",
-        "credit": "Wikimedia Commons (CC0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Besoften.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "ibs-constipation-kiwi-psyllium-vs-senna-laxatives",
@@ -1797,57 +1723,36 @@
     },
     "references": [
       {
-        "title": "Consumption of 2 Green Kiwifruits Daily Improves Constipation and Abdominal Comfort — Results of an International Multicenter Randomized Controlled Trial",
+        "title": "Consumption of 2 Green Kiwifruits Daily Improves Constipation and Abdominal Comfort-Results of an International Multicenter Randomized Controlled Trial",
         "publisher": "American Journal of Gastroenterology (PubMed)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36537785/",
         "takeaway": "Landmark 184-patient crossover RCT showing 2 green kiwis beat psyllium on bowel frequency and overall GI comfort."
       },
       {
-        "title": "AGA-ACG Clinical Practice Guideline: Pharmacological Management of Chronic Idiopathic Constipation",
+        "title": "American Gastroenterological Association-American College of Gastroenterology Clinical Practice Guideline: Pharmacological Management of Chronic Idiopathic Constipation",
         "publisher": "Gastroenterology (PubMed)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37211380/",
         "takeaway": "Strong recommendations for soluble fiber (psyllium), PEG 3350, and magnesium oxide while cautioning on long-term stimulant use."
       },
       {
-        "title": "Implementation of a Defecation Posture Modification Device: Impact on Bowel Movement Patterns",
-        "publisher": "Journal of Clinical Gastroenterology (PubMed)",
-        "year": "2019",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/29901513/",
-        "takeaway": "Clinical trial confirming elevated-foot posture reduces straining and improves feeling of bowel emptiness."
+        "title": "The Effect of Fiber Supplementation on Chronic Constipation in Adults: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+        "publisher": "The American journal of clinical nutrition (PubMed)",
+        "year": "2022",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35816465/",
+        "takeaway": "A meta-analysis of 16 randomized trials in chronic constipation found 66% responded to fiber versus 41% to control, with psyllium and pectin showing significant effects and more flatulence."
       },
       {
-        "title": "Melanosis Coli and Anthraquinone Laxative Misuse: Clinical Gastroenterology Review",
-        "publisher": "World Journal of Gastrointestinal Pharmacology (PMC)",
-        "year": "2019",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6477092/",
-        "takeaway": "Documents mucosal pigmentation and electrolyte complications linked with chronic unsupervised senna/cascara use."
+        "title": "Systematic review and meta-analysis: Foods, drinks and diets and their effect on chronic constipation in adults",
+        "publisher": "Alimentary pharmacology & therapeutics (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37905980/",
+        "takeaway": "A systematic review of foods and drinks for chronic constipation found fruits, kiwifruit in particular, gave higher stool frequency than psyllium, while noting a scarcity of evidence."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/An_atlas_of_human_anatomy_for_students_and_physicians_%281919%29_%2820345090285%29.jpg",
-        "alt": "An atlas of human anatomy for students and physicians (1919) (20345090285) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: An atlas of human anatomy for students and physicians (1919) (20345090285).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_atlas_of_human_anatomy_for_students_and_physicians_(1919)_(20345090285).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/RUQ2unlabled.PNG",
-        "alt": "RUQ2unlabled — scientific reference image",
-        "caption": "Clinical & scientific reference plate: RUQ2unlabled.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RUQ2unlabled.PNG"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/IntestinoCrasso.png",
-        "alt": "IntestinoCrasso — scientific reference image",
-        "caption": "Clinical & scientific reference plate: IntestinoCrasso.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IntestinoCrasso.png"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "gluten-sensitivity-vs-celiac-fructans-wheat-audit",
@@ -2075,43 +1980,22 @@
         "takeaway": "Definitive diagnostic rule requiring active gluten consumption prior to tTG-IgA + total IgA testing."
       },
       {
-        "title": "No Effects of Gluten in Patients With Self-Reported Non-Celiac Gluten Sensitivity After Dietary Reduction of Fermentable, Poorly Absorbed, Short-Chain Carbohydrates",
+        "title": "No effects of gluten in patients with self-reported non-celiac gluten sensitivity after dietary reduction of fermentable, poorly absorbed, short-chain carbohydrates",
         "publisher": "Gastroenterology (PubMed)",
         "year": "2013",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23648697/",
         "takeaway": "Found no specific gluten effect once background FODMAPs were controlled cleanly."
       },
       {
-        "title": "Position Paper: Testing for IgG4 Against Foods Is Not Recommended as a Diagnostic Tool",
+        "title": "Testing for IgG4 against foods is not recommended as a diagnostic tool: EAACI Task Force Report",
         "publisher": "Allergy / EAACI (PubMed)",
         "year": "2008",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18489614/",
         "takeaway": "International allergy consensus warning that food-specific IgG reflects normal dietary exposure, not intolerance."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "omega-3-fish-oil-rancidity-afib-epa-dha-audit",
@@ -2325,28 +2209,28 @@
     },
     "references": [
       {
-        "title": "Effect of Long-Term Marine Omega-3 Fatty Acids Supplementation on the Risk of Atrial Fibrillation in Randomized Controlled Trials: A Meta-Analysis",
+        "title": "Effect of Long-Term Marine ɷ-3 Fatty Acids Supplementation on the Risk of Atrial Fibrillation in Randomized Controlled Trials of Cardiovascular Outcomes: A Systematic Review and Meta-Analysis",
         "publisher": "Circulation (PubMed)",
         "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34612056/",
         "takeaway": "Meta-analysis of 81,210 RCT patients documenting a dose-dependent AFib increase strongest above 1 g/day."
       },
       {
-        "title": "Marine n-3 Fatty Acids and Prevention of Cardiovascular Disease and Cancer (VITAL Trial)",
+        "title": "Marine n-3 Fatty Acids and Prevention of Cardiovascular Disease and Cancer",
         "publisher": "New England Journal of Medicine (PubMed)",
         "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30415637/",
         "takeaway": "25,871-person RCT showing no overall primary-prevention composite drop, with notable heart-attack benefit in low fish eaters."
       },
       {
-        "title": "Cardiovascular Risk Reduction With Icosapent Ethyl for Hypertriglyceridemia (REDUCE-IT)",
+        "title": "Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia",
         "publisher": "New England Journal of Medicine (PubMed)",
         "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30415628/",
         "takeaway": "Demonstrated a 25% drop in major cardiovascular events with prescription 4 g/day purified EPA in high-risk hypertriglyceridemia."
       },
       {
-        "title": "Seafood Long-Chain n-3 Polyunsaturated Fatty Acids and Cardiovascular Disease: A Science Advisory",
+        "title": "Seafood Long-Chain n-3 Polyunsaturated Fatty Acids and Cardiovascular Disease: A Science Advisory From the American Heart Association",
         "publisher": "AHA / Circulation (PubMed)",
         "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29773586/",
@@ -2355,27 +2239,21 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/%D0%96%D0%B8%D1%80_%D1%80%D1%8B%D0%B1%D0%B8%D0%B9_%D0%BF%D0%B8%D1%89%D0%B5%D0%B2%D0%BE%D0%B9_%D0%B2_%D0%BA%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0%D1%85.jpg",
+        "alt": "Жир рыбий пищевой в капсулах — reference image",
+        "caption": "Reference image: Жир рыбий пищевой в капсулах.",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%B8%D1%80_%D1%80%D1%8B%D0%B1%D0%B8%D0%B9_%D0%BF%D0%B8%D1%89%D0%B5%D0%B2%D0%BE%D0%B9_%D0%B2_%D0%BA%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0%D1%85.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/%D0%A0%D1%8B%D0%B1%D0%B8%D0%B9_%D0%B6%D0%B8%D1%80_%D0%B2_%D0%BA%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0%D1%85.jpg",
+        "alt": "Рыбий жир в капсулах — reference image",
+        "caption": "Reference image: Рыбий жир в капсулах.",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%8B%D0%B1%D0%B8%D0%B9_%D0%B6%D0%B8%D1%80_%D0%B2_%D0%BA%D0%B0%D0%BF%D1%81%D1%83%D0%BB%D0%B0%D1%85.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "protein-per-meal-absorption-limit-30g-myth",
@@ -2589,28 +2467,28 @@
     },
     "references": [
       {
-        "title": "The Anabolic Response to Protein Ingestion During Recovery From Exercise Has No Upper Limit in Magnitude and Duration In Vivo in Humans",
+        "title": "The anabolic response to protein ingestion during recovery from exercise has no upper limit in magnitude and duration in vivo in humans",
         "publisher": "Cell Reports Medicine (PubMed)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38118410/",
         "takeaway": "Landmark 12-hour isotope-tracer RCT proving 100g protein delivers prolonged, superior muscle protein synthesis with no 30g waste wall."
       },
       {
-        "title": "A Systematic Review, Meta-Analysis and Meta-Regression of the Effect of Protein Supplementation on Resistance Training-Induced Gains in Muscle Mass and Strength",
+        "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
         "publisher": "British Journal of Sports Medicine (PubMed)",
         "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/",
         "takeaway": "49-trial meta-analysis identifying ~1.6 g/kg/day as the saturation point for resistance-trained lean-mass gains."
       },
       {
-        "title": "Changes in Kidney Function Do Not Differ Between Healthy Adults Consuming Higher- Compared With Lower- or Normal-Protein Diets: A Systematic Review and Meta-Analysis",
+        "title": "Changes in Kidney Function Do Not Differ between Healthy Adults Consuming Higher- Compared with Lower- or Normal-Protein Diets: A Systematic Review and Meta-Analysis",
         "publisher": "Journal of Nutrition (PubMed)",
         "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30383278/",
         "takeaway": "Confirms higher dietary protein does not impair kidney function in adults without pre-existing renal disease."
       },
       {
-        "title": "How Much Protein Can the Body Use in a Single Meal for Muscle-Building? Implications for Daily Protein Distribution",
+        "title": "How much protein can the body use in a single meal for muscle-building? Implications for daily protein distribution",
         "publisher": "Journal of the International Society of Sports Nutrition (PubMed)",
         "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29497353/",
@@ -2618,13 +2496,6 @@
       }
     ],
     "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Obr_1._-_Zjednodusene_schema_metabolismu_HCY.JPG",
-        "alt": "Obr 1. - Zjednodusene schema metabolismu HCY — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Obr 1. - Zjednodusene schema metabolismu HCY.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obr_1._-_Zjednodusene_schema_metabolismu_HCY.JPG"
-      },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Muscle_protein_synthesis_signaling_cascades.jpg",
         "alt": "Muscle protein synthesis signaling cascades — scientific reference image",
@@ -2639,7 +2510,8 @@
         "credit": "Wikimedia Commons (CC BY 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:1022_Muscle_Fibers_(small).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "thyroid-tsh-normal-symptoms-free-t3-reverse-t3",
@@ -2740,28 +2612,20 @@
       ],
       "sampledVideos": [
         {
-          "videoId": "KZaMlxpegbA",
-          "title": "Negative vs Positive: Which Actually Matters Most For Gains?",
-          "format": "Vlog",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=KZaMlxpegbA",
-          "thumbnailUrl": "https://i.ytimg.com/vi/KZaMlxpegbA/hqdefault.jpg"
-        },
-        {
-          "videoId": "1h10SDDJ79M",
-          "title": "Training With Grief",
+          "videoId": "i-8n4q6UzRE",
+          "title": "Normal TSH,  But Still Tired? The Missing Thyroid Tests",
           "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=1h10SDDJ79M",
-          "thumbnailUrl": "https://i.ytimg.com/vi/1h10SDDJ79M/hqdefault.jpg"
+          "channelOrAngle": "Scott Resnick MD",
+          "url": "https://www.youtube.com/watch?v=i-8n4q6UzRE",
+          "thumbnailUrl": "https://i.ytimg.com/vi/i-8n4q6UzRE/hqdefault.jpg"
         },
         {
-          "videoId": "C2DpUPROgFY",
-          "title": "From Everest to Eye Care with Dr. Geoff Tabin: Part 1 Mountains, Medicine, and Curing Blindness",
+          "videoId": "xZqWV2DxhBc",
+          "title": "Reverse T3 Explained | Why You Feel Tired Despite Normal Thyroid Labs",
           "format": "Vlog",
-          "channelOrAngle": "Mayo Clinic",
-          "url": "https://www.youtube.com/watch?v=C2DpUPROgFY",
-          "thumbnailUrl": "https://i.ytimg.com/vi/C2DpUPROgFY/hqdefault.jpg"
+          "channelOrAngle": "Dr. Gluck's Wellness Center",
+          "url": "https://www.youtube.com/watch?v=xZqWV2DxhBc",
+          "thumbnailUrl": "https://i.ytimg.com/vi/xZqWV2DxhBc/hqdefault.jpg"
         }
       ]
     },
@@ -2853,21 +2717,14 @@
     },
     "references": [
       {
-        "title": "Guidelines for the Treatment of Hypothyroidism: Prepared by the American Thyroid Association Task Force",
+        "title": "Guidelines for the treatment of hypothyroidism: prepared by the american thyroid association task force on thyroid hormone replacement",
         "publisher": "Thyroid (PubMed)",
         "year": "2014",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25266247/",
         "takeaway": "Gold-standard clinical guideline affirming TSH/Free T4 diagnostics and warning against unnecessary T3/desiccated overtreatment."
       },
       {
-        "title": "Clinical Utility of Reverse T3 Testing in Outpatient Practice: Choosing Wisely / Endocrine Review",
-        "publisher": "Endocrine Practice / Journal of Applied Laboratory Medicine (PMC)",
-        "year": "2018",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6240147/",
-        "takeaway": "Demonstrates Reverse T3 adds zero actionable clinical value in standard outpatient hypothyroidism evaluation."
-      },
-      {
-        "title": "Effect of Iron Supplementation on Fatigue in Nonanemic Menstruating Women With Low Ferritin: Randomized Controlled Trial",
+        "title": "Effect of iron supplementation on fatigue in nonanemic menstruating women with low ferritin: a randomized controlled trial",
         "publisher": "CMAJ (PubMed)",
         "year": "2012",
         "url": "https://pubmed.ncbi.nlm.nih.gov/22777991/",
@@ -2879,6 +2736,13 @@
         "year": "2019",
         "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference",
         "takeaway": "Official regulatory warning explaining how hair/nail biotin supplements skew thyroid hormone immunoassays."
+      },
+      {
+        "title": "Clinical and laboratory aspects of 3,3',5'-triiodothyronine (reverse T3)",
+        "publisher": "Annals of clinical biochemistry (PubMed)",
+        "year": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33040575/",
+        "takeaway": "Clinical biochemistry review confirms reverse T3 binds thyroid nuclear receptors weakly as an inactive metabolite, rises during non-thyroidal illness, and lacks routine clinical testing utility."
       }
     ],
     "visualGallery": [
@@ -2895,15 +2759,9 @@
         "caption": "Clinical & scientific reference plate: Illu thyroid parathyroid-az.",
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illu_thyroid_parathyroid-az.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Thyroide-az.jpg",
-        "alt": "Thyroide-az — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Thyroide-az.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thyroide-az.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "cycle-syncing-workouts-food-luteal-evidence-audit",
@@ -3012,20 +2870,20 @@
           "thumbnailUrl": "https://i.ytimg.com/vi/hs73QqyGauQ/hqdefault.jpg"
         },
         {
-          "videoId": "RK4UVg08wt0",
-          "title": "What Do 100 Calories Actually Look Like?",
-          "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=RK4UVg08wt0",
-          "thumbnailUrl": "https://i.ytimg.com/vi/RK4UVg08wt0/hqdefault.jpg"
-        },
-        {
           "videoId": "rHgCRGNbG_Q",
           "title": "How Bodybuilding Workouts Evolved From 1900 To Now",
           "format": "Short",
           "channelOrAngle": "Jeff Nippard",
           "url": "https://www.youtube.com/watch?v=rHgCRGNbG_Q",
           "thumbnailUrl": "https://i.ytimg.com/vi/rHgCRGNbG_Q/hqdefault.jpg"
+        },
+        {
+          "videoId": "eohOpe9xTb0",
+          "title": "How to Sync Your Cycle: Food, Workouts, Fasting & Hormones Explained",
+          "format": "Vlog",
+          "channelOrAngle": "vl.vladimirovaa",
+          "url": "https://www.youtube.com/watch?v=eohOpe9xTb0",
+          "thumbnailUrl": "https://i.ytimg.com/vi/eohOpe9xTb0/hqdefault.jpg"
         }
       ]
     },
@@ -3117,7 +2975,7 @@
     },
     "references": [
       {
-        "title": "Current Evidence Shows No Influence of Women's Menstrual Cycle Phase on Acute Strength Performance or Adaptations to Resistance Exercise Training",
+        "title": "Current evidence shows no influence of women's menstrual cycle phase on acute strength performance or adaptations to resistance exercise training",
         "publisher": "Frontiers in Sports and Active Living (PMC)",
         "year": "2023",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10076834/",
@@ -3131,43 +2989,22 @@
         "takeaway": "78-study meta-analysis finding trivial group-level performance differences across phases and recommending individualized approaches."
       },
       {
-        "title": "Iron Deficiency Without Anemia in Female Athletes: Clinical Implications and Management",
-        "publisher": "British Journal of Sports Medicine (PubMed)",
-        "year": "2019",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/30705056/",
-        "takeaway": "Documents widespread non-anemic iron depletion in active menstruating women and measurable endurance gains after repletion."
-      },
-      {
-        "title": "International Olympic Committee Consensus Statement on Relative Energy Deficiency in Sport (REDs)",
+        "title": "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs)",
         "publisher": "British Journal of Sports Medicine (PubMed)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37752011/",
         "takeaway": "Warns that missing periods in active women indicate energy deficiency risking stress fractures and hormonal suppression."
+      },
+      {
+        "title": "Menstrual Cycle Phase Does Not Influence Training-Induced Muscle Hypertrophy or Strength: A Randomized Controlled Trial",
+        "publisher": "Medicine and science in sports and exercise (PubMed)",
+        "year": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42160459/",
+        "takeaway": "Within-participant RCT over three menstrual cycles found follicular- versus luteal-phase-based lifting gave no hypertrophy or strength edge over continuous training; adjust by personal preference."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "magnesium-threonate-vs-glycinate-sleep-evidence",
@@ -3268,28 +3105,28 @@
       ],
       "sampledVideos": [
         {
-          "videoId": "JVO00Ulr5BE",
-          "title": "The Best & Worst Peptides (Ranked)",
-          "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=JVO00Ulr5BE",
-          "thumbnailUrl": "https://i.ytimg.com/vi/JVO00Ulr5BE/hqdefault.jpg"
+          "videoId": "aiqbS8v6BkA",
+          "title": "Which is Best? Magnesium Glycinate? Citrate? Or Threonate? #magnesium #supplements  #robertlove",
+          "format": "Vlog",
+          "channelOrAngle": "Robert W. B. Love",
+          "url": "https://www.youtube.com/watch?v=aiqbS8v6BkA",
+          "thumbnailUrl": "https://i.ytimg.com/vi/aiqbS8v6BkA/hqdefault.jpg"
         },
         {
-          "videoId": "MeDydEe0HYM",
-          "title": "The Best Fitness Book From Every Decade (1900-2026)",
+          "videoId": "Ghp3PiJQCzE",
+          "title": "Magnesium glycinate vs threonate for sleep.",
           "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=MeDydEe0HYM",
-          "thumbnailUrl": "https://i.ytimg.com/vi/MeDydEe0HYM/hqdefault.jpg"
+          "channelOrAngle": "Andrew Cannon | Registered Pharmacist",
+          "url": "https://www.youtube.com/watch?v=Ghp3PiJQCzE",
+          "thumbnailUrl": "https://i.ytimg.com/vi/Ghp3PiJQCzE/hqdefault.jpg"
         },
         {
-          "videoId": "W9-m9PH6NTE",
-          "title": "The Best & Worst Recovery Methods (Ranked)",
-          "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=W9-m9PH6NTE",
-          "thumbnailUrl": "https://i.ytimg.com/vi/W9-m9PH6NTE/hqdefault.jpg"
+          "videoId": "YqI-GI73EEw",
+          "title": "BEST Sleep Supplement? Magnesium Glycinate VS Magnesium L Threonate | Best Sleep Aid",
+          "format": "Vlog",
+          "channelOrAngle": "FemHealth: For You From Doctors",
+          "url": "https://www.youtube.com/watch?v=YqI-GI73EEw",
+          "thumbnailUrl": "https://i.ytimg.com/vi/YqI-GI73EEw/hqdefault.jpg"
         }
       ]
     },
@@ -3381,7 +3218,7 @@
     },
     "references": [
       {
-        "title": "Oral Magnesium Supplementation for Insomnia in Older Adults: A Systematic Review and Meta-Analysis",
+        "title": "Oral magnesium supplementation for insomnia in older adults: a Systematic Review & Meta-Analysis",
         "publisher": "BMC Complementary Medicine and Therapies (PMC)",
         "year": "2021",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8053283/",
@@ -3395,14 +3232,14 @@
         "takeaway": "Definitive reference on 310–420 mg daily requirements, 350 mg supplemental UL, and renal toxicity precautions."
       },
       {
-        "title": "Magnesium-L-Threonate Improves Sleep Quality and Daytime Functioning in Adults With Self-Reported Sleep Problems: Randomized Controlled Trial",
+        "title": "Magnesium-L-threonate improves sleep quality and daytime functioning in adults with self-reported sleep problems: A randomized controlled trial",
         "publisher": "Sleep Medicine: X (PMC)",
         "year": "2024",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11381753/",
         "takeaway": "Industry-sponsored 21-day RCT (80 adults) reporting modest subjective sleep-quality gains — still lacking head-to-head proof against cheaper glycinate."
       },
       {
-        "title": "Bioavailability of US Commercial Magnesium Preparations",
+        "title": "Bioavailability of US commercial magnesium preparations",
         "publisher": "Magnesium Research (PubMed)",
         "year": "2001",
         "url": "https://pubmed.ncbi.nlm.nih.gov/11794633/",
@@ -3416,22 +3253,9 @@
         "caption": "Clinical & scientific reference plate: Food sources of magnesium (magnesium-rich foods).",
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Food_sources_of_magnesium_(magnesium-rich_foods).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "tart-cherry-sleepy-girl-mocktail-melatonin-math",
@@ -3540,14 +3364,6 @@
           "thumbnailUrl": "https://i.ytimg.com/vi/gEg_7MENE8o/hqdefault.jpg"
         },
         {
-          "videoId": "L9GHmwO4-uw",
-          "title": "If I Started a Business While Working Full-Time, I'd Do This",
-          "format": "Vlog",
-          "channelOrAngle": "Ali Abdaal",
-          "url": "https://www.youtube.com/watch?v=L9GHmwO4-uw",
-          "thumbnailUrl": "https://i.ytimg.com/vi/L9GHmwO4-uw/hqdefault.jpg"
-        },
-        {
           "videoId": "El8P1hp7lRQ",
           "title": "How Many Energy Drinks Can You Have Before It’s A Problem?",
           "format": "Vlog",
@@ -3645,7 +3461,7 @@
     },
     "references": [
       {
-        "title": "Effect of Tart Cherry Juice (Prunus cerasus) on Melatonin Levels and Enhanced Sleep Quality",
+        "title": "Effect of tart cherry juice (Prunus cerasus) on melatonin levels and enhanced sleep quality",
         "publisher": "European Journal of Nutrition (PubMed)",
         "year": "2012",
         "url": "https://pubmed.ncbi.nlm.nih.gov/22038497/",
@@ -3659,18 +3475,18 @@
         "takeaway": "Small older-adult pilot linking Montmorency procyanidin B-2 inhibition of IDO to preserved tryptophan and longer sleep."
       },
       {
-        "title": "Alcohol and Sleep I: Effects on Normal Sleep",
+        "title": "Alcohol and sleep I: effects on normal sleep",
         "publisher": "Alcoholism: Clinical and Experimental Research (PubMed)",
         "year": "2013",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23347102/",
         "takeaway": "Reviews how evening alcohol fragments second-half sleep and suppresses REM — explaining why zero-proof rituals improve rest."
       },
       {
-        "title": "Inulin-Type Fructans and Gastrointestinal Symptoms in Irritable Bowel Syndrome",
-        "publisher": "Journal of Human Nutrition and Dietetics (PubMed)",
-        "year": "2017",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/27917552/",
-        "takeaway": "Explains rapid colonic gas fermentation triggered by prebiotic chicory/inulin fibers in sensitive guts."
+        "title": "Detection and quantification of the antioxidant melatonin in Montmorency and Balaton tart cherries (Prunus cerasus)",
+        "publisher": "Journal of agricultural and food chemistry (PubMed)",
+        "year": "2001",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11600041/",
+        "takeaway": "HPLC analysis quantified melatonin in fresh-frozen Montmorency tart cherries at 13.46 ng/g, about six times higher than Balaton cherries yet delivering microgram amounts far below pill doses."
       }
     ],
     "visualGallery": [
@@ -3695,7 +3511,8 @@
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosales_-_Prunus_cerasus_-_9.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "anterior-pelvic-tilt-hip-flexor-tightness-myth",
@@ -3909,49 +3726,35 @@
     },
     "references": [
       {
-        "title": "Assessment of the Degree of Pelvic Tilt Within a Normal Asymptomatic Population",
-        "publisher": "Manual Therapy (PubMed)",
-        "year": "2011",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/21783395/",
-        "takeaway": "Measured 120 asymptomatic adults and proved 85% of men and 75% of women naturally stand with anterior pelvic tilt."
-      },
-      {
-        "title": "Is There a Relationship Between Sagittal Pelvic Alignment and Non-Specific Low Back Pain? A Systematic Review",
-        "publisher": "Journal of Bodywork and Movement Therapies (PubMed)",
-        "year": "2017",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/28750966/",
-        "takeaway": "Found no consistent evidence linking resting anterior pelvic tilt directly to non-specific low back pain."
-      },
-      {
-        "title": "'Sit Up Straight': Time to Re-evaluate — Clinical Commentary on Posture and Back Pain",
+        "title": "\"Sit Up Straight\": Time to Re-evaluate",
         "publisher": "Journal of Orthopaedic & Sports Physical Therapy (PubMed)",
         "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31366294/",
         "takeaway": "Landmark PT consensus rejecting rigid single-posture myths in favor of movement variety and strength."
       },
       {
-        "title": "Does Static Stretching Reduce Anterior Pelvic Tilt? Biomechanical Evidence Review",
-        "publisher": "Journal of Sport Rehabilitation (PubMed)",
-        "year": "2020",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/31094649/",
-        "takeaway": "Confirms passive stretching alone produces minimal durable change in standing pelvic orientation."
+        "title": "Assessment of the degree of pelvic tilt within a normal asymptomatic population",
+        "publisher": "Manual therapy (PubMed)",
+        "year": "2011",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21658988/",
+        "takeaway": "In 120 healthy pain-free young adults, 85% of men and 75% of women naturally stood with an anterior pelvic tilt, demonstrating that mild anterior tilt is typical asymptomatic anatomy."
+      },
+      {
+        "title": "Comparing lumbo-pelvic kinematics in people with and without back pain: a systematic review and meta-analysis",
+        "publisher": "BMC musculoskeletal disorders (PubMed)",
+        "year": "2014",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25012528/",
+        "takeaway": "Meta-analysis of 43 studies found people with low back pain showed no average difference in standing pelvic tilt or lumbar lordosis compared with pain-free adults, but moved slower with less range."
+      },
+      {
+        "title": "Effects of Stretching or Strengthening Exercise on Spinal and Lumbopelvic Posture: A Systematic Review with Meta-Analysis",
+        "publisher": "Sports medicine - open (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38834878/",
+        "takeaway": "Meta-analysis of 23 trials (969 participants) found acute and chronic stretching failed to change spinal or lumbopelvic posture, whereas strengthening outperformed stretching overall."
       }
     ],
     "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Anatomy_of_the_cat_%281991%29_%2818006456140%29.jpg",
-        "alt": "Anatomy of the cat (1991) (18006456140) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Anatomy of the cat (1991) (18006456140).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_cat_(1991)_(18006456140).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Gluteus_maximus_muscle.PNG",
-        "alt": "Gluteus maximus muscle — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gluteus maximus muscle.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gluteus_maximus_muscle.PNG"
-      },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Illu_pelvic_girdle_az.jpg",
         "alt": "Illu pelvic girdle az — scientific reference image",
@@ -3959,7 +3762,8 @@
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illu_pelvic_girdle_az.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "tmj-jaw-clicking-masseter-botox-vs-physio",
@@ -4180,42 +3984,28 @@
         "takeaway": "Official NIH clinical consensus strongly favoring reversible conservative care and warning against irreversible bite/surgical procedures."
       },
       {
-        "title": "Mandibular Condylar Bone Density Changes After Repeated Botulinum Toxin Injections Into Masticatory Muscles",
-        "publisher": "Journal of Oral Rehabilitation (PubMed)",
-        "year": "2020",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/32320496/",
-        "takeaway": "Cone-beam CT evidence documenting dose-related trabecular jawbone thinning after repeated masseter Botox."
-      },
-      {
-        "title": "The Effects of Hard and Soft Occlusal Splints on Nocturnal Bruxism",
+        "title": "The effects of hard and soft occlusal splints on nocturnal bruxism",
         "publisher": "Journal of the American Dental Association (PubMed)",
         "year": "1987",
         "url": "https://pubmed.ncbi.nlm.nih.gov/3475357/",
         "takeaway": "Classic sleep-EMG comparison finding soft splints increased nighttime muscle activity in half of subjects while hard splints reduced it."
       },
       {
-        "title": "Effectiveness of Physical Therapy Interventions for Temporomandibular Disorders: Systematic Review and Meta-Analysis",
-        "publisher": "Physical Therapy (PubMed)",
-        "year": "2016",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/26251480/",
-        "takeaway": "Confirms targeted jaw manual therapy and therapeutic exercise produce significant pain reduction and mouth-opening gains."
+        "title": "Adverse effect of botulinum toxin-A injections on mandibular bone: A systematic review and meta-analysis",
+        "publisher": "Journal of oral rehabilitation (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37668276/",
+        "takeaway": "Systematic review and meta-analysis found masseter and temporalis botulinum toxin-A injections were associated with about a 6% drop in human mandibular cortical thickness, with repeated dosing understudied."
+      },
+      {
+        "title": "Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline",
+        "publisher": "BMJ (Clinical research ed.) (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+        "takeaway": "BMJ GRADE clinical guideline strongly recommends supervised jaw exercise, mobilization, CBT, and usual conservative care for chronic TMD pain, while recommending against botulinum toxin and irreversible splints."
       }
     ],
     "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Muscle_mass%C3%A9ter2.png",
-        "alt": "Muscle masséter2 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Muscle masséter2.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muscle_mass%C3%A9ter2.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Gray378_%28masseter_highlight%29.png",
-        "alt": "Gray378 (masseter highlight) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray378 (masseter highlight).",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray378_(masseter_highlight).png"
-      },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Gray_%E2%80%94_musculus_masseter.png",
         "alt": "Gray — musculus masseter — scientific reference image",
@@ -4223,7 +4013,8 @@
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_masseter.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "eye-floaters-sudden-flashes-retinal-red-flags",
@@ -4324,28 +4115,28 @@
       ],
       "sampledVideos": [
         {
-          "videoId": "XKU_GZc6H8Y",
-          "title": "How Much Do Fitness Influencers Actually Know? (Ft. Lean Beef Patty)",
+          "videoId": "75c_WzOd_eI",
+          "title": "Large Eye Floaters Explained - Posterior Vitreous Detachment (PVD)",
           "format": "Vlog",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=XKU_GZc6H8Y",
-          "thumbnailUrl": "https://i.ytimg.com/vi/XKU_GZc6H8Y/hqdefault.jpg"
+          "channelOrAngle": "Doctor Eye Health",
+          "url": "https://www.youtube.com/watch?v=75c_WzOd_eI",
+          "thumbnailUrl": "https://i.ytimg.com/vi/75c_WzOd_eI/hqdefault.jpg"
         },
         {
-          "videoId": "El8P1hp7lRQ",
-          "title": "How Many Energy Drinks Can You Have Before It’s A Problem?",
+          "videoId": "Rhv3_aYgcio",
+          "title": "Floaters, Flashes, Cobwebs, Flies and Vitreous Detachment Explained",
           "format": "Vlog",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=El8P1hp7lRQ",
-          "thumbnailUrl": "https://i.ytimg.com/vi/El8P1hp7lRQ/hqdefault.jpg"
+          "channelOrAngle": "Eye Doc",
+          "url": "https://www.youtube.com/watch?v=Rhv3_aYgcio",
+          "thumbnailUrl": "https://i.ytimg.com/vi/Rhv3_aYgcio/hqdefault.jpg"
         },
         {
-          "videoId": "RK4UVg08wt0",
-          "title": "What Do 100 Calories Actually Look Like?",
-          "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=RK4UVg08wt0",
-          "thumbnailUrl": "https://i.ytimg.com/vi/RK4UVg08wt0/hqdefault.jpg"
+          "videoId": "vdRDP8HqFLI",
+          "title": "Eye Floaters Explained | Are Dots, Lines & Cobwebs in Vision Dangerous?",
+          "format": "Vlog",
+          "channelOrAngle": "Shree Ramkrishna Netralaya",
+          "url": "https://www.youtube.com/watch?v=vdRDP8HqFLI",
+          "thumbnailUrl": "https://i.ytimg.com/vi/vdRDP8HqFLI/hqdefault.jpg"
         }
       ]
     },
@@ -4437,25 +4228,18 @@
     },
     "references": [
       {
-        "title": "Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern",
+        "title": "Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern®",
         "publisher": "American Academy of Ophthalmology / Ophthalmology (PubMed)",
         "year": "2020",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31757500/",
         "takeaway": "Definitive clinical triage guideline establishing ~10%–15% retinal tear rate in acute symptomatic PVD and same-day exam criteria."
       },
       {
-        "title": "Floaters and Flashes: When Acute Symptoms Predict Retinal Tears (JAMA Rational Clinical Examination)",
+        "title": "Acute-onset floaters and flashes: is this patient at risk for retinal detachment?",
         "publisher": "JAMA (PubMed)",
         "year": "2009",
         "url": "https://pubmed.ncbi.nlm.nih.gov/19934426/",
         "takeaway": "Quantifies likelihood ratios showing sudden subjective visual reduction and vitreous pigment/hemorrhage strongly signal retinal tears."
-      },
-      {
-        "title": "Natural History and Visual Impact of Benign Vitreous Floaters",
-        "publisher": "Survey of Ophthalmology (PubMed)",
-        "year": "2016",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/26541751/",
-        "takeaway": "Reviews vitreous syneresis biology, benign neuroadaptation over months, and cautious surgical risk-benefit thresholds."
       },
       {
         "title": "FDA Warning: Do Not Purchase or Use Unapproved Contaminated Eye Drops",
@@ -4463,31 +4247,25 @@
         "year": "2024",
         "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-consumers-not-purchase-or-use-certain-eye-drops-several-major-brands-due-risk-eye",
         "takeaway": "Regulatory warning highlighting severe eye-infection hazards from unapproved OTC ophthalmic drops."
+      },
+      {
+        "title": "Vitreous floaters: Etiology, diagnostics, and management",
+        "publisher": "Survey of ophthalmology (PubMed)",
+        "year": "2016",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26679984/",
+        "takeaway": "Ophthalmology review explains how age- and myopia-related vitreous gel liquefaction aggregates collagen fibrils into floaters, most commonly managed with observation while non-peer-reviewed cures remain unproven."
       }
     ],
     "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Schematic_diagram_of_the_human_eye.png",
-        "alt": "Schematic diagram of the human eye — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Schematic diagram of the human eye.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schematic_diagram_of_the_human_eye.png"
-      },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/EB1911_Vision_-_Ideal_or_Schematique_Eye.jpg",
         "alt": "EB1911 Vision - Ideal or Schematique Eye — scientific reference image",
         "caption": "Clinical & scientific reference plate: EB1911 Vision - Ideal or Schematique Eye.",
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:EB1911_Vision_-_Ideal_or_Schematique_Eye.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "eyelid-twitching-myokymia-caffeine-sleep-guide",
@@ -4701,13 +4479,6 @@
     },
     "references": [
       {
-        "title": "Chronic Eyelid Myokymia: Clinical Characteristics and Natural History",
-        "publisher": "Ophthalmic Plastic & Reconstructive Surgery / PubMed",
-        "year": "2004",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/15181384/",
-        "takeaway": "Longitudinal cohort confirming isolated chronic eyelid myokymia is overwhelmingly benign and rarely signals systemic neurological illness."
-      },
-      {
         "title": "Eye Twitching (Myokymia, Blepharospasm & Hemifacial Spasm) Clinical Guide",
         "publisher": "American Academy of Ophthalmology (AAO)",
         "year": "2023",
@@ -4715,28 +4486,28 @@
         "takeaway": "Official ophthalmology triage separating benign sleep/caffeine/dry-eye flutters from rare cranial-nerve signs."
       },
       {
-        "title": "FDA Drug Safety Communication: Risks Associated With Unapproved Quinine Use for Cramps/Spasms",
-        "publisher": "U.S. Food and Drug Administration",
-        "year": "2010",
-        "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-new-risk-management-plan-and-patient-medication-guide-qualiquin",
-        "takeaway": "Documents severe hematologic and arrhythmia adverse events from off-label quinine use."
+        "title": "Chronic myokymia limited to the eyelid is a benign condition",
+        "publisher": "Journal of neuro-ophthalmology : the official journal of the North American Neuro-Ophthalmology Society (PubMed)",
+        "year": "2004",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15662242/",
+        "takeaway": "Follow-up study of chronic isolated eyelid myokymia confirmed it is a benign condition with negative neuroimaging that rarely progresses to other facial movement or neurologic disorders."
       },
       {
-        "title": "Botulinum Neurotoxin for Benign Essential Blepharospasm and Hemifacial Spasm: Practice Guideline",
-        "publisher": "American Academy of Neurology / Neurology (PubMed)",
-        "year": "2016",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/27089821/",
-        "takeaway": "Confirms Level-A efficacy of targeted botulinum therapy when rare true blepharospasm or hemifacial spasm is diagnosed."
+        "title": "Will Tonic Water Stop My Eyelid Twitching?",
+        "publisher": "Clinical ophthalmology (Auckland, N.Z.) (PubMed)",
+        "year": "2020",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32184555/",
+        "takeaway": "Clinical ophthalmology review notes eyelid myokymia usually resolves spontaneously within hours to days and examines the uncertain rationale and safety concerns of using quinine tonic water as a remedy."
+      },
+      {
+        "title": "Blepharospasm and Hemifacial Spasm",
+        "publisher": "Current treatment options in neurology (PubMed)",
+        "year": "2000",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11096764/",
+        "takeaway": "Neurology review distinguishes benign eyelid flutters from blepharospasm (repeated forced eyelid closure) and hemifacial spasm (unilateral facial muscle twitches), which warrant specialist care."
       }
     ],
     "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Gray378.png",
-        "alt": "Gray378 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray378.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray378.png"
-      },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Diagram_of_the_segments_%28neuromeres%2C_myotomes%2C_etc.%29_of_the_head_of_a_Squalus_embryo.jpg",
         "alt": "Diagram of the segments (neuromeres, myotomes, etc.) of the head of a Squalus embryo — scientific reference image",
@@ -4751,7 +4522,8 @@
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:RECALLED_%E2%80%93_Lubricant_Eye_Drops,_Carboxymethylcellulose_Sodium_0.5%25_Ophthalmic_Solution_(9708054139).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "blood-pressure-home-cuff-mistakes-dash-potassium",
@@ -4965,57 +4737,36 @@
     },
     "references": [
       {
-        "title": "Arm Position and Blood Pressure Readings: The ARMS Crossover Randomized Clinical Trial",
-        "publisher": "JAMA Internal Medicine (PubMed)",
-        "year": "2024",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/39374018/",
-        "takeaway": "Johns Hopkins RCT demonstrating lap-supported or dangling arms falsely inflate systolic blood pressure by +3.9 to +6.5 mmHg."
-      },
-      {
-        "title": "Exercise Training and Resting Blood Pressure: A Large-Scale Pairwise and Network Meta-Analysis of Randomised Controlled Trials",
+        "title": "Exercise training and resting blood pressure: a large-scale pairwise and network meta-analysis of randomised controlled trials",
         "publisher": "British Journal of Sports Medicine (PubMed)",
         "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37491419/",
         "takeaway": "270-trial meta-analysis ranking isometric wall sits/handgrips #1 (-8.2 mmHg systolic) alongside aerobic and combined training."
       },
       {
-        "title": "Effect of Salt Substitution on Cardiovascular Events and Death (SSaSS Trial)",
+        "title": "Effect of Salt Substitution on Cardiovascular Events and Death",
         "publisher": "New England Journal of Medicine (PubMed)",
         "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34459569/",
         "takeaway": "20,995-person cluster RCT proving 25% potassium salt substitute reduced stroke by 14% and death by 12%."
       },
       {
-        "title": "Effects on Blood Pressure of Reduced Dietary Sodium and the Dietary Approaches to Stop Hypertension (DASH) Diet",
+        "title": "Effects on blood pressure of reduced dietary sodium and the Dietary Approaches to Stop Hypertension (DASH) diet. DASH-Sodium Collaborative Research Group",
         "publisher": "New England Journal of Medicine (PubMed)",
         "year": "2001",
         "url": "https://pubmed.ncbi.nlm.nih.gov/11136953/",
         "takeaway": "Landmark feeding RCT demonstrating additive systolic reductions rivaling single-agent pharmacotherapy."
+      },
+      {
+        "title": "Arm Position and Blood Pressure Readings: The ARMS Crossover Randomized Clinical Trial",
+        "publisher": "JAMA internal medicine (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39373998/",
+        "takeaway": "ARMS crossover RCT (133 adults) showed resting the arm on the lap overestimated BP by +3.9/+4.0 mm Hg and letting it hang unsupported at the side added +6.5/+4.4 mm Hg versus heart-level desk support."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Fotothek_df_n-06_0000374.jpg",
-        "alt": "Fotothek df n-06 0000374 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Fotothek df n-06 0000374.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0 de)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fotothek_df_n-06_0000374.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Capillary_system_CERT.jpg",
-        "alt": "Capillary system CERT — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Capillary system CERT.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capillary_system_CERT.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Anatomy%2C_physiology_and_hygiene_for_high_schools_%281900%29_%2814594813029%29.jpg",
-        "alt": "Anatomy, physiology and hygiene for high schools (1900) (14594813029) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Anatomy, physiology and hygiene for high schools (1900) (14594813029).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomy,_physiology_and_hygiene_for_high_schools_(1900)_(14594813029).jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "beetroot-juice-nitric-oxide-blood-pressure-trials",
@@ -5116,28 +4867,28 @@
       ],
       "sampledVideos": [
         {
-          "videoId": "DBpUcS-of-E",
-          "title": "Bloodier Than Verdun? Winter Battles on the Eastern Front 1915 (WW1 Documentary)",
-          "format": "Vlog",
-          "channelOrAngle": "MedCram",
-          "url": "https://www.youtube.com/watch?v=DBpUcS-of-E",
-          "thumbnailUrl": "https://i.ytimg.com/vi/DBpUcS-of-E/hqdefault.jpg"
-        },
-        {
-          "videoId": "_IyxRHCen68",
-          "title": "I got scammed out of £1,000",
-          "format": "Short",
-          "channelOrAngle": "Ali Abdaal",
-          "url": "https://www.youtube.com/watch?v=_IyxRHCen68",
-          "thumbnailUrl": "https://i.ytimg.com/vi/_IyxRHCen68/hqdefault.jpg"
-        },
-        {
           "videoId": "69dViygYEyI",
           "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
           "format": "Vlog",
           "channelOrAngle": "Huberman Lab",
           "url": "https://www.youtube.com/watch?v=69dViygYEyI",
           "thumbnailUrl": "https://i.ytimg.com/vi/69dViygYEyI/hqdefault.jpg"
+        },
+        {
+          "videoId": "6Yt8X2noQak",
+          "title": "Beetroot Shock: What Daily Raw Beetroot Does To Blood Pressure and Nitric Oxide",
+          "format": "Vlog",
+          "channelOrAngle": "MACRO NUTRITION",
+          "url": "https://www.youtube.com/watch?v=6Yt8X2noQak",
+          "thumbnailUrl": "https://i.ytimg.com/vi/6Yt8X2noQak/hqdefault.jpg"
+        },
+        {
+          "videoId": "6133KOALj-w",
+          "title": "Can Beetroot Juice Lower Blood Pressure? | New Study Explained",
+          "format": "Vlog",
+          "channelOrAngle": "Natura Bienestar",
+          "url": "https://www.youtube.com/watch?v=6133KOALj-w",
+          "thumbnailUrl": "https://i.ytimg.com/vi/6133KOALj-w/hqdefault.jpg"
         }
       ]
     },
@@ -5229,7 +4980,7 @@
     },
     "references": [
       {
-        "title": "Dietary Nitrate Provides Sustained Blood Pressure Lowering in Hypertensive Patients: A Randomized, Phase 2, Double-Blind, Placebo-Controlled Study",
+        "title": "Dietary nitrate provides sustained blood pressure lowering in hypertensive patients: a randomized, phase 2, double-blind, placebo-controlled study",
         "publisher": "Hypertension (PubMed)",
         "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25421976/",
@@ -5243,43 +4994,22 @@
         "takeaway": "Chemical assay documenting >50-fold nitrate variance across retail beet powders/chews and widespread sub-therapeutic dosing."
       },
       {
-        "title": "IOC Consensus Statement: Dietary Supplements and the High-Performance Athlete (Dietary Nitrate)",
+        "title": "IOC consensus statement: dietary supplements and the high-performance athlete",
         "publisher": "British Journal of Sports Medicine (PubMed)",
         "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29540367/",
         "takeaway": "Recognizes standardized 5–9 mmol dietary nitrate (2–3h pre-exercise) as a Level-A evidence ergogenic aid."
       },
       {
-        "title": "The Increase in Plasma Nitrite After a Dietary Nitrate Load Is Markedly Attenuated by an Antibacterial Mouthwash",
+        "title": "The increase in plasma nitrite after a dietary nitrate load is markedly attenuated by an antibacterial mouthwash",
         "publisher": "Nitric Oxide (PubMed)",
         "year": "2008",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18793740/",
         "takeaway": "Classic crossover trial proving antiseptic mouthwash kills oral nitrate-reducing microbes and abolishes the nitrite surge."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "bed-bug-bites-vs-flea-mosquito-rash-patterns",
@@ -5380,28 +5110,28 @@
       ],
       "sampledVideos": [
         {
-          "videoId": "rHgCRGNbG_Q",
-          "title": "How Bodybuilding Workouts Evolved From 1900 To Now",
+          "videoId": "WDqyI8dVIOQ",
+          "title": "Bug Bite Showdown: Identifying Flea vs. Bedbug Bites",
           "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=rHgCRGNbG_Q",
-          "thumbnailUrl": "https://i.ytimg.com/vi/rHgCRGNbG_Q/hqdefault.jpg"
+          "channelOrAngle": "Medical Centric Podcast",
+          "url": "https://www.youtube.com/watch?v=WDqyI8dVIOQ",
+          "thumbnailUrl": "https://i.ytimg.com/vi/WDqyI8dVIOQ/hqdefault.jpg"
         },
         {
-          "videoId": "v34abuQ-iF8",
-          "title": "Best Home Ab Workout // Just 10 Min // 6 PACK GUARANTEED!",
-          "format": "Short",
-          "channelOrAngle": "ATHLEAN-X",
-          "url": "https://www.youtube.com/watch?v=v34abuQ-iF8",
-          "thumbnailUrl": "https://i.ytimg.com/vi/v34abuQ-iF8/hqdefault.jpg"
+          "videoId": "UO0N6S2cyh8",
+          "title": "Stop Guessing! Identify Common Pest Bites Fast - Mosquito vs Flea vs Bed Bug vs Tick Bites Explained",
+          "format": "Vlog",
+          "channelOrAngle": "Action Termite and Pest Control",
+          "url": "https://www.youtube.com/watch?v=UO0N6S2cyh8",
+          "thumbnailUrl": "https://i.ytimg.com/vi/UO0N6S2cyh8/hqdefault.jpg"
         },
         {
-          "videoId": "ng4G8F5jPyI",
-          "title": "Do This AFTER Every Workout (NON NEGOTIABLE!)",
+          "videoId": "wd9UzvclvEQ",
+          "title": "How to Identify and Treat Bug Bites -- The Doctors",
           "format": "Short",
-          "channelOrAngle": "ATHLEAN-X",
-          "url": "https://www.youtube.com/watch?v=ng4G8F5jPyI",
-          "thumbnailUrl": "https://i.ytimg.com/vi/ng4G8F5jPyI/hqdefault.jpg"
+          "channelOrAngle": "The Doctors",
+          "url": "https://www.youtube.com/watch?v=wd9UzvclvEQ",
+          "thumbnailUrl": "https://i.ytimg.com/vi/wd9UzvclvEQ/hqdefault.jpg"
         }
       ]
     },
@@ -5493,13 +5223,6 @@
     },
     "references": [
       {
-        "title": "Evaluation of Total-Release Foggers for Bed Bug (Cimex lectularius) Control",
-        "publisher": "Journal of Economic Entomology / Ohio State University (PubMed)",
-        "year": "2012",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/23061169/",
-        "takeaway": "Controlled laboratory trials proving retail pyrethroid bug bombs fail to kill hidden or resistant bed bugs."
-      },
-      {
         "title": "Bed Bugs: Biology, Health Effects, and Prevention (CDC)",
         "publisher": "Centers for Disease Control and Prevention",
         "year": "2024",
@@ -5514,36 +5237,22 @@
         "takeaway": "Federal evidence guide highlighting >120°F dryer heat, encasements, and warnings against foggers and flammable alcohol sprays."
       },
       {
-        "title": "Thermal Lethality of Bed Bugs (Cimex lectularius) Across Life Stages",
-        "publisher": "Journal of Economic Entomology (PubMed)",
-        "year": "2011",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/21882707/",
-        "takeaway": "Quantifies exact time-temperature kill thresholds (~120–122°F / 49–50°C) eliminating adults, nymphs, and eggs."
+        "title": "Bed bug detection: current technologies and future directions",
+        "publisher": "The American journal of tropical medicine and hygiene (PubMed)",
+        "year": "2013",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23553226/",
+        "takeaway": "Review of bed bug detection emphasizes that bite marks alone are non-specific and unreliable for diagnosis, requiring visual inspection for live insects, shed skins, or fecal spots."
+      },
+      {
+        "title": "Bed bugs: clinical relevance and control options",
+        "publisher": "Clinical microbiology reviews (PubMed)",
+        "year": "2012",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22232375/",
+        "takeaway": "Clinical Microbiology Reviews confirms there is no definitive evidence that bed bugs transmit infectious diseases to humans, and notes control requires integrated nonchemical methods plus judicious insecticide use."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "heavy-metals-protein-powder-dark-chocolate-lead",
@@ -5644,28 +5353,28 @@
       ],
       "sampledVideos": [
         {
-          "videoId": "vghv2DLGvVg",
-          "title": "The 9-5 Trap, Explained",
+          "videoId": "VxR4A3Qdyvw",
+          "title": "Report finds lead, cadmium in some protein powders — medical expert explains",
+          "format": "Vlog",
+          "channelOrAngle": "9NEWS",
+          "url": "https://www.youtube.com/watch?v=VxR4A3Qdyvw",
+          "thumbnailUrl": "https://i.ytimg.com/vi/VxR4A3Qdyvw/hqdefault.jpg"
+        },
+        {
+          "videoId": "IVpI2iNCfos",
+          "title": "Lead contamination found in Protein Powders | New Investigation shocks consumers",
+          "format": "Vlog",
+          "channelOrAngle": "Nutrition Made Simple!",
+          "url": "https://www.youtube.com/watch?v=IVpI2iNCfos",
+          "thumbnailUrl": "https://i.ytimg.com/vi/IVpI2iNCfos/hqdefault.jpg"
+        },
+        {
+          "videoId": "aDEjrRT82nE",
+          "title": "How Bad Is the Protein Powder Lead Problem, Really?",
           "format": "Short",
-          "channelOrAngle": "Ali Abdaal",
-          "url": "https://www.youtube.com/watch?v=vghv2DLGvVg",
-          "thumbnailUrl": "https://i.ytimg.com/vi/vghv2DLGvVg/hqdefault.jpg"
-        },
-        {
-          "videoId": "XKU_GZc6H8Y",
-          "title": "How Much Do Fitness Influencers Actually Know? (Ft. Lean Beef Patty)",
-          "format": "Vlog",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=XKU_GZc6H8Y",
-          "thumbnailUrl": "https://i.ytimg.com/vi/XKU_GZc6H8Y/hqdefault.jpg"
-        },
-        {
-          "videoId": "El8P1hp7lRQ",
-          "title": "How Many Energy Drinks Can You Have Before It’s A Problem?",
-          "format": "Vlog",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=El8P1hp7lRQ",
-          "thumbnailUrl": "https://i.ytimg.com/vi/El8P1hp7lRQ/hqdefault.jpg"
+          "channelOrAngle": "Renaissance Periodization",
+          "url": "https://www.youtube.com/watch?v=aDEjrRT82nE",
+          "thumbnailUrl": "https://i.ytimg.com/vi/aDEjrRT82nE/hqdefault.jpg"
         }
       ]
     },
@@ -5764,18 +5473,11 @@
         "takeaway": "Official FDA benchmark (2.2 mcg/day children; 8.8 mcg/day females of childbearing age) putting trace soil food readings in toxicology context."
       },
       {
-        "title": "A Multi-Year Heavy Metal Analysis of 72 Dark Chocolate and Cocoa Products in the USA",
+        "title": "A multi-year heavy metal analysis of 72 dark chocolate and cocoa products in the USA",
         "publisher": "Frontiers in Nutrition (PMC)",
         "year": "2024",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11321977/",
         "takeaway": "George Washington University 8-year lab survey finding 97%+ of dark chocolates safe at 1 oz/day under federal guidelines while flagging organic & regional variance."
-      },
-      {
-        "title": "American College of Medical Toxicology Position Statement on Post-Chelator Challenge ('Provoked') Urine Testing",
-        "publisher": "Journal of Medical Toxicology (PMC)",
-        "year": "2010",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3550463/",
-        "takeaway": "Formal clinical toxicology warning rejecting provoked urine heavy-metal tests and unproven OTC detoxes."
       },
       {
         "title": "Proposition 65 Safe Harbor Levels (Lead MADL 0.5 mcg/day & Cadmium 4.1 mcg/day)",
@@ -5783,31 +5485,17 @@
         "year": "2024",
         "url": "https://oehha.ca.gov/proposition-65/general-info/current-proposition-65-no-significant-risk-levels-nsrls-maximum",
         "takeaway": "Documents California's 1,000-fold safety-factor legal warning threshold that explains frequent warning labels on natural plant foods."
+      },
+      {
+        "title": "A human health risk assessment of heavy metal ingestion among consumers of protein powder supplements",
+        "publisher": "Toxicology reports (PubMed)",
+        "year": "2020",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33005567/",
+        "takeaway": "Toxicology risk assessment of arsenic, cadmium, mercury, and lead in protein powders found Hazard Index values below 1 for typical adult intakes, with the lowest calculated exposure in whey proteins."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "vocal-authority-pacing-upspeak-filler-words",
@@ -6021,57 +5709,36 @@
     },
     "references": [
       {
-        "title": "Speech Rate, Pausing, and Listener Perceptions of Speaker Competence and Trustworthiness",
-        "publisher": "Journal of Voice / Speech Communication (PubMed)",
-        "year": "2018",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/29678440/",
-        "takeaway": "Acoustic perception research showing moderate speaking rates with clean pauses maximize perceived credibility and clarity."
+        "title": "We, um, have, like, a problem: excessive use of fillers in scientific speech",
+        "publisher": "Advances in physiology education (PubMed)",
+        "year": "2022",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36074921/",
+        "takeaway": "Speech communication review notes excessive fillers (\"um\", \"ah\", \"like\") lower speaker credibility and comprehension, recommending awareness, slowing pace, and converting verbal pauses into silent pauses."
       },
       {
-        "title": "Clinical Practice Guideline: Hoarseness (Dysphonia) Update",
-        "publisher": "Otolaryngology–Head and Neck Surgery / AAO-HNS (PubMed)",
-        "year": "2018",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/29494328/",
-        "takeaway": "Establishes vocal hygiene, warns against habitual pitch-forcing strain, and recommends laryngoscopy if hoarseness persists >4 weeks."
+        "title": "Speech Rate, Intonation, and Pitch: Investigating the Bias and Cue Effects of Vocal Confidence on Persuasion",
+        "publisher": "Personality & social psychology bulletin (PubMed)",
+        "year": "2019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30084307/",
+        "takeaway": "Three experiments (N=1,203) showed vocal speed, rising versus falling intonation, and vocal pitch shape perceived speaker confidence, which in turn mediates listener attitude change and persuasion."
       },
       {
-        "title": "Disfluencies ('Um' and 'Uh') and Perceived Speaker Confidence in Spoken Communication",
-        "publisher": "Journal of Language and Social Psychology / Cognitive Science (PMC)",
-        "year": "2014",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4112687/",
-        "takeaway": "Demonstrates how unfilled silent pauses preserve perceived composure compared with dense hesitation fillers."
+        "title": "Reducing speech disfluencies during public speaking using brief habit reversal",
+        "publisher": "Journal of applied behavior analysis (PubMed)",
+        "year": "2020",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31475352/",
+        "takeaway": "Behavioral public-speaking trial found brief awareness training paired with substituting a silent pause as a competing response reduced speech disfluencies across all participants."
       },
       {
-        "title": "Vocal Fry, Pitch, and High Rising Terminals in Workplace Perceptions",
-        "publisher": "PLOS ONE (PMC)",
-        "year": "2014",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4037169/",
-        "takeaway": "Examines how acoustic cues at sentence endings influence perceived authority and trustworthiness in hiring/leadership contexts."
+        "title": "Current and emerging concepts in muscle tension dysphonia: a 30-month review",
+        "publisher": "Journal of voice : official journal of the Voice Foundation (PubMed)",
+        "year": "2005",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15907440/",
+        "takeaway": "Clinical series of 150 adults with muscle tension dysphonia found inappropriately low speaking pitch, poor breath support, and cervical neck tension in most patients, underscoring strain risks of forcing a deeper voice."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_human_body._A_beginner%27s_text-book_of_anatomy%2C_physiology_and_hygiene_%281884%29_%2814596476109%29.jpg",
-        "alt": "The human body. A beginner's text-book of anatomy, physiology and hygiene (1884) (14596476109) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: The human body. A beginner's text-book of anatomy, physiology and hygiene (1884) (14596476109).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_human_body._A_beginner%27s_text-book_of_anatomy,_physiology_and_hygiene_(1884)_(14596476109).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Anatomy%2C_physiology_and_hygiene_%281900%29_%2814592657709%29.jpg",
-        "alt": "Anatomy, physiology and hygiene (1900) (14592657709) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Anatomy, physiology and hygiene (1900) (14592657709).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomy,_physiology_and_hygiene_(1900)_(14592657709).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "handling-hostile-questions-qna-bridging-guide",
@@ -6180,14 +5847,6 @@
           "thumbnailUrl": "https://i.ytimg.com/vi/XKU_GZc6H8Y/hqdefault.jpg"
         },
         {
-          "videoId": "W9-m9PH6NTE",
-          "title": "The Best & Worst Recovery Methods (Ranked)",
-          "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=W9-m9PH6NTE",
-          "thumbnailUrl": "https://i.ytimg.com/vi/W9-m9PH6NTE/hqdefault.jpg"
-        },
-        {
           "videoId": "KZaMlxpegbA",
           "title": "Negative vs Positive: Which Actually Matters Most For Gains?",
           "format": "Vlog",
@@ -6285,32 +5944,32 @@
     },
     "references": [
       {
-        "title": "Putting Feelings Into Words: Affect Labeling Disrupts Amygdala Activity in Response to Affective Stimuli",
+        "title": "Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli",
         "publisher": "Psychological Science (PubMed)",
         "year": "2007",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17576282/",
         "takeaway": "Neuroimaging RCT demonstrating neutral linguistic labeling directly dampens amygdala threat reactivity."
       },
       {
-        "title": "Ironic Processes of Mental Control & Negation Framing in Persuasion",
+        "title": "Ironic processes of mental control",
         "publisher": "Psychological Review (PubMed)",
         "year": "1994",
         "url": "https://pubmed.ncbi.nlm.nih.gov/8121959/",
         "takeaway": "Foundational cognitive psychology explaining why negating loaded frames often keeps the negative concept active in listener memory."
       },
       {
-        "title": "Artful Dodging: Answering the Wrong Question the Right Way (Trust Costs of Evasion)",
-        "publisher": "Journal of Personality and Social Psychology (PubMed)",
-        "year": "2011",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/21787093/",
-        "takeaway": "Experiments showing audiences detect overt political dodging and penalize speakers on trustworthiness once noticed."
+        "title": "Misinformation and Its Correction: Continued Influence and Successful Debiasing",
+        "publisher": "Psychological science in the public interest : a journal of the American Psychological Society (PubMed)",
+        "year": "2012",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26173286/",
+        "takeaway": "Cognitive psychology review explains why repeating false claims during retractions often fails to update memory and can backfire, detailing evidence-based framing strategies for effective correction."
       },
       {
-        "title": "Stress Inoculation Training for Acute Social-Evaluative Stress",
-        "publisher": "Anxiety, Stress & Coping (PubMed)",
-        "year": "2016",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/26259829/",
-        "takeaway": "Shows structured rehearsal of anticipated tough objections reduces acute cortisol and cognitive freeze under live scrutiny."
+        "title": "The artful dodger: answering the wrong question the right way",
+        "publisher": "Journal of experimental psychology. Applied (PubMed)",
+        "year": "2011",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21517203/",
+        "takeaway": "Four experiments showed listeners readily detect blatant question dodges or off-topic pivots when focused on relevance and then rate evasive speakers significantly more negatively."
       }
     ],
     "visualGallery": [
@@ -6322,20 +5981,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_infant_River_Derwent_passes_under_the_packhorse_bridge_at_Slippery_Stones_-_geograph.org.uk_-_1140307.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Brain_areas_that_participate_in_social_processing.jpg",
-        "alt": "Brain areas that participate in social processing — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Brain areas that participate in social processing.",
-        "credit": "Wikimedia Commons (CC BY 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brain_areas_that_participate_in_social_processing.jpg"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Parish_Crag_Bridge_-_geograph.org.uk_-_121509.jpg",
         "alt": "Parish Crag Bridge - geograph.org.uk - 121509 — scientific reference image",
         "caption": "Clinical & scientific reference plate: Parish Crag Bridge - geograph.org.uk - 121509.",
         "credit": "Wikimedia Commons (CC BY-SA 2.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parish_Crag_Bridge_-_geograph.org.uk_-_121509.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "decision-fatigue-cognitive-hygiene-executives",
@@ -6436,28 +6089,20 @@
       ],
       "sampledVideos": [
         {
-          "videoId": "odXsFBG0MGI",
-          "title": "I Ranked 10 Foods: Highest To Lowest Calories",
-          "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=odXsFBG0MGI",
-          "thumbnailUrl": "https://i.ytimg.com/vi/odXsFBG0MGI/hqdefault.jpg"
-        },
-        {
-          "videoId": "nasg125o3Ek",
-          "title": "Why AI Won't Replace Doctors Anytime Soon | STEIN Fireside Podcast",
+          "videoId": "LIERO2mHho0",
+          "title": "Decision Fatigue: Why Your Brain Shuts Down After Making Choices",
           "format": "Vlog",
-          "channelOrAngle": "Mayo Clinic",
-          "url": "https://www.youtube.com/watch?v=nasg125o3Ek",
-          "thumbnailUrl": "https://i.ytimg.com/vi/nasg125o3Ek/hqdefault.jpg"
+          "channelOrAngle": "Learn Fast",
+          "url": "https://www.youtube.com/watch?v=LIERO2mHho0",
+          "thumbnailUrl": "https://i.ytimg.com/vi/LIERO2mHho0/hqdefault.jpg"
         },
         {
-          "videoId": "cS_sH9ZJ-tw",
-          "title": "The Connection Between Emotions & Breathing Patterns",
-          "format": "Short",
-          "channelOrAngle": "HealthyGamerGG",
-          "url": "https://www.youtube.com/watch?v=cS_sH9ZJ-tw",
-          "thumbnailUrl": "https://i.ytimg.com/vi/cS_sH9ZJ-tw/hqdefault.jpg"
+          "videoId": "ucw_QOuA1Ts",
+          "title": "Decision Fatigue: Why Your Brain Wears Out at the End of the Day",
+          "format": "Vlog",
+          "channelOrAngle": "F. Perry Wilson, MD",
+          "url": "https://www.youtube.com/watch?v=ucw_QOuA1Ts",
+          "thumbnailUrl": "https://i.ytimg.com/vi/ucw_QOuA1Ts/hqdefault.jpg"
         }
       ]
     },
@@ -6549,14 +6194,7 @@
     },
     "references": [
       {
-        "title": "Time of Day and the Decision to Prescribe Antibiotics",
-        "publisher": "JAMA Internal Medicine (PubMed)",
-        "year": "2014",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/25285549/",
-        "takeaway": "Real-world study of 21,867 visits showing progressive afternoon drift toward low-effort default antibiotic prescribing across clinical shifts."
-      },
-      {
-        "title": "Neural Mechanisms Underlying the Impact of Daylong Cognitive Work on Economic Decisions",
+        "title": "Neural mechanisms underlying the impact of daylong cognitive work on economic decisions",
         "publisher": "PNAS (PubMed)",
         "year": "2016",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27274075/",
@@ -6570,11 +6208,18 @@
         "takeaway": "2,141-participant replication overturning simple short-task lab ego-depletion and blood-glucose willpower myths."
       },
       {
-        "title": "Give Me a Break! A Systematic Review and Meta-Analysis on the Efficacy of Micro-Breaks for Increasing Well-Being and Performance",
+        "title": "\"Give me a break!\" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance",
         "publisher": "PLOS ONE (PMC)",
         "year": "2022",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/",
         "takeaway": "Meta-analysis confirming brief non-work micro-breaks restore subjective vigor and prevent late-day cognitive drag."
+      },
+      {
+        "title": "The effect of decision fatigue on surgeons' clinical decision making",
+        "publisher": "Health economics (PubMed)",
+        "year": "2019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31344303/",
+        "takeaway": "Natural-experiment study of orthopedic surgeons found the odds of scheduling surgery fell 10.5% per sequential patient appointment, consistent with late-shift decision fatigue favoring passive defaults."
       }
     ],
     "visualGallery": [
@@ -6584,22 +6229,9 @@
         "caption": "Clinical & scientific reference plate: Model of dual-stream auditory processing in the primate brain, from Fnsys-08-00057-g004.",
         "credit": "Wikimedia Commons (CC BY 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Model_of_dual-stream_auditory_processing_in_the_primate_brain,_from_Fnsys-08-00057-g004.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Namazgjah_Mosque_Tirana.jpg",
-        "alt": "Namazgjah Mosque Tirana — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Namazgjah Mosque Tirana.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Namazgjah_Mosque_Tirana.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Dopamine_Pathways.png",
-        "alt": "Dopamine Pathways — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Dopamine Pathways.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dopamine_Pathways.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "new-manager-first-year-peer-to-boss-transition",
@@ -6700,28 +6332,28 @@
       ],
       "sampledVideos": [
         {
-          "videoId": "rHgCRGNbG_Q",
-          "title": "How Bodybuilding Workouts Evolved From 1900 To Now",
-          "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=rHgCRGNbG_Q",
-          "thumbnailUrl": "https://i.ytimg.com/vi/rHgCRGNbG_Q/hqdefault.jpg"
+          "videoId": "Swd1riNsxLM",
+          "title": "Managing Former Peers - 6 Tips for Transitioning from Peer to Manager",
+          "format": "Vlog",
+          "channelOrAngle": "Anne Koopmann",
+          "url": "https://www.youtube.com/watch?v=Swd1riNsxLM",
+          "thumbnailUrl": "https://i.ytimg.com/vi/Swd1riNsxLM/hqdefault.jpg"
         },
         {
-          "videoId": "ocmvU-3QhUQ",
-          "title": "Why \"Just Lift Bro\" Actually Works",
+          "videoId": "1tlw5E8XjOw",
+          "title": "15 tips New Managers should know BEFORE they start!",
           "format": "Short",
-          "channelOrAngle": "HealthyGamerGG",
-          "url": "https://www.youtube.com/watch?v=ocmvU-3QhUQ",
-          "thumbnailUrl": "https://i.ytimg.com/vi/ocmvU-3QhUQ/hqdefault.jpg"
+          "channelOrAngle": "Topic explainer & evidence breakdown",
+          "url": "https://www.youtube.com/watch?v=1tlw5E8XjOw",
+          "thumbnailUrl": "https://i.ytimg.com/vi/1tlw5E8XjOw/hqdefault.jpg"
         },
         {
-          "videoId": "HEDW9o9tp0o",
-          "title": "Dr. K Explains How Yoga Works",
-          "format": "Short",
-          "channelOrAngle": "HealthyGamerGG",
-          "url": "https://www.youtube.com/watch?v=HEDW9o9tp0o",
-          "thumbnailUrl": "https://i.ytimg.com/vi/HEDW9o9tp0o/hqdefault.jpg"
+          "videoId": "qa1OGPxOxJY",
+          "title": "How to Successfully Transition From a Peer to a Supervisor",
+          "format": "Vlog",
+          "channelOrAngle": "Topic explainer & evidence breakdown",
+          "url": "https://www.youtube.com/watch?v=qa1OGPxOxJY",
+          "thumbnailUrl": "https://i.ytimg.com/vi/qa1OGPxOxJY/hqdefault.jpg"
         }
       ]
     },
@@ -6820,7 +6452,7 @@
         "takeaway": "Linda Hill's landmark longitudinal research on why elite individual contributors stumble in Year 1 and how identity shifts unlock leadership."
       },
       {
-        "title": "Universal Dimensions of Social Cognition: Warmth and Competence",
+        "title": "Universal dimensions of social cognition: warmth and competence",
         "publisher": "Trends in Cognitive Sciences (PubMed)",
         "year": "2007",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17188552/",
@@ -6834,36 +6466,15 @@
         "takeaway": "Amy Edmondson's foundational study showing clear expectations + safe candid dialogue drive high-performing team learning."
       },
       {
-        "title": "Procedural Justice and Employee Trust in Management Transitions",
-        "publisher": "Journal of Applied Psychology (PubMed)",
-        "year": "2001",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/11419802/",
-        "takeaway": "Meta-analysis demonstrating fair, consistent rules applied equally across peers strongly govern trust and commitment."
+        "title": "Trust in leadership: meta-analytic findings and implications for research and practice",
+        "publisher": "The Journal of applied psychology (PubMed)",
+        "year": "2002",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12184567/",
+        "takeaway": "Meta-analysis of 106 studies established that trust in one's direct supervisor is a key driver of workplace attitudes and performance, highlighting fairness and consistent leadership in new management roles."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/St._Nicholas_%28serial%29_%281873%29_%2814597351169%29.jpg",
-        "alt": "St. Nicholas (serial) (1873) (14597351169) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: St. Nicholas (serial) (1873) (14597351169).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Nicholas_(serial)_(1873)_(14597351169).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "body-doubling-focus-co-working-neuroscience",
@@ -7077,13 +6688,6 @@
     },
     "references": [
       {
-        "title": "Social Facilitation: A Meta-Analysis of 241 Studies",
-        "publisher": "Psychological Bulletin (PubMed)",
-        "year": "1983",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/6359204/",
-        "takeaway": "Bond & Titus landmark meta-analysis quantifying how non-evaluative co-presence boosts execution on well-defined tasks."
-      },
-      {
         "title": "Supporting Focus Through Virtual Body Doubling: User Experience and Executive Scaffolding",
         "publisher": "ACM CHI Conference on Human Factors in Computing Systems (DL)",
         "year": "2023",
@@ -7098,36 +6702,22 @@
         "takeaway": "Gollwitzer & Sheeran 94-study meta-analysis proving explicit when/where/what start commitments strongly boost follow-through."
       },
       {
-        "title": "Cognitive Behavioral Therapy for Adult ADHD: Randomized Controlled Trial Evidence",
+        "title": "Cognitive behavioral therapy vs relaxation with educational support for medication-treated adults with ADHD and persistent symptoms: a randomized controlled trial",
         "publisher": "JAMA (PubMed)",
         "year": "2010",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20736471/",
         "takeaway": "Safren et al. RCT confirming structured behavioral scaffolding and environmental cues significantly improve adult ADHD outcomes."
+      },
+      {
+        "title": "Task-independent neural bases of peer presence effect on cognition in children and adults",
+        "publisher": "NeuroImage (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37385049/",
+        "takeaway": "Human fMRI study confirmed peer presence improved task performance via domain-general attention, mentalizing, and reward networks, while noting mere presence facilitates mastered tasks yet can hinder novel ones."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "habit-formation-66-days-not-21-lally-study",
@@ -7236,20 +6826,12 @@
           "thumbnailUrl": "https://i.ytimg.com/vi/69dViygYEyI/hqdefault.jpg"
         },
         {
-          "videoId": "rHgCRGNbG_Q",
-          "title": "How Bodybuilding Workouts Evolved From 1900 To Now",
-          "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=rHgCRGNbG_Q",
-          "thumbnailUrl": "https://i.ytimg.com/vi/rHgCRGNbG_Q/hqdefault.jpg"
-        },
-        {
-          "videoId": "-jB386MYxbc",
-          "title": "My Brother's Insane Weight Loss Transformation!",
-          "format": "Short",
-          "channelOrAngle": "Jeff Nippard",
-          "url": "https://www.youtube.com/watch?v=-jB386MYxbc",
-          "thumbnailUrl": "https://i.ytimg.com/vi/-jB386MYxbc/hqdefault.jpg"
+          "videoId": "hBRvEzJUfv8",
+          "title": "How Long It Really Takes to Build a Habit (The 21-Day Myth)",
+          "format": "Vlog",
+          "channelOrAngle": "Mind Quirks",
+          "url": "https://www.youtube.com/watch?v=hBRvEzJUfv8",
+          "thumbnailUrl": "https://i.ytimg.com/vi/hBRvEzJUfv8/hqdefault.jpg"
         }
       ]
     },
@@ -7348,13 +6930,6 @@
         "takeaway": "Landmark UCL study finding median 66 days (range 18–254) to habit automaticity and proving single missed days did not derail formation."
       },
       {
-        "title": "What Can Machine Learning Reveal About Habit Formation? Evidence From Millions of Gym & Hospital Handwashing Records",
-        "publisher": "PNAS (PubMed)",
-        "year": "2023",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/37068246/",
-        "takeaway": "Caltech/Chicago mega-study confirming simple habits form in weeks while complex gym habits require 4–7 months."
-      },
-      {
         "title": "Psychology of Habit",
         "publisher": "Annual Review of Psychology (PubMed)",
         "year": "2016",
@@ -7362,36 +6937,22 @@
         "takeaway": "Wendy Wood & Dennis Rünger authoritative review of context-cue automaticity versus fragile conscious willpower."
       },
       {
-        "title": "Making Health Habitual: The Psychology of 'Habit-Formation' and General Practice",
+        "title": "Making health habitual: the psychology of 'habit-formation' and general practice",
         "publisher": "British Journal of General Practice (PMC)",
         "year": "2012",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/",
         "takeaway": "Translates Lally/Gardner habit-formation science into clinical context-cue and tiny-step behavior prescriptions."
+      },
+      {
+        "title": "What can machine learning teach us about habit formation? Evidence from exercise and hygiene",
+        "publisher": "Proceedings of the National Academy of Sciences of the United States of America (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37068252/",
+        "takeaway": "PNAS machine-learning analysis of over 52 million gym and hospital handwashing records refuted any universal 21-day rule, finding handwashing took weeks whereas gym habits typically took months to stabilize."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "rumination-overthinking-loops-cognitive-defusion",
@@ -7605,57 +7166,36 @@
     },
     "references": [
       {
-        "title": "Rumination-Focused Cognitive-Behavioral Therapy for Residual Depression: Phase II Randomized Controlled Trial",
+        "title": "Rumination-focused cognitive-behavioural therapy for residual depression: phase II randomised controlled trial",
         "publisher": "British Journal of Psychiatry (PubMed)",
         "year": "2011",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21778171/",
         "takeaway": "Edward Watkins RCT showing concrete-processing CBT significantly reduced depressive rumination and relapse rates."
       },
       {
-        "title": "Rethinking Rumination: Mechanisms and Clinical Consequences",
+        "title": "Rethinking Rumination",
         "publisher": "Perspectives on Psychological Science (PubMed)",
         "year": "2008",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26158958/",
         "takeaway": "Susan Nolen-Hoeksema's landmark synthesis explaining why brooding rumination impairs problem-solving and sustains anxiety/depression."
       },
       {
-        "title": "Paradoxical Effects of Thought Suppression (White Bear Experiment)",
+        "title": "Paradoxical effects of thought suppression",
         "publisher": "Journal of Personality and Social Psychology (PubMed)",
         "year": "1987",
         "url": "https://pubmed.ncbi.nlm.nih.gov/3612492/",
         "takeaway": "Daniel Wegner's classic study proving forced suppression rebounds unwanted thoughts more intensely."
       },
       {
-        "title": "Stimulus Control / Scheduled Worry Time for Reducing Daily Perseverative Cognition",
-        "publisher": "Behaviour Research and Therapy (PubMed)",
-        "year": "2011",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/21439553/",
-        "takeaway": "Clinical trial demonstrating scheduled daily worry postponement cuts daily worry duration and somatic distress."
+        "title": "A preliminary investigation of stimulus control training for worry: effects on anxiety and insomnia",
+        "publisher": "Behavior modification (PubMed)",
+        "year": "2013",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22977265/",
+        "takeaway": "Randomized trial (N=53) found two weeks of scheduled daily 30-minute worry-period stimulus control reduced worry, anxiety, negative affect, and insomnia more effectively than an active control."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Connectivity_matrix.jpg",
-        "alt": "Connectivity matrix — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Connectivity matrix.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_matrix.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Russia%2C_Kamcatka%2C_Kozyryovsk_-_Kronotsky_Volcano%2C_3528m_WMID1327662.jpg",
-        "alt": "Russia, Kamcatka, Kozyryovsk - Kronotsky Volcano, 3528m WMID1327662 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Russia, Kamcatka, Kozyryovsk - Kronotsky Volcano, 3528m WMID1327662.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russia,_Kamcatka,_Kozyryovsk_-_Kronotsky_Volcano,_3528m_WMID1327662.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "people-pleasing-fawn-response-healthy-boundaries",
@@ -7764,20 +7304,20 @@
           "thumbnailUrl": "https://i.ytimg.com/vi/orajjlLrTk4/hqdefault.jpg"
         },
         {
-          "videoId": "cS_sH9ZJ-tw",
-          "title": "The Connection Between Emotions & Breathing Patterns",
+          "videoId": "1naEi1f0Zo4",
+          "title": "How To Stop People Pleasing",
           "format": "Short",
-          "channelOrAngle": "HealthyGamerGG",
-          "url": "https://www.youtube.com/watch?v=cS_sH9ZJ-tw",
-          "thumbnailUrl": "https://i.ytimg.com/vi/cS_sH9ZJ-tw/hqdefault.jpg"
+          "channelOrAngle": "Psych2Go",
+          "url": "https://www.youtube.com/watch?v=1naEi1f0Zo4",
+          "thumbnailUrl": "https://i.ytimg.com/vi/1naEi1f0Zo4/hqdefault.jpg"
         },
         {
-          "videoId": "ocmvU-3QhUQ",
-          "title": "Why \"Just Lift Bro\" Actually Works",
+          "videoId": "JHh731RsnI4",
+          "title": "How To Stop People Pleasing | Gabor Maté",
           "format": "Short",
-          "channelOrAngle": "HealthyGamerGG",
-          "url": "https://www.youtube.com/watch?v=ocmvU-3QhUQ",
-          "thumbnailUrl": "https://i.ytimg.com/vi/ocmvU-3QhUQ/hqdefault.jpg"
+          "channelOrAngle": "Let It Be Easy with Susie Moore",
+          "url": "https://www.youtube.com/watch?v=JHh731RsnI4",
+          "thumbnailUrl": "https://i.ytimg.com/vi/JHh731RsnI4/hqdefault.jpg"
         }
       ]
     },
@@ -7869,56 +7409,35 @@
     },
     "references": [
       {
-        "title": "Sociotropy, Autonomy, and Vulnerability to Depression and Interpersonal Stress",
-        "publisher": "Clinical Psychology Review (PubMed)",
-        "year": "1998",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/9564584/",
-        "takeaway": "Reviews clinical psychology research linking excessive approval-seeking appeasement (sociotropy) to chronic stress and depressive burnout."
+        "title": "Efficacy of transdiagnostic cognitive-behavioral therapy for assertiveness: A randomized controlled trial",
+        "publisher": "Internet interventions (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37273933/",
+        "takeaway": "Preregistered RCT (N=210, 1-year follow-up) showed 8 weeks of assertiveness-focused CBT produced large durable gains in healthy assertiveness while reducing social anxiety and improving well-being."
       },
       {
-        "title": "Skills Training Manual for Treating Borderline Personality & Interpersonal Effectiveness (DBT DEAR MAN Evidence)",
-        "publisher": "American Journal of Psychiatry / Linehan RCTs (PubMed)",
-        "year": "2015",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/25806650/",
-        "takeaway": "Clinical trials establishing structured interpersonal effectiveness (warm, direct, non-apologetic boundary requests/refusals) for reducing distress."
+        "title": "Sociotropy-autonomy and interpersonal problems",
+        "publisher": "Depression and anxiety (PubMed)",
+        "year": "2007",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16986139/",
+        "takeaway": "Empirical study found high sociotropy—excessive investment in pleasing others and gaining approval—links to overly accommodating behavior with acquaintances alongside resentment toward close relationships."
       },
       {
-        "title": "Assertiveness Training as a Clinical Intervention for Anxiety, Stress, and Burnout: Systematic Review",
-        "publisher": "Journal of Clinical Psychology / PMC",
-        "year": "2020",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7183686/",
-        "takeaway": "Demonstrates structured assertiveness training lowers occupational burnout, anxiety, and passive resentment measurably."
+        "title": "Efficiency of assertiveness training on the stress, anxiety, and depression levels of college students (Randomized control trial)",
+        "publisher": "Journal of education and health promotion (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39268439/",
+        "takeaway": "Randomized controlled trial (N=100) showed eight group sessions of DBT-adapted assertiveness, mindfulness, and problem-solving skills significantly increased assertiveness and reduced stress, anxiety, and depression."
       },
       {
-        "title": "Inhibitory Learning Approach to Exposure Therapy (Tolerating Distress Without Safety Behaviors)",
-        "publisher": "Behaviour Research and Therapy (PubMed)",
-        "year": "2014",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/24769175/",
-        "takeaway": "Michelle Craske's landmark framework showing riding out temporary discomfort without appeasement safety behaviors rewires threat expectations."
+        "title": "Assertiveness in Nursing: A Systematic Review of Its Role and Impact in Healthcare Settings",
+        "publisher": "Nursing reports (Pavia, Italy) (PubMed)",
+        "year": "2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40137675/",
+        "takeaway": "PRISMA systematic review of 15 workplace studies found assertive communication improves collaboration, lowers interpersonal tension, and helps alleviate chronic occupational stress."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   }
 ]

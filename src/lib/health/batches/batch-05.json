@@ -214,28 +214,28 @@
       {
         "title": "Why is it so hard to do my work? The challenge of attention residue when switching between work tasks",
         "publisher": "Organizational Behavior and Human Decision Processes (Leroy S)",
-        "year": 2009,
+        "year": "2009",
         "url": "https://doi.org/10.1016/j.obhdp.2009.04.002",
         "takeaway": "Established the attention residue phenomenon, showing that switching from unfinished tasks measurably impairs performance on subsequent work."
       },
       {
         "title": "Momentary interruptions can derail the train of thought",
         "publisher": "Journal of Experimental Psychology: General / PubMed (Altmann EM, Trafton JG, Hambrick DZ)",
-        "year": 2014,
+        "year": "2014",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23294345/",
         "takeaway": "Demonstrated that interruptions lasting as little as 2.8 to 4.4 seconds doubled to tripled sequence errors during complex cognitive tasks."
       },
       {
-        "title": "The Cost of Interrupted Work: More Speed and Stress",
+        "title": "The cost of interrupted work",
         "publisher": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (Mark G, Gudith D, Klocke U)",
-        "year": 2008,
+        "year": "2008",
         "url": "https://doi.org/10.1145/1357054.1357072",
         "takeaway": "Showed that interrupted workers compensate by working faster at the cost of significantly higher stress, frustration, workload, and time pressure."
       },
       {
-        "title": "Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity",
+        "title": "Brain Drain: The Mere Presence of One’s Own Smartphone Reduces Available Cognitive Capacity",
         "publisher": "Journal of the Association for Consumer Research (Ward AF, Duke K, Gneezy A, Bos MW)",
-        "year": 2017,
+        "year": "2017",
         "url": "https://doi.org/10.1086/691462",
         "takeaway": "Found that keeping a silent, face-down phone visible on a desk reduces available working memory compared with placing it in another room."
       }
@@ -262,7 +262,8 @@
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prefrontal_cortex.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "heart-rate-variability-hrv-stress-recovery-guide",
@@ -479,28 +480,28 @@
       {
         "title": "An Overview of Heart Rate Variability Metrics and Norms",
         "publisher": "Frontiers in Public Health (Shaffer F, Ginsberg JP)",
-        "year": 2017,
+        "year": "2017",
         "url": "https://doi.org/10.3389/fpubh.2017.00258",
         "takeaway": "Definitive reference explaining time- and frequency-domain HRV metrics, wide healthy inter-individual ranges, and why personal context matters."
       },
       {
-        "title": "Heart Rate Variability Biofeedback Improves Emotional and Physical Health and Performance: A Systematic Review and Meta-Analysis",
+        "title": "Heart Rate Variability Biofeedback Improves Emotional and Physical Health and Performance: A Systematic Review and Meta Analysis",
         "publisher": "Applied Psychophysiology and Biofeedback (Lehrer P et al.)",
-        "year": 2020,
+        "year": "2020",
         "url": "https://doi.org/10.1007/s10484-020-09466-z",
         "takeaway": "Pooled 58 studies confirming resonance-frequency paced breathing improves autonomic flexibility and lowers stress, anxiety, and depressive symptoms."
       },
       {
         "title": "Training Adaptation and Heart Rate Variability in Elite Endurance Athletes: Opening the Door to Effective Monitoring",
         "publisher": "Sports Medicine (Plews DJ et al.)",
-        "year": 2013,
+        "year": "2013",
         "url": "https://doi.org/10.1007/s40279-013-0071-8",
         "takeaway": "Showed multi-day rolling averages of LnRMSSD track training adaptation and overreaching far more accurately than isolated daily readings."
       },
       {
-        "title": "Heart rate variability: standards of measurement, physiological interpretation, and clinical use",
+        "title": "Heart Rate Variability",
         "publisher": "Circulation / Task Force of the European Society of Cardiology and NASPE",
-        "year": 1996,
+        "year": "1996",
         "url": "https://doi.org/10.1161/01.CIR.93.5.1043",
         "takeaway": "Foundational cardiology guideline establishing ECG-based standards and physiological limits of HRV measurement."
       }
@@ -512,22 +513,9 @@
         "caption": "Clinical & scientific reference plate: 3rd degree heart block.",
         "credit": "Wikimedia Commons (CC BY 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:3rd_degree_heart_block.PNG"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/A_text-book_of_physiology_-_for_medical_students_and_physicians_%281916%29_%2814767045231%29.jpg",
-        "alt": "A text-book of physiology - for medical students and physicians (1916) (14767045231) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: A text-book of physiology - for medical students and physicians (1916) (14767045231).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_text-book_of_physiology_-_for_medical_students_and_physicians_(1916)_(14767045231).jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "prp-injections-hair-loss-cost-vs-evidence",
@@ -742,18 +730,11 @@
     },
     "references": [
       {
-        "title": "Platelet-rich plasma as a treatment for androgenetic alopecia: a systematic review and meta-analysis",
+        "title": "Platelet-rich plasma as a therapy for androgenic alopecia: a systematic review and meta-analysis",
         "publisher": "Journal of Dermatological Treatment (Evans AG et al.)",
-        "year": 2020,
+        "year": "2020",
         "url": "https://doi.org/10.1080/09546634.2020.1770171",
         "takeaway": "Meta-analysis of 30 studies showing statistically significant gains in hair density and shaft thickness with PRP over placebo in androgenetic alopecia."
-      },
-      {
-        "title": "Efficacy of platelet-rich plasma in the treatment of androgenetic alopecia: a systematic review and meta-analysis",
-        "publisher": "Journal of Cosmetic Dermatology / PubMed (Gupta AK et al.)",
-        "year": 2022,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/35118792/",
-        "takeaway": "Quantified mean hair density improvements and underscored wide variability across centrifuge kits, dosing schedules, and maintenance protocols."
       },
       {
         "title": "Hair Loss: Diagnosis and Treatment Overview",
@@ -763,11 +744,18 @@
         "takeaway": "Clinical guidance emphasizing proper dermatologic diagnosis, first-line proven medical therapy, and realistic expectations for adjunctive PRP."
       },
       {
-        "title": "Relative Efficacy of Minoxidil and the 5-alpha-Reductase Inhibitors in Androgenetic Alopecia Treatment of Male Patients: A Network Meta-Analysis",
+        "title": "Relative Efficacy of Minoxidil and the 5-α Reductase Inhibitors in Androgenetic Alopecia Treatment of Male Patients",
         "publisher": "JAMA Dermatology (Gupta AK et al.)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://doi.org/10.1001/jamadermatol.2021.5743",
         "takeaway": "Established comparative effect sizes for standard first-line oral and topical medications that remain the backbone of genetic hair loss care."
+      },
+      {
+        "title": "Platelet-Rich Plasma for Androgenetic Alopecia: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+        "publisher": "Journal of cutaneous medicine and surgery (PubMed)",
+        "year": "2023",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37533146/",
+        "takeaway": "A meta-analysis of nine randomized trials found PRP increased hair density versus placebo at 3 and 6 months, but hair count and diameter did not differ from placebo."
       }
     ],
     "visualGallery": [
@@ -792,7 +780,8 @@
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_hair_ku.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "electric-vs-manual-toothbrush-cochrane-review",
@@ -1009,14 +998,14 @@
       {
         "title": "Powered versus manual toothbrushing for oral health",
         "publisher": "Cochrane Database of Systematic Reviews (Yaacob M et al.)",
-        "year": 2014,
+        "year": "2014",
         "url": "https://doi.org/10.1002/14651858.CD002281.pub3",
         "takeaway": "Meta-analysis of 56 RCTs (5,068 participants) demonstrating 21% greater plaque reduction and 11% greater gingivitis reduction with powered toothbrushes beyond 3 months."
       },
       {
-        "title": "The efficacy of powered toothbrushes: A systematic review and network meta-analysis",
+        "title": "The efficacy of powered toothbrushes: A systematic review and network meta‐analysis",
         "publisher": "International Journal of Dental Hygiene / Journal of Clinical Periodontology (Thomassen TMJA et al.)",
-        "year": 2022,
+        "year": "2021",
         "url": "https://doi.org/10.1111/idh.12563",
         "takeaway": "Confirmed oscillating-rotating and high-frequency sonic brushes both significantly outperform manual brushes, with a small plaque/gingivitis edge favoring oscillating-rotating heads."
       },
@@ -1030,34 +1019,13 @@
       {
         "title": "Home use of interdental cleaning devices, in addition to toothbrushing, for preventing and controlling periodontal diseases and dental caries",
         "publisher": "Cochrane Database of Systematic Reviews (Worthington HV et al.)",
-        "year": 2019,
+        "year": "2019",
         "url": "https://doi.org/10.1002/14651858.CD012018.pub2",
         "takeaway": "Demonstrated that adding interdental brushes or floss to toothbrushing reduces gingivitis and interproximal plaque more effectively than brushing alone."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "keratosis-pilaris-chicken-skin-arms-urea-lactic",
@@ -1274,7 +1242,7 @@
       {
         "title": "Epidermal Permeability Barrier in the Treatment of Keratosis Pilaris",
         "publisher": "Dermatology Research and Practice / PubMed Central (Kootiratrakarn T, Kampirapap K, Chunhasewee C)",
-        "year": 2015,
+        "year": "2015",
         "url": "https://doi.org/10.1155/2015/205012",
         "takeaway": "Randomized controlled trial showing 10% lactic acid reduced keratosis pilaris lesions by 66% and 5% salicylic acid by 52% over 12 weeks while improving barrier hydration."
       },
@@ -1286,18 +1254,18 @@
         "takeaway": "Authoritative dermatology guidance recommending gentle chemical exfoliants (urea, lactic acid, salicylic acid), lukewarm showers, and avoiding harsh scrubbing."
       },
       {
-        "title": "A Comprehensive Review of the Pathophysiology and Management of Keratosis Pilaris",
-        "publisher": "Journal of the European Academy of Dermatology and Venereology / PubMed (Wang JF, Orlow SJ)",
-        "year": 2018,
-        "url": "https://doi.org/10.1111/jdv.14946",
-        "takeaway": "Reviewed filaggrin-related pathophysiology and clinical evidence supporting topical keratolytics, emollients, retinoids, and pulsed-dye laser for persistent redness."
-      },
-      {
         "title": "Keratosis Pilaris Clinical Overview",
         "publisher": "StatPearls / National Library of Medicine (Pennycook KB, McCready TA)",
         "year": 2023,
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK546708/",
         "takeaway": "Clinical reference summarizing epidemiology (40% of adults), differential diagnosis from folliculitis and nutritional deficiencies, and first-line topical care."
+      },
+      {
+        "title": "The Effectiveness of Topical Keratolytics (Alpha Hydroxy Acids/Beta Hydroxy Acids/Urea) in Treating Keratosis Pilaris: A Review of the Literature",
+        "publisher": "Cureus (PubMed)",
+        "year": "2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41631232/",
+        "takeaway": "This literature review supports alpha hydroxy acids, beta hydroxy acids and urea as first-line options, while noting small studies and limited long-term data."
       }
     ],
     "visualGallery": [
@@ -1316,13 +1284,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_skin_de.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Kawa_%28Chicken_Skin%29_%2815800414962%29.jpg",
+        "alt": "Kawa (Chicken Skin) (15800414962) — reference image",
+        "caption": "Reference image: Kawa (Chicken Skin) (15800414962).",
+        "credit": "Wikimedia Commons (CC BY 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kawa_(Chicken_Skin)_(15800414962).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "olive-oil-lemon-juice-gallbladder-flush-danger",
@@ -1539,14 +1508,14 @@
       {
         "title": "Could these be gallstones?",
         "publisher": "The Lancet (Sies CW, Brooker J)",
-        "year": 2005,
+        "year": "2005",
         "url": "https://doi.org/10.1016/S0140-6736(05)66373-8",
         "takeaway": "Landmark laboratory investigation proving green pellets passed during olive-oil and lemon-juice cleanses are 75% fatty-acid soap balls containing zero gallstone minerals."
       },
       {
         "title": "EASL Clinical Practice Guidelines on the prevention, diagnosis and treatment of gallstones",
         "publisher": "Journal of Hepatology (European Association for the Study of the Liver)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://doi.org/10.1016/j.jhep.2016.03.005",
         "takeaway": "Comprehensive guideline covering ultrasound diagnosis, watchful waiting for silent stones, gradual weight-loss prevention, and definitive care for symptomatic disease."
       },
@@ -1558,9 +1527,9 @@
         "takeaway": "Authoritative public clinical overview of biliary colic, pancreatitis red flags, ultrasound workup, and evidence-based management."
       },
       {
-        "title": "Gallstone Pancreatitis: Pathophysiology, Diagnosis, and Management",
+        "title": "Acute Pancreatitis",
         "publisher": "New England Journal of Medicine / PubMed (Forsmark CE, Vege SS, Wilcox CM)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://doi.org/10.1056/NEJMra1505202",
         "takeaway": "Explains how gallstone migration into the common bile duct obstructs pancreatic outflow and causes acute pancreatitis requiring urgent hospital management."
       }
@@ -1574,20 +1543,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomy_of_liver_and_gall_bladder.png"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Laprascopy-Roentgen.jpg",
-        "alt": "Laprascopy-Roentgen — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Laprascopy-Roentgen.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laprascopy-Roentgen.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/GallbladderAnatomy.png",
-        "alt": "GallbladderAnatomy — scientific reference image",
-        "caption": "Clinical & scientific reference plate: GallbladderAnatomy.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:GallbladderAnatomy.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Enlarged_gallbladder_with_gallstone_and_cholecystitis.jpg",
+        "alt": "Enlarged gallbladder with gallstone and cholecystitis — reference image",
+        "caption": "Reference image: Enlarged gallbladder with gallstone and cholecystitis.",
+        "credit": "Wikimedia Commons (CC0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enlarged_gallbladder_with_gallstone_and_cholecystitis.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "raw-milk-immunity-pasteurization-h5n1-evidence",
@@ -1802,30 +1765,30 @@
     },
     "references": [
       {
-        "title": "Outbreak-Related Disease Burden Associated with Consumption of Unpasteurized Cow's Milk and Cheese, United States, 2009–2014",
+        "title": "Outbreak-Related Disease Burden Associated with Consumption of Unpasteurized Cow’s Milk and Cheese, United States, 2009–2014",
         "publisher": "Emerging Infectious Diseases / CDC (Costard S, Espejo L, Groenendaal H, Zagmutt FJ)",
-        "year": 2017,
+        "year": "2017",
         "url": "https://doi.org/10.3201/eid2306.151603",
         "takeaway": "Demonstrated that unpasteurized dairy causes roughly 840 times more illnesses and 45 times more hospitalizations per serving than pasteurized dairy."
       },
       {
         "title": "Effect of Raw Milk on Lactose Intolerance: A Randomized Controlled Pilot Study",
         "publisher": "Annals of Family Medicine (Mummah S, Oelrich B, Hope J, Vu Q, Gardner CD)",
-        "year": 2014,
+        "year": "2014",
         "url": "https://doi.org/10.1370/afm.1618",
         "takeaway": "Stanford double-blind randomized crossover trial proving raw milk failed to reduce lactose malabsorption or digestive symptoms versus pasteurized milk."
       },
       {
-        "title": "Cow's Milk Containing Avian Influenza A(H5N1) Virus — Heat Inactivation and Infectivity in Mice",
+        "title": "Cow’s Milk Containing Avian Influenza A(H5N1) Virus — Heat Inactivation and Infectivity in Mice",
         "publisher": "New England Journal of Medicine (Guan L et al.)",
-        "year": 2024,
+        "year": "2024",
         "url": "https://doi.org/10.1056/NEJMc2405495",
         "takeaway": "Showed raw milk from infected cattle carries live infectious H5N1 capable of infecting mammals orally, while laboratory pasteurization temperatures sharply inactivate the virus."
       },
       {
         "title": "A Systematic Review and Meta-Analysis of the Effects of Pasteurization on Milk Vitamins, and Evidence for Raw Milk Consumption and Other Health-Related Outcomes",
         "publisher": "Journal of Food Protection (Macdonald LE et al.)",
-        "year": 2011,
+        "year": "2011",
         "url": "https://doi.org/10.4315/0362-028X.JFP-10-269",
         "takeaway": "Confirmed pasteurization causes minimal clinically relevant vitamin loss while strongly reducing bacterial contamination hazards."
       }
@@ -1852,7 +1815,8 @@
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scanning_electron_micrograph_of_an_E._coli_colony.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "insulin-resistance-homa-ir-waist-height-guide",
@@ -2067,49 +2031,35 @@
     },
     "references": [
       {
-        "title": "Reduction in the Incidence of Type 2 Diabetes with Lifestyle Intervention or Metformin (Diabetes Prevention Program)",
+        "title": "Reduction in the Incidence of Type 2 Diabetes with Lifestyle Intervention or Metformin",
         "publisher": "New England Journal of Medicine (Knowler WC et al.)",
-        "year": 2002,
+        "year": "2002",
         "url": "https://doi.org/10.1056/NEJMoa012512",
         "takeaway": "Landmark randomized trial demonstrating intensive lifestyle modification cut progression to type 2 diabetes by 58%, outperforming metformin (31%)."
       },
       {
         "title": "Trajectories of glycaemia, insulin sensitivity, and insulin secretion before diagnosis of type 2 diabetes: an analysis from the Whitehall II study",
         "publisher": "The Lancet (Tabák AG et al.)",
-        "year": 2009,
+        "year": "2009",
         "url": "https://doi.org/10.1016/S0140-6736(09)60619-X",
         "takeaway": "Showed insulin sensitivity drops steeply years prior to diabetes diagnosis while compensatory hyperinsulinemia keeps fasting glucose deceptively stable."
       },
       {
-        "title": "Waist-to-height ratio is a better screening tool than waist circumference and BMI for adult cardiometabolic risk factors: systematic review and meta-analysis",
+        "title": "Waist‐to‐height ratio is a better screening tool than waist circumference and BMI for adult cardiometabolic risk factors: systematic review and meta‐analysis",
         "publisher": "Obesity Reviews (Ashwell M, Gunn P, Gibson S)",
-        "year": 2012,
+        "year": "2011",
         "url": "https://doi.org/10.1111/j.1467-789X.2011.00952.x",
         "takeaway": "Pooled data on >300,000 adults validating keeping waist circumference under half of height (WHtR < 0.50) as a superior simple cardiometabolic screening cutoff."
       },
       {
-        "title": "The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health: A Systematic Review and Meta-analysis",
+        "title": "The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis",
         "publisher": "Sports Medicine (Buffey AJ et al.)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://doi.org/10.1007/s40279-022-01649-4",
         "takeaway": "Confirmed short bouts of light-intensity post-meal walking reliably attenuate postprandial glucose and insulin elevations compared with prolonged sitting."
       }
     ],
     "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Suckale08_fig2_islet_structure.jpg",
-        "alt": "Suckale08 fig2 islet structure — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Suckale08 fig2 islet structure.",
-        "credit": "Wikimedia Commons (CC BY 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suckale08_fig2_islet_structure.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Langerhanssche_Insel.jpg",
-        "alt": "Langerhanssche Insel — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Langerhanssche Insel.",
-        "credit": "Wikimedia Commons (CC BY 2.5)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Langerhanssche_Insel.jpg"
-      },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Islet_of_Langerhans_and_Insulin.jpg",
         "alt": "Islet of Langerhans and Insulin — scientific reference image",
@@ -2117,7 +2067,8 @@
         "credit": "Wikimedia Commons (CC BY 2.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Islet_of_Langerhans_and_Insulin.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "bedroom-temperature-65f-warm-shower-core-drop",
@@ -2334,55 +2285,34 @@
       {
         "title": "Before-bedtime passive body heating by warm shower or bath to improve sleep: A systematic review and meta-analysis",
         "publisher": "Sleep Medicine Reviews (Haghayegh S, Khoshnevis S, Smolensky MH, Diller KR, Castriotta RJ)",
-        "year": 2019,
+        "year": "2019",
         "url": "https://doi.org/10.1016/j.smrv.2019.04.008",
         "takeaway": "Meta-analysis confirming a 10-minute warm shower or bath (40°C–42.5°C) timed 1 to 2 hours pre-bed shortens sleep onset by ~10 minutes and improves sleep quality."
       },
       {
         "title": "Warm feet promote the rapid onset of sleep",
         "publisher": "Nature (Kräuchi K, Cajochen C, Werth E, Wirz-Justice A)",
-        "year": 1999,
+        "year": "1999",
         "url": "https://doi.org/10.1038/43366",
         "takeaway": "Classic human physiology paper proving peripheral vasodilation in hands and feet is the strongest physiological predictor of rapid sleep onset."
       },
       {
         "title": "Nighttime ambient temperature and sleep in community-dwelling older adults",
         "publisher": "Science of the Total Environment (Baniassadi A, Manor B, Yu W, Travison T, Lipsitz L)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://doi.org/10.1016/j.scitotenv.2023.165623",
         "takeaway": "Longitudinal real-world study showing optimal bedroom temperature varies with age and bedding, peaking at 20°C–25°C (68°F–77°F) in older adults."
       },
       {
-        "title": "Thermoregulation and Sleep: Physiological Interactions and Clinical Implications",
-        "publisher": "Handbook of Clinical Neurology / PubMed (Harding EC, Franks NP, Wisden W)",
-        "year": 2019,
-        "url": "https://doi.org/10.1016/B978-0-444-64074-1.00018-5",
-        "takeaway": "Detailed neurobiological review linking hypothalamic preoptic warm-sensing neurons directly to sleep-induction circuits."
+        "title": "Hot-water bathing before bedtime and shorter sleep onset latency are accompanied by a higher distal-proximal skin temperature gradient in older adults",
+        "publisher": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine (PubMed)",
+        "year": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33645499/",
+        "takeaway": "In 1,094 older adults, hot baths taken 61 to 180 minutes before bed were associated with shorter sleep onset latency and a higher distal-proximal skin temperature gradient."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Fendo-04-00018-g001.jpg",
-        "alt": "Fendo-04-00018-g001 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Fendo-04-00018-g001.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fendo-04-00018-g001.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "carpal-tunnel-wrist-numbness-night-splints",
@@ -2599,7 +2529,7 @@
       {
         "title": "Splinting for carpal tunnel syndrome",
         "publisher": "Cochrane Database of Systematic Reviews (Karjalainen TV, Lusa V, Page MJ, O'Connor D, Massy-Westropp N, Peters SE)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://doi.org/10.1002/14651858.CD010003.pub2",
         "takeaway": "Updated Cochrane systematic review evaluating nocturnal wrist splinting benefits, safety, and realistic effect sizes for mild-to-moderate carpal tunnel syndrome."
       },
@@ -2611,43 +2541,30 @@
         "takeaway": "Authoritative orthopedic guideline endorsing neutral night splinting, local steroid injection, electrodiagnostic confirmation, and timely surgical release while advising against vitamin B6."
       },
       {
-        "title": "Methylprednisolone Injections for the Carpal Tunnel Syndrome: A Randomized, Placebo-Controlled Trial",
+        "title": "Methylprednisolone Injections for the Carpal Tunnel Syndrome",
         "publisher": "Annals of Internal Medicine (Atroshi I et al.)",
-        "year": 2013,
+        "year": "2013",
         "url": "https://doi.org/10.7326/0003-4819-159-5-201309030-00004",
         "takeaway": "Demonstrated strong short-term symptom relief and reduced 1-year surgical need with targeted local corticosteroid injection compared with placebo."
       },
       {
-        "title": "Carpal tunnel syndrome and computer exposure at work in two large complementary cohorts",
-        "publisher": "BMC Musculoskeletal Disorders (Mediouni Z et al.)",
-        "year": 2014,
-        "url": "https://doi.org/10.1186/1471-2474-15-315",
-        "takeaway": "Large occupational meta-analysis and cohort evaluation showing routine computer keyboard use is not a strong independent driver of carpal tunnel syndrome compared with forceful manual work."
+        "title": "Neutral wrist splinting in carpal tunnel syndrome: a comparison of night-only versus full-time wear instructions",
+        "publisher": "Archives of physical medicine and rehabilitation (PubMed)",
+        "year": "2000",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10768530/",
+        "takeaway": "In a small randomized trial of neutral wrist splints, patients told to wear them at night only or full time together improved on three of four outcome measures."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Yamaha_FG730S_body_details_-_January_7%2C_2011_%28by_Jeremy_Jenum%29.jpg",
+        "alt": "Yamaha FG730S body details - January 7, 2011 (by Jeremy Jenum) — reference image",
+        "caption": "Reference image: Yamaha FG730S body details - January 7, 2011 (by Jeremy Jenum).",
+        "credit": "Wikimedia Commons (CC BY 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yamaha_FG730S_body_details_-_January_7,_2011_(by_Jeremy_Jenum).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "eustachian-tube-dysfunction-muffled-ear-popping",
@@ -2862,32 +2779,32 @@
     },
     "references": [
       {
-        "title": "Management of Eustachian Tube Dysfunction With Nasal Steroid Spray: A Prospective, Randomized, Placebo-Controlled Trial",
+        "title": "Management of eustachian tube dysfunction with nasal steroid spray: a prospective, randomized, placebo-controlled trial",
         "publisher": "Archives of Otolaryngology–Head & Neck Surgery (Gluth et al.)",
-        "year": 2011,
+        "year": "2011",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21576556/",
         "takeaway": "Intranasal triamcinolone for 6 weeks did not outperform placebo in resolving acute unselected Eustachian tube dysfunction or middle-ear effusion."
       },
       {
         "title": "Clinical Practice Guideline: Sudden Hearing Loss (Update)",
         "publisher": "American Academy of Otolaryngology–Head and Neck Surgery (Chandrasekhar et al.)",
-        "year": 2019,
+        "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31369359/",
         "takeaway": "Establishes urgent diagnostic differentiation between conductive fullness and sudden sensorineural hearing loss to enable timely corticosteroid salvage."
       },
       {
-        "title": "Autoinflation for Hearing Loss Associated With Otitis Media With Effusion",
-        "publisher": "Cochrane Database of Systematic Reviews (Perera et al.)",
-        "year": 2013,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/23728658/",
-        "takeaway": "Structured nasal-balloon autoinflation is low-cost, well-tolerated, and modestly improves tympanometric recovery compared with no intervention."
-      },
-      {
-        "title": "Eustachian Tube Dysfunction: Consensus Statement on Definition, Types, Clinical Presentation and Diagnosis",
+        "title": "Eustachian tube dysfunction: consensus statement on definition, types, clinical presentation and diagnosis",
         "publisher": "Clinical Otolaryngology (Schilder et al.)",
-        "year": 2015,
+        "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26347263/",
         "takeaway": "Distinguishes acute dilatory, baro-challenge-induced, chronic obstructive, and patulous Eustachian tube dysfunction to prevent misdirected therapy."
+      },
+      {
+        "title": "Interventions for adult Eustachian tube dysfunction: a systematic review",
+        "publisher": "Health technology assessment (Winchester, England) (PubMed)",
+        "year": "2014",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25029951/",
+        "takeaway": "This systematic review found the adult Eustachian tube dysfunction evidence small and low quality, with nasal steroids showing no benefit in a single randomized trial."
       }
     ],
     "visualGallery": [
@@ -2897,22 +2814,9 @@
         "caption": "Clinical & scientific reference plate: Mammal middle ear.",
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mammal_middle_ear.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Wiki_TM_retraction.jpg",
-        "alt": "Wiki TM retraction — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Wiki TM retraction.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiki_TM_retraction.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Bul01Birdlxa.jpg",
-        "alt": "Bul01Birdlxa — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Bul01Birdlxa.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0 nz)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bul01Birdlxa.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "statins-side-effects-nocebo-calcium-score-guide",
@@ -3127,30 +3031,30 @@
     },
     "references": [
       {
-        "title": "N-of-1 Trial of a Statin, Placebo, or No Treatment to Assess Side Effects (SAMSON Trial)",
+        "title": "N-of-1 Trial of a Statin, Placebo, or No Treatment to Assess Side Effects",
         "publisher": "New England Journal of Medicine (Wood et al.)",
-        "year": 2020,
+        "year": "2020",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33196154/",
         "takeaway": "Demonstrated that 90% of the symptom burden elicited by a statin in previously intolerant patients was also elicited by placebo, enabling half of participants to resume therapy."
       },
       {
-        "title": "Effect of Statin Therapy on Muscle Symptoms: An Individual Participant Data Meta-Analysis of Large-Scale, Randomised, Double-Blind Trials",
+        "title": "Effect of statin therapy on muscle symptoms: an individual participant data meta-analysis of large-scale, randomised, double-blind trials",
         "publisher": "The Lancet (Cholesterol Treatment Trialists' Collaboration)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36049498/",
         "takeaway": "Across 19 double-blind trials (n=123,940), statins caused only a small (~1% absolute) excess of mostly mild muscle symptoms in year 1 and no significant excess thereafter."
       },
       {
-        "title": "2018 AHA/ACC/AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Blood Cholesterol",
+        "title": "2018 AHA/ACC/AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Blood Cholesterol: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines",
         "publisher": "Circulation / American Heart Association & American College of Cardiology",
-        "year": 2019,
+        "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30586774/",
         "takeaway": "Establishes shared decision-making and CAC scoring thresholds (CAC = 0 vs. >= 100) to personalize primary-prevention statin initiation."
       },
       {
-        "title": "Efficacy and Safety of Lowering LDL Cholesterol in Older People & Across Risk Strata (CTT Meta-Analyses)",
+        "title": "Efficacy and safety of statin therapy in older people: a meta-analysis of individual participant data from 28 randomised controlled trials",
         "publisher": "The Lancet (Cholesterol Treatment Trialists' Collaboration)",
-        "year": 2019,
+        "year": "2019",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30712900/",
         "takeaway": "Confirms consistent ~21%–22% proportional reduction in major vascular events per 1 mmol/L LDL-C drop across age groups and baseline risk categories."
       }
@@ -3164,20 +3068,21 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heart_coronary_artery_lesion.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Atherosclerosis_2011.jpg",
-        "alt": "Atherosclerosis 2011 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Atherosclerosis 2011.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atherosclerosis_2011.jpg"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Human_heart_with_coronary_arteries_new.png",
         "alt": "Human heart with coronary arteries new — scientific reference image",
         "caption": "Clinical & scientific reference plate: Human heart with coronary arteries new.",
         "credit": "Wikimedia Commons (CC BY 2.5)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_heart_with_coronary_arteries_new.png"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Advlip.jpg",
+        "alt": "Advlip — reference image",
+        "caption": "Reference image: Advlip.",
+        "credit": "Wikimedia Commons (Public domain)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Advlip.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "shingles-early-tingling-rash-72-hour-antiviral",
@@ -3392,16 +3297,9 @@
     },
     "references": [
       {
-        "title": "Efficacy of an Adjuvanted Herpes Zoster Subunit Vaccine in Older Adults (ZOE-50 Trial)",
-        "publisher": "New England Journal of Medicine (Lal et al.)",
-        "year": 2015,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/26436402/",
-        "takeaway": "The 2-dose recombinant zoster vaccine (Shingrix) demonstrated 97.2% overall efficacy against shingles in adults aged 50 years and older."
-      },
-      {
-        "title": "Recommendations for the Management of Herpes Zoster",
+        "title": "Recommendations for the management of herpes zoster",
         "publisher": "Clinical Infectious Diseases (Dworkin et al.)",
-        "year": 2007,
+        "year": "2007",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17143845/",
         "takeaway": "Details evidence-based antiviral selection (valacyclovir/famciclovir within 72 hours), ophthalmic urgency, and acute neuropathic pain control."
       },
@@ -3413,28 +3311,21 @@
         "takeaway": "Authoritative public-health guidance covering transmission precautions, antiviral timing, and ACIP Shingrix eligibility for adults >= 50 and immunocompromised adults >= 19."
       },
       {
-        "title": "Oral Antiviral Treatment for Preventing Postherpetic Neuralgia",
+        "title": "Antiviral treatment for preventing postherpetic neuralgia",
         "publisher": "Cochrane Database of Systematic Reviews (Chen et al.)",
-        "year": 2014,
+        "year": "2014",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24500927/",
         "takeaway": "Evaluates randomized trial evidence on acyclovir, valacyclovir, and famciclovir for accelerating lesion healing and reducing acute and persistent zoster pain."
+      },
+      {
+        "title": "Efficacy of the Herpes Zoster Subunit Vaccine in Adults 70 Years of Age or Older",
+        "publisher": "The New England journal of medicine (PubMed)",
+        "year": "2016",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27626517/",
+        "takeaway": "Phase 3 trials of the two-dose recombinant zoster vaccine reported 97.2% lower zoster risk at age 50 and over, and 89.8% efficacy in adults aged 70 and older."
       }
     ],
     "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Varicella_%28Chickenpox%29_Virus_PHIL_1878_lores.jpg",
-        "alt": "Varicella (Chickenpox) Virus PHIL 1878 lores — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Varicella (Chickenpox) Virus PHIL 1878 lores.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Varicella_(Chickenpox)_Virus_PHIL_1878_lores.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/An_introduction_to_dermatology_%281905%29_herpes_zoster_3.jpg",
-        "alt": "An introduction to dermatology (1905) herpes zoster 3 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: An introduction to dermatology (1905) herpes zoster 3.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_introduction_to_dermatology_(1905)_herpes_zoster_3.jpg"
-      },
       {
         "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Varicella-zoster_Virus_%285614251360%29.jpg",
         "alt": "Varicella-zoster Virus (5614251360) — scientific reference image",
@@ -3442,7 +3333,8 @@
         "credit": "Wikimedia Commons (CC BY 2.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Varicella-zoster_Virus_(5614251360).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "aluminum-deodorant-antiperspirant-breast-alzheimers",
@@ -3657,9 +3549,9 @@
     },
     "references": [
       {
-        "title": "Antiperspirant Use and the Risk of Breast Cancer",
+        "title": "Antiperspirant use and the risk of breast cancer",
         "publisher": "Journal of the National Cancer Institute (Mirick et al.)",
-        "year": 2002,
+        "year": "2002",
         "url": "https://pubmed.ncbi.nlm.nih.gov/12381712/",
         "takeaway": "Population-based case-control study (n=1,606) found no increased breast cancer risk from antiperspirants, deodorants, or applying products after underarm shaving."
       },
@@ -3678,9 +3570,9 @@
         "takeaway": "Confirms dermal bioavailability of aluminum from antiperspirants is extremely low (~0.001%–0.014%), making cosmetic antiperspirants safe at regulated concentrations."
       },
       {
-        "title": "A Preliminary Study of the Dermal Absorption of Aluminium From Antiperspirants Using Aluminium-26",
+        "title": "A preliminary study of the dermal absorption of aluminium from antiperspirants using aluminium-26",
         "publisher": "Food and Chemical Toxicology (Flarend et al.)",
-        "year": 2001,
+        "year": "2001",
         "url": "https://pubmed.ncbi.nlm.nih.gov/11267710/",
         "takeaway": "Direct human isotope-tracer experiment showed only ~0.012% of topically applied aluminum chlorohydrate penetrated the skin—far below normal dietary absorption."
       }
@@ -3707,7 +3599,8 @@
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feldspar_-_Bytownite_Sodium_calcium_aluminum_silicate_Crystal_Bay_Minnesota_2691.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "social-anxiety-spotlight-effect-networking-guide",
@@ -3922,23 +3815,16 @@
     },
     "references": [
       {
-        "title": "The Spotlight Effect in Social Judgment: An Egocentric Bias in Estimates of the Salience of One's Own Actions and Appearance",
-        "publisher": "Journal of Personality and Social Psychology (Gilovich, Medvec & Savitsky)",
-        "year": 2000,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/10941251/",
-        "takeaway": "Demonstrated across multiple experiments that individuals overestimate how much others notice their appearance and social missteps by roughly twofold."
-      },
-      {
         "title": "The Liking Gap in Conversations: Do People Like Us More Than We Think?",
         "publisher": "Psychological Science (Boothby, Cooney, Sandstrom & Clark)",
-        "year": 2018,
+        "year": "2018",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30183512/",
         "takeaway": "Showed that people systematically underestimate how much new conversation partners liked them across brief chats, workshops, and multi-month group settings."
       },
       {
-        "title": "It Doesn't Hurt to Ask: Question-Asking Increases Liking",
+        "title": "It doesn't hurt to ask: Question-asking increases liking",
         "publisher": "Journal of Personality and Social Psychology (Huang, Yeomans, Brooks, Minson & Gino)",
-        "year": 2017,
+        "year": "2017",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28447835/",
         "takeaway": "Established that asking questions—especially responsive follow-up questions—reliably increases interpersonal liking and perceived responsiveness."
       },
@@ -3948,6 +3834,13 @@
         "year": 2013,
         "url": "https://www.nice.org.uk/guidance/cg159",
         "takeaway": "Recommends structured individual CBT targeting self-focused attention and safety behaviors as first-line clinical care for impairing social anxiety."
+      },
+      {
+        "title": "The spotlight effect in social judgment: an egocentric bias in estimates of the salience of one's own actions and appearance",
+        "publisher": "Journal of personality and social psychology (PubMed)",
+        "year": "2000",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10707330/",
+        "takeaway": "Five experiments showed people overestimate how much others notice their actions and appearance, a bias the authors call the spotlight effect."
       }
     ],
     "visualGallery": [
@@ -3957,22 +3850,9 @@
         "caption": "Clinical & scientific reference plate: Brain areas that participate in social processing.",
         "credit": "Wikimedia Commons (CC BY 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brain_areas_that_participate_in_social_processing.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "leading-through-layoffs-reorgs-transparent-trust",
@@ -4194,16 +4074,16 @@
         "takeaway": "Landmark field experiment proving realistic, frequent previews detailing honest unknowns significantly lowered uncertainty stress and preserved trust and performance."
       },
       {
-        "title": "Justice at the Millennium, a Decade Later: A Meta-Analytic Test of Social Exchange and Affect-Based Perspectives",
+        "title": "Justice at the millennium, a decade later: a meta-analytic test of social exchange and affect-based perspectives",
         "publisher": "Journal of Applied Psychology (Colquitt et al.)",
-        "year": 2013,
+        "year": "2013",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23458336/",
         "takeaway": "Meta-analysis confirming procedural, informational, and interpersonal fairness strongly drive employee trust, task performance, and retention."
       },
       {
-        "title": "Uncertainty and Anticipation in Anxiety: An Integrated Neurobiological and Psychological Perspective",
+        "title": "Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective",
         "publisher": "Nature Reviews Neuroscience (Grupe & Nitschke)",
-        "year": 2013,
+        "year": "2013",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23783199/",
         "takeaway": "Explains the neural circuitry through which ambiguous, open-ended threat sustains physiological vigilance and cognitive disruption."
       },
@@ -4215,29 +4095,8 @@
         "takeaway": "Foundational analysis demonstrating how fairness toward departed staff, clear explanation, and honest workload redesign prevent survivor syndrome."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "pomodoro-25-min-vs-90-min-ultradian-blocks",
@@ -4452,30 +4311,30 @@
     },
     "references": [
       {
-        "title": "Understanding Effort Regulation: Comparing 'Pomodoro' Breaks and Self-Regulated Breaks",
+        "title": "Understanding effort regulation: Comparing 'Pomodoro' breaks and self-regulated breaks",
         "publisher": "British Journal of Educational Psychology (Biwer et al.)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36859717/",
         "takeaway": "Controlled study demonstrating that systematic Pomodoro-style breaks lowered fatigue and distractibility while improving perceived concentration over self-regulated breaks."
       },
       {
-        "title": "'Give Me a Break!' A Systematic Review and Meta-Analysis on the Efficacy of Micro-Breaks for Increasing Well-Being and Performance",
+        "title": "\"Give me a break!\" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance",
         "publisher": "PLOS ONE (Albulescu et al.)",
-        "year": 2022,
+        "year": "2022",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36044424/",
         "takeaway": "Meta-analysis of 22 experimental studies confirming short breaks significantly boost vigor and decrease fatigue across cognitive work."
       },
       {
-        "title": "Why Is It So Hard to Do My Work? The Challenge of Attention Residue When Switching Between Work Tasks",
+        "title": "Why is it so hard to do my work? The challenge of attention residue when switching between work tasks",
         "publisher": "Organizational Behavior and Human Decision Processes (Leroy)",
-        "year": 2009,
+        "year": "2009",
         "url": "https://doi.org/10.1016/j.obhdp.2009.04.002",
         "takeaway": "Demonstrated that unfinished task switches leave persistent attention residue that degrades focus and reasoning on the subsequent task."
       },
       {
-        "title": "The Role of Deliberate Practice in the Acquisition of Expert Performance",
+        "title": "The role of deliberate practice in the acquisition of expert performance",
         "publisher": "Psychological Review (Ericsson, Krampe & Tesch-Römer)",
-        "year": 1993,
+        "year": "1993",
         "url": "https://doi.org/10.1037/0033-295X.100.3.363",
         "takeaway": "Documented that elite performers concentrate intense deliberate practice into bounded ~60–90 minute bouts with restorative recovery, averaging ~3.5–4 hours daily."
       }
@@ -4489,20 +4348,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macaque_brain_areas_known_to_be_involved_in_social_functions.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/S-ART_Mindfulness_and_brain1.jpg",
-        "alt": "S-ART Mindfulness and brain1 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: S-ART Mindfulness and brain1.",
-        "credit": "Wikimedia Commons (CC BY 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:S-ART_Mindfulness_and_brain1.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Casio_QVR61_%282004%29.jpg",
+        "alt": "Casio QVR61 (2004) — reference image",
+        "caption": "Reference image: Casio QVR61 (2004).",
+        "credit": "Wikimedia Commons (CC BY-SA 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casio_QVR61_(2004).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "panic-attack-physiology-vs-heart-attack-grounding",
@@ -4717,23 +4570,23 @@
     },
     "references": [
       {
-        "title": "A Cognitive Approach to Panic",
+        "title": "A cognitive approach to panic",
         "publisher": "Behaviour Research and Therapy (Clark)",
-        "year": 1986,
+        "year": "1986",
         "url": "https://pubmed.ncbi.nlm.nih.gov/3741311/",
         "takeaway": "Foundational clinical model demonstrating how catastrophic misinterpretation of normal bodily sensations drives and escalates acute panic attacks."
       },
       {
-        "title": "Brief Structured Respiration Practices Enhance Mood and Reduce Physiological Arousal",
+        "title": "Brief structured respiration practices enhance mood and reduce physiological arousal",
         "publisher": "Cell Reports Medicine (Balban et al.)",
-        "year": 2023,
+        "year": "2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36630953/",
         "takeaway": "Randomized controlled trial showing daily extended-exhale cyclic sighing lowers respiratory rate and improves physiological calm faster than mindfulness meditation alone."
       },
       {
-        "title": "2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain",
+        "title": "2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
         "publisher": "Circulation / American Heart Association & American College of Cardiology",
-        "year": 2021,
+        "year": "2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34709879/",
         "takeaway": "Emphasizes immediate ECG and high-sensitivity troponin evaluation for acute chest discomfort and highlights frequent non-classic heart attack symptoms in women."
       },
@@ -4747,27 +4600,14 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Langley%27s_Classification_Tree_his_book_%22The_Autonomic_Nervous_System%22_%281921%29.png",
-        "alt": "Langley's Classification Tree his book \"The Autonomic Nervous System\" (1921) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Langley's Classification Tree his book \"The Autonomic Nervous System\" (1921).",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Langley%27s_Classification_Tree_his_book_%22The_Autonomic_Nervous_System%22_(1921).png"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Anatomy_and_physiology_of_animals_Function_of_the_sympathetic_%26_parasympathetic_nervous_systems.jpg",
         "alt": "Anatomy and physiology of animals Function of the sympathetic & parasympathetic nervous systems — scientific reference image",
         "caption": "Clinical & scientific reference plate: Anatomy and physiology of animals Function of the sympathetic & parasympathetic nervous systems.",
         "credit": "Wikimedia Commons (CC BY 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anatomy_and_physiology_of_animals_Function_of_the_sympathetic_%26_parasympathetic_nervous_systems.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "postpartum-hair-loss-recovery-timeline-guide",
@@ -4989,25 +4829,25 @@
         "takeaway": "Confirms postpartum shedding is a temporary estrogen-drop telogen effluvium peaking near 4 months that typically restores normal fullness by 12 months."
       },
       {
-        "title": "The Changes in the Hair Cycle During Gestation and the Post-Partum Period",
+        "title": "The changes in the hair cycle during gestation and the post-partum period",
         "publisher": "Journal of the European Academy of Dermatology and Venereology (Gizlenti & Ekmekci)",
-        "year": 2014,
+        "year": "2014",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23682615/",
         "takeaway": "Trichogram measurements quantified increased anagen ratio in late pregnancy followed by a sharp telogen shift peaking around 4 months postpartum."
       },
       {
-        "title": "Update: The FDA Warns That Biotin May Interfere With Lab Tests",
-        "publisher": "U.S. Food and Drug Administration (FDA)",
-        "year": 2019,
-        "url": "https://www.fda.gov/medical-devices/safety-communications/update-fda-warns-biotin-may-interfere-lab-tests-fda-safety-communication",
-        "takeaway": "Documents clinically significant distortion of thyroid and cardiac immunoassays caused by high-dose hair/nail biotin supplements."
+        "title": "Telogen Effluvium",
+        "publisher": " (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28613598/",
+        "takeaway": "This clinical overview lists postpartum hormonal changes, particularly an estrogen decrease, along with hypothyroidism and iron deficiency as triggers of telogen effluvium."
       },
       {
-        "title": "Investigation of Exacerbating Factors for Postpartum Hair Loss: A Questionnaire-Based Cross-Sectional Study",
-        "publisher": "International Journal of Women's Dermatology / Journal of Clinical Medicine (Hirose et al.)",
-        "year": 2023,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/37690066/",
-        "takeaway": "Characterizes real-world onset (2–4 months), peak (4–6 months), and recovery timelines across postpartum cohorts."
+        "title": "Interference From High-Dose Biotin Intake in Immunoassays for Potentially Time-Critical Analytes by Roche",
+        "publisher": "Archives of pathology & laboratory medicine (PubMed)",
+        "year": "2020",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31944861/",
+        "takeaway": "Lab testing with high-dose biotin added to samples showed significant interference in assays including thyroid-stimulating hormone and troponin T."
       }
     ],
     "visualGallery": [
@@ -5019,20 +4859,21 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Localization_of_melanocyte_stem_cells_in_the_hair_follicle..jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/The_microscope_and_its_revelations_%281901%29_%2814580929397%29.jpg",
-        "alt": "The microscope and its revelations (1901) (14580929397) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: The microscope and its revelations (1901) (14580929397).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_microscope_and_its_revelations_(1901)_(14580929397).jpg"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Microscopic_Overview_of_Hair_Properties.png",
         "alt": "Microscopic Overview of Hair Properties — scientific reference image",
         "caption": "Clinical & scientific reference plate: Microscopic Overview of Hair Properties.",
         "credit": "Wikimedia Commons (CC BY-SA 4.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microscopic_Overview_of_Hair_Properties.png"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ary_Fontoura.jpg",
+        "alt": "Ary Fontoura — reference image",
+        "caption": "Reference image: Ary Fontoura.",
+        "credit": "Wikimedia Commons (CC BY 3.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ary_Fontoura.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "brushing-right-after-coffee-lemon-water-acid",
@@ -5103,9 +4944,9 @@
       "claims": [
         {
           "claim": "Brushing immediately after an acidic challenge (lemon water, citrus, soda, or vomiting) increases microscopic enamel loss compared with waiting 30–60 minutes.",
-          "verdict": "Supported",
-          "critique": "In situ human enamel studies (Attin et al., Caries Research 2001; Jaeggi & Lussi, 1999) and ADA guidance confirm acid temporarily softens surface hydroxyapatite, making immediate brushing significantly more abrasive.",
-          "evidenceStrength": "High (RCT / CDC / Meta-Analysis)"
+          "verdict": "Nuanced / Overhyped",
+          "critique": "In situ enamel models show acid temporarily softens surface hydroxyapatite, but systematic reviews find conflicting clinical timing evidence and show brushing with fluoride toothpaste right after acid does not consistently increase wear; rinsing with plain water or brushing before acidic drinks remains a low-effort precaution.",
+          "evidenceStrength": "Moderate (Observational / Mechanistic)"
         },
         {
           "claim": "Brushing with fluoride toothpaste BEFORE morning coffee or breakfast protects enamel better than brushing immediately afterward.",
@@ -5247,13 +5088,6 @@
     },
     "references": [
       {
-        "title": "In Situ Evaluation of Different Remineralization Periods to Decrease Brushing Abrasion of Demineralised Enamel",
-        "publisher": "Caries Research (Attin, Knöfel, Buchalla & Tütüncü)",
-        "year": 2001,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/11320344/",
-        "takeaway": "In situ human study proving waiting 30 to 60 minutes after erosive acid exposure significantly reduces toothbrush abrasion loss compared with immediate brushing."
-      },
-      {
         "title": "Oral Health Topics: Dental Erosion",
         "publisher": "American Dental Association (ADA)",
         "year": 2023,
@@ -5261,43 +5095,51 @@
         "takeaway": "Outlines dietary and intrinsic acid pH thresholds, plain-water/baking-soda neutralization rinsing, delaying post-acid brushing, and protective fluoride therapies."
       },
       {
-        "title": "Timing of Dietary Acid Intake and Erosive Tooth Wear: A Case-Control Study",
+        "title": "Timing of dietary acid intake and erosive tooth wear: A case-control study",
         "publisher": "Journal of Dentistry (O'Toole, Bernabé, Moazzez & Bartlett)",
-        "year": 2017,
+        "year": "2017",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27856311/",
         "takeaway": "Demonstrated that frequent between-meal acid consumption and slow sipping dramatically multiply erosive tooth wear risk compared with mealtime consumption."
       },
       {
-        "title": "Toothbrush Abrasion of Erosively Altered Enamel After Intraoral Exposure to Saliva: An In Situ Study",
+        "title": "Toothbrush abrasion of erosively altered enamel after intraoral exposure to saliva: an in situ study",
         "publisher": "Caries Research (Jaeggi & Lussi)",
-        "year": 1999,
+        "year": "1999",
         "url": "https://pubmed.ncbi.nlm.nih.gov/10529531/",
         "takeaway": "Classic experimental evidence confirming progressive intraoral salivary rehardening of acid-softened enamel over 30 to 60 minutes reduces brushing wear."
+      },
+      {
+        "title": "Should We Wait to Brush Our Teeth? A Scoping Review Regarding Dental Caries and Erosive Tooth Wear",
+        "publisher": "Caries research (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38621371/",
+        "takeaway": "This scoping review found timing advice for brushing after acid is conflicting, and most studies showed fluoride-toothpaste brushing did not increase erosive wear whenever done."
       }
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Gray1005.png",
-        "alt": "Gray1005 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray1005.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray1005.png"
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/GERD_1.png",
+        "alt": "GERD 1 — reference image",
+        "caption": "Reference image: GERD 1.",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:GERD_1.png"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tooth-01.png",
-        "alt": "Tooth-01 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Tooth-01.",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/GERD_2.png",
+        "alt": "GERD 2 — reference image",
+        "caption": "Reference image: GERD 2.",
+        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:GERD_2.png"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Oral_Manifestation_of_Bulimia..jpg",
+        "alt": "Oral Manifestation of Bulimia. — reference image",
+        "caption": "Reference image: Oral Manifestation of Bulimia..",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tooth-01.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Human_tooth_ku.png",
-        "alt": "Human tooth ku — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Human tooth ku.",
-        "credit": "Wikimedia Commons (CC BY 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_tooth_ku.png"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oral_Manifestation_of_Bulimia..jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "eczema-atopic-dermatitis-bleach-bath-steroid-fear",
@@ -5512,13 +5354,6 @@
     },
     "references": [
       {
-        "title": "Guidelines of care for the management of atopic dermatitis in adults with topical therapies",
-        "publisher": "American Academy of Dermatology (Journal of the American Academy of Dermatology)",
-        "year": 2023,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/36566163/",
-        "takeaway": "Issues strong evidence-based recommendations for daily moisturizers, targeted topical corticosteroids, calcineurin inhibitors, and topical JAK inhibitors, plus conditional use of bleach baths in infection-prone disease."
-      },
-      {
         "title": "Atopic Dermatitis Clinical Guidelines & Patient Management Portal",
         "publisher": "American Academy of Dermatology (AAD)",
         "year": 2024,
@@ -5538,6 +5373,13 @@
         "year": 2017,
         "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD012119.pub2/full",
         "takeaway": "Confirms across 77 randomized trials that regular moisturizer use prolongs time between eczema flares and reduces the total amount of topical corticosteroids needed."
+      },
+      {
+        "title": "A systematic review of topical corticosteroid withdrawal (\"steroid addiction\") in patients with atopic dermatitis and other dermatoses",
+        "publisher": "Journal of the American Academy of Dermatology (PubMed)",
+        "year": "2015",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25592622/",
+        "takeaway": "This systematic review found topical steroid withdrawal reported mostly after long-term inappropriate use of potent steroids on the face and genital area."
       }
     ],
     "visualGallery": [
@@ -5549,20 +5391,21 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atopic_eczema_-_common_irritants.jpg"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Epidermis_ku.png",
-        "alt": "Epidermis ku — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Epidermis ku.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Epidermis_ku.png"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Atopic_eczema_-_common_allergens.jpg",
         "alt": "Atopic eczema - common allergens — scientific reference image",
         "caption": "Clinical & scientific reference plate: Atopic eczema - common allergens.",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atopic_eczema_-_common_allergens.jpg"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Eczema_%2814144191363%29.jpg",
+        "alt": "Eczema (14144191363) — reference image",
+        "caption": "Reference image: Eczema (14144191363).",
+        "credit": "Wikimedia Commons (CC BY 2.0)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eczema_(14144191363).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "celery-juice-heavy-metal-gut-detox-audit",
@@ -5807,27 +5650,14 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Digestive_system_diagram_ln.png",
-        "alt": "Digestive system diagram ln — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Digestive system diagram ln.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Digestive_system_diagram_ln.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/The_standard_cyclopedia_of_modern_agriculture_and_rural_economy%2C_by_the_most_distinguished_authorities_and_specialists_under_the_editorship_of_Professor_R._Patrick_Wright_%281908%29_%2814598360769%29.jpg",
-        "alt": "The standard cyclopedia of modern agriculture and rural economy, by the most distinguished authorities and specialists under the editorship of Professor R. Patrick Wright (1908) (14598360769) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: The standard cyclopedia of modern agriculture and rural economy, by the most distinguished authorities and specialists under the editorship of Professor R. Patrick Wright (1908) (14598360769).",
-        "credit": "Wikimedia Commons (No restrictions)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_standard_cyclopedia_of_modern_agriculture_and_rural_economy,_by_the_most_distinguished_authorities_and_specialists_under_the_editorship_of_Professor_R._Patrick_Wright_(1908)_(14598360769).jpg"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Celery_%28apium%29.jpg",
         "alt": "Celery (apium) — scientific reference image",
         "caption": "Clinical & scientific reference plate: Celery (apium).",
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Celery_(apium).jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "beef-liver-organ-supplements-vitamin-a-toxicity",
@@ -6063,11 +5893,11 @@
         "takeaway": "Confirms beef liver's exceptional bioavailable vitamin B12 density while outlining lab-guided diagnostic criteria and safe repletion options."
       },
       {
-        "title": "Nutrition During Pregnancy (Vitamin A Safety Guidance)",
-        "publisher": "American College of Obstetricians and Gynecologists (ACOG)",
-        "year": 2023,
-        "url": "https://www.acog.org/womens-health/faqs/nutrition-during-pregnancy",
-        "takeaway": "Advises pregnant patients to avoid excessive preformed vitamin A intake and high-retinol liver products to protect early fetal development."
+        "title": "Scientific opinion on the tolerable upper intake level for preformed vitamin A and &#x3b2;-carotene",
+        "publisher": "EFSA journal. European Food Safety Authority (PubMed)",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38846679/",
+        "takeaway": "The EFSA opinion sets an upper intake level for preformed vitamin A and advises pregnant women or those planning pregnancy to avoid liver products."
       }
     ],
     "visualGallery": [
@@ -6092,7 +5922,8 @@
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:EB1911_-_Liver_-_Fig._4.%E2%80%94Diagrammatic_Plan_of_the_Inferior_Surface_of_a_Multi-lobed_Liver_of_a_Mammal.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "morning-fasted-cardio-cortisol-fat-loss-myth",
@@ -6193,14 +6024,6 @@
         }
       ],
       "sampledVideos": [
-        {
-          "videoId": "f4cdu-QiKHo",
-          "title": "Lose Fat With Science-Based Tools | Huberman Lab Essentials",
-          "format": "Vlog",
-          "channelOrAngle": "Andrew Huberman",
-          "url": "https://www.youtube.com/watch?v=f4cdu-QiKHo",
-          "thumbnailUrl": "https://i.ytimg.com/vi/f4cdu-QiKHo/hqdefault.jpg"
-        },
         {
           "videoId": "j4H4-G01lL0",
           "title": "What actually drives fat loss (not fasted cardio)",
@@ -6307,13 +6130,6 @@
     },
     "references": [
       {
-        "title": "Effect of Overnight Fasted Exercise on Weight Loss and Body Composition: A Systematic Review and Meta-Analysis",
-        "publisher": "Journal of Functional Morphology and Kinesiology (Hackett & Hagstrom)",
-        "year": 2017,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/33453880/",
-        "takeaway": "Pooled randomized trials show negligible difference in body-weight or fat-mass loss between fasted and fed exercise when total daily energy intake is controlled."
-      },
-      {
         "title": "Body composition changes associated with fasted versus non-fasted aerobic exercise",
         "publisher": "Journal of the International Society of Sports Nutrition (Schoenfeld et al.)",
         "year": 2014,
@@ -6333,31 +6149,17 @@
         "year": 2018,
         "url": "https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines",
         "takeaway": "Establishes total weekly aerobic volume and muscle-strengthening consistency—not fasted timing—as the foundation of cardiometabolic and weight health."
+      },
+      {
+        "title": "International Society of Sports Nutrition position stand: diets for body weight reduction",
+        "publisher": "Journal of the International Society of Sports Nutrition (PubMed)",
+        "year": "2026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42867412/",
+        "takeaway": "The ISSN position stand states that meal timing and frequency within a day do not tend to crucially influence body weight and body fat reduction."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Gray944.png/960px-Gray944.png",
-        "alt": "Anatomical clinical reference plate",
-        "caption": "Classical anatomical reference illustration accompanying clinical mechanism review.",
-        "credit": "Wikimedia Commons (Public Domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray944.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Diagram_showing_the_parts_of_the_brain_CRUK_314.svg/960px-Diagram_showing_the_parts_of_the_brain_CRUK_314.svg.png",
-        "alt": "Human brain regions anatomical diagram",
-        "caption": "Anatomical schematic of key human neurological control regions.",
-        "credit": "Cancer Research UK / Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diagram_showing_the_parts_of_the_brain_CRUK_314.svg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg",
-        "alt": "Prefrontal cortex neural connectivity diagram",
-        "caption": "Prefrontal executive and autonomic regulation network diagram.",
-        "credit": "Wikimedia Commons (CC BY)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connectivity_between_prefrontal_cortex_and_other_brain_regions.jpg"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "nasal-dilator-strips-internal-cones-snoring-guide",
@@ -6574,7 +6376,7 @@
       {
         "title": "Nasal Dilators (Breathe Right Strips and NoZovent) for Snoring and OSA: A Systematic Review and Meta-Analysis",
         "publisher": "Pulmonary Medicine (Camacho et al.)",
-        "year": 2016,
+        "year": "2016",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28070421/",
         "takeaway": "Demonstrates that external and internal nasal dilators lower nasal resistance and subjective snoring in primary snorers but do not meaningfully reduce Apnea-Hypopnea Index in obstructive sleep apnea."
       },
@@ -6593,11 +6395,11 @@
         "takeaway": "Establishes objective polysomnography and home sleep apnea testing standards for adults with habitual snoring and daytime sleepiness."
       },
       {
-        "title": "Snoring and Sleep Apnea — Patient Airway Guidance",
-        "publisher": "American Academy of Otolaryngology–Head and Neck Surgery (AAO-HNS)",
-        "year": 2024,
-        "url": "https://www.enthealth.org/conditions/snoring-and-sleep-apnea/",
-        "takeaway": "Reviews anatomical nasal valve obstruction, allergic turbinate swelling, and safe conservative versus surgical options for snoring."
+        "title": "Does the external nasal dilator strip help in sports activity? A systematic review and meta-analysis",
+        "publisher": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery (PubMed)",
+        "year": "2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32683573/",
+        "takeaway": "A meta-analysis of 19 studies found external nasal strips did not improve VO2max, heart rate or perceived exertion in healthy people exercising."
       }
     ],
     "visualGallery": [
@@ -6614,15 +6416,9 @@
         "caption": "Clinical & scientific reference plate: Nasal hair.",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nasal_hair.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Gray854.png",
-        "alt": "Gray854 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray854.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray854.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "cracking-knuckles-arthritis-synovial-cavitation",
@@ -6837,16 +6633,16 @@
     },
     "references": [
       {
-        "title": "Real-Time Visualization of Joint Cavitation",
+        "title": "Real-time visualization of joint cavitation",
         "publisher": "PLoS One (Kawchuk et al.)",
-        "year": 2015,
+        "year": "2015",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25875374/",
         "takeaway": "Used real-time cine-MRI to capture tribonucleation cavity creation inside pulled finger joints, proving the crack arises from synovial gas dynamics rather than bone-on-bone impact."
       },
       {
-        "title": "Knuckle Cracking and Hand Osteoarthritis",
+        "title": "Knuckle cracking and hand osteoarthritis",
         "publisher": "Journal of the American Board of Family Medicine (deWeber, Olszewski, & Ortolano)",
-        "year": 2011,
+        "year": "2011",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21383216/",
         "takeaway": "Radiographic case-control study in 215 adults aged 50 to 89 showing habitual knuckle cracking—regardless of duration or frequency—does not increase hand osteoarthritis risk."
       },
@@ -6874,20 +6670,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:X-ray_of_distal_interphalangeal_joint_arthrodesis,_left_hand,_L.png"
       },
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0_%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B0..jpg",
-        "alt": "Схема строения коленного сустава. — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Схема строения коленного сустава..",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%85%D0%B5%D0%BC%D0%B0_%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B0..jpg"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/X-ray_of_distal_interphalangeal_joint_arthrodesis%2C_left_hand%2C_F.png",
         "alt": "X-ray of distal interphalangeal joint arthrodesis, left hand, F — scientific reference image",
         "caption": "Clinical & scientific reference plate: X-ray of distal interphalangeal joint arthrodesis, left hand, F.",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:X-ray_of_distal_interphalangeal_joint_arthrodesis,_left_hand,_F.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "stye-vs-chalazion-eyelid-bump-warm-compress",
@@ -7003,14 +6793,6 @@
           "channelOrAngle": "Doctor Eye Health",
           "url": "https://www.youtube.com/watch?v=JYI5xg0QB-Y",
           "thumbnailUrl": "https://i.ytimg.com/vi/JYI5xg0QB-Y/hqdefault.jpg"
-        },
-        {
-          "videoId": "xtgWE9QxWD4",
-          "title": "Get Rid of Eye Styes",
-          "format": "Short",
-          "channelOrAngle": "CorneaCare",
-          "url": "https://www.youtube.com/watch?v=xtgWE9QxWD4",
-          "thumbnailUrl": "https://i.ytimg.com/vi/xtgWE9QxWD4/hqdefault.jpg"
         }
       ]
     },
@@ -7132,27 +6914,14 @@
     ],
     "visualGallery": [
       {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Gray893_-_sweat_glands.png",
-        "alt": "Gray893 - sweat glands — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray893 - sweat glands.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray893_-_sweat_glands.png"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Gray891.png",
-        "alt": "Gray891 — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Gray891.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray891.png"
-      },
-      {
         "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Accessory-lacrimal-glands.png",
         "alt": "Accessory-lacrimal-glands — scientific reference image",
         "caption": "Clinical & scientific reference plate: Accessory-lacrimal-glands.",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Accessory-lacrimal-glands.png"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "pots-standing-heart-rate-spike-salt-compression",
@@ -7367,13 +7136,6 @@
     },
     "references": [
       {
-        "title": "Canadian Cardiovascular Society Position Statement on Postural Orthostatic Tachycardia Syndrome (POTS) and Related Disorders of Chronic Orthostatic Intolerance",
-        "publisher": "Canadian Journal of Cardiology (Raj et al.)",
-        "year": 2020,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/32161286/",
-        "takeaway": "Establishes formal diagnostic criteria (+30 bpm adult / +40 bpm adolescent sustained standing rise without orthostatic hypotension), exclusion labs, sodium/fluid targets, compression, and pharmacotherapy."
-      },
-      {
         "title": "Postural Tachycardia Syndrome (POTS) Health Information",
         "publisher": "National Institute of Neurological Disorders and Stroke (NINDS / NIH)",
         "year": 2024,
@@ -7393,31 +7155,17 @@
         "year": 2010,
         "url": "https://www.jacc.org/doi/10.1016/j.jacc.2010.02.043",
         "takeaway": "Prospective clinical trial showing 3 months of structured recumbent-to-upright exercise training expands blood volume and left ventricular mass, reversing diagnostic POTS criteria in most completers."
+      },
+      {
+        "title": "The evidence for treatments for postural orthostatic tachycardia syndrome: a systematic review of randomized trials",
+        "publisher": "Trends in cardiovascular medicine (PubMed)",
+        "year": "2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40653179/",
+        "takeaway": "A systematic review of 21 randomized POTS trials covers dietary sodium, exercise training and compression, and calls for larger trials to settle first-line treatment."
       }
     ],
-    "visualGallery": [
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/MIT_20.201_Mechanisms_of_Drug_Actions%2C_Fall_2005_-_Human_Circulatory_System.jpg",
-        "alt": "MIT 20.201 Mechanisms of Drug Actions, Fall 2005 - Human Circulatory System — scientific reference image",
-        "caption": "Clinical & scientific reference plate: MIT 20.201 Mechanisms of Drug Actions, Fall 2005 - Human Circulatory System.",
-        "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MIT_20.201_Mechanisms_of_Drug_Actions,_Fall_2005_-_Human_Circulatory_System.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Pulmonary_embolism_ECG.jpg",
-        "alt": "Pulmonary embolism ECG — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Pulmonary embolism ECG.",
-        "credit": "Wikimedia Commons (CC BY 2.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pulmonary_embolism_ECG.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Langley%27s_Classification_Tree_his_book_%22The_Autonomic_Nervous_System%22_%281921%29.png",
-        "alt": "Langley's Classification Tree his book \"The Autonomic Nervous System\" (1921) — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Langley's Classification Tree his book \"The Autonomic Nervous System\" (1921).",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Langley%27s_Classification_Tree_his_book_%22The_Autonomic_Nervous_System%22_(1921).png"
-      }
-    ]
+    "visualGallery": [],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "cold-sores-hsv1-lysine-vs-valacyclovir-timing",
@@ -7632,13 +7380,6 @@
     },
     "references": [
       {
-        "title": "High-Dose, Short-Duration, Early Valacyclovir Therapy for Episodic Treatment of Cold Sores: Results of Two Randomized, Placebo-Controlled, Multicenter Studies",
-        "publisher": "Antimicrobial Agents and Chemotherapy (Spruance et al.)",
-        "year": 2003,
-        "url": "https://pubmed.ncbi.nlm.nih.gov/12611760/",
-        "takeaway": "Demonstrated across two large multicenter RCTs that 1-day high-dose oral valacyclovir (2 g twice daily) started at first prodrome significantly accelerates healing and increases aborted lesions."
-      },
-      {
         "title": "Herpes Simplex Virus — Key Facts & Clinical Management",
         "publisher": "World Health Organization (WHO)",
         "year": 2024,
@@ -7658,6 +7399,13 @@
         "year": 2015,
         "url": "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD010095.pub2/full",
         "takeaway": "Confirms long-term oral antiviral suppression and lip sunscreen reduce recurrent outbreaks while highlighting limited clinical evidence for dietary supplements such as L-lysine."
+      },
+      {
+        "title": "Topical and Systemic Therapeutic Approaches in the Treatment of Oral Herpes Simplex Virus Infection: A Systematic Review",
+        "publisher": "International journal of molecular sciences (PubMed)",
+        "year": "2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40943411/",
+        "takeaway": "A 2025 systematic review reports that oral antivirals including valacyclovir are supported by randomized trials, while topical agents like docosanol mainly shorten lesions when applied early."
       }
     ],
     "visualGallery": [
@@ -7667,22 +7415,9 @@
         "caption": "Clinical & scientific reference plate: Herpes simplex virus TEM B82-0474 lores.",
         "credit": "Wikimedia Commons (Public domain)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herpes_simplex_virus_TEM_B82-0474_lores.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Herpes_labialis.jpg",
-        "alt": "Herpes labialis — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Herpes labialis.",
-        "credit": "Wikimedia Commons (Public domain)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herpes_labialis.jpg"
-      },
-      {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Herpes_simplex_cytopathy.jpg",
-        "alt": "Herpes simplex cytopathy — scientific reference image",
-        "caption": "Clinical & scientific reference plate: Herpes simplex cytopathy.",
-        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herpes_simplex_cytopathy.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   },
   {
     "slug": "gas-stove-nitrogen-dioxide-childhood-asthma-vent",
@@ -7899,7 +7634,7 @@
       {
         "title": "Nitrogen dioxide exposure, health outcomes, and associated demographic disparities due to gas and propane combustion by U.S. stoves",
         "publisher": "Science Advances (Kashtan et al.)",
-        "year": 2024,
+        "year": "2024",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38701214/",
         "takeaway": "Combined real-home gas stove combustion measurements with airflow modeling, documenting WHO/EPA NO2 threshold exceedances, ~50,000 linked U.S. pediatric asthma cases, and major relief from outdoor venting and induction."
       },
@@ -7947,6 +7682,7 @@
         "credit": "Wikimedia Commons (CC BY 2.0)",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nitrogen_Dioxide_Molecule.jpg"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-05"
   }
 ]
