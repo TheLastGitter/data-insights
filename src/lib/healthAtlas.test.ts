@@ -48,11 +48,11 @@ function assertValidPublicJpeg(publicRelativeUrl: string, label: string) {
   assert.equal(buf[buf.length - 1], 0xd9, `${label} missing JPEG EOI byte -1`);
 }
 
-test("Health & Mind Atlas ships 339 complete flagship dossiers (9 original + Batches #1–#11) across all 8 sections and 16 sub-topics", () => {
+test("Health & Mind Atlas ships 639 complete flagship dossiers (9 original + Batches #1–#21) across all 8 sections and 16 sub-topics", () => {
   assert.equal(HEALTH_WINGS.length, 2);
   assert.equal(HEALTH_SECTIONS.length, 8);
   assert.equal(HEALTH_SUBTOPICS.length, 16);
-  assert.equal(FLAGSHIP_HEALTH_ENTRIES.length, 339);
+  assert.equal(FLAGSHIP_HEALTH_ENTRIES.length, 639);
   assertValidPublicJpeg("/health-atlas/hub-body-mind-map.jpg", "Hub Concept B anatomical plate");
   assertValidPublicJpeg("/about/about-observatory-hero.jpg", "About page observatory hero");
   assertValidPublicJpeg("/about/about-synthesis-craft.jpg", "About page synthesis craft");
@@ -133,8 +133,8 @@ test("Master 800+ Health & Mind Topic Blueprint contains >= 800 unique slugs cov
     `Expected >= 800 unique blueprint topics, got ${MASTER_HEALTH_TOPIC_BLUEPRINTS.length}`,
   );
   assert.ok(
-    UPCOMING_HEALTH_TOPICS.length >= 490,
-    `Expected >= 490 remaining queued topics after Batch #11, got ${UPCOMING_HEALTH_TOPICS.length}`,
+    UPCOMING_HEALTH_TOPICS.length >= 190,
+    `Expected >= 190 remaining queued topics after Batch #21, got ${UPCOMING_HEALTH_TOPICS.length}`,
   );
 
   // Verify round-robin interleaving across all 16 sub-topics for balanced future batches
@@ -212,14 +212,23 @@ test("searchHealthDictionary ranks original, Batch #1, Batch #2, and Batch #3 en
   const lpaHits = searchHealthDictionary(FLAGSHIP_HEALTH_ENTRIES, "high lipoprotein a genetic cholesterol action plan");
   assert.equal(lpaHits[0]?.entry.slug, "high-lpa-genetic-cholesterol-action-plan");
 
+  const pcosHairHits = searchHealthDictionary(FLAGSHIP_HEALTH_ENTRIES, "widening hair part pcos spironolactone androgen testing");
+  assert.equal(pcosHairHits[0]?.entry.slug, "pcos-female-hair-thinning-spironolactone-guide");
+
+  const jellyfishHits = searchHealthDictionary(FLAGSHIP_HEALTH_ENTRIES, "jellyfish sting urine myth vinegar hot water");
+  assert.equal(jellyfishHits[0]?.entry.slug, "jellyfish-stings-urine-myth-vinegar-hot-water");
+
+  const coHits = searchHealthDictionary(FLAGSHIP_HEALTH_ENTRIES, "carbon monoxide low level headache detector");
+  assert.equal(coHits[0]?.entry.slug, "carbon-monoxide-low-level-headache-detector");
+
   const hairSubOnly = searchHealthDictionary(FLAGSHIP_HEALTH_ENTRIES, "", { subTopic: "hair-scalp" });
-  assert.equal(hairSubOnly.length, 22);
+  assert.equal(hairSubOnly.length, 41);
 
   const teethSubOnly = searchHealthDictionary(FLAGSHIP_HEALTH_ENTRIES, "", { subTopic: "teeth-oral" });
-  assert.equal(teethSubOnly.length, 23);
+  assert.equal(teethSubOnly.length, 42);
 
   const mindOnly = searchHealthDictionary(FLAGSHIP_HEALTH_ENTRIES, "", { wing: "mind" });
-  assert.equal(mindOnly.length, 85);
+  assert.equal(mindOnly.length, 157);
   assert.ok(mindOnly.every((h) => h.entry.wing === "mind"));
 });
 

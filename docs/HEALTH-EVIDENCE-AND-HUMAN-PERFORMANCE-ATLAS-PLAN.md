@@ -130,3 +130,16 @@ Paused scaling at `339` static flagships / `340` live guides to execute a full c
    - Server-paginated `/health` (`24` guides per SSR slice + lazy `/api/health-atlas?view=hub` on first filter/search interaction + 5-min cache on health live-wire stories), cutting `/health` HTML from `2.08 MB` to `~286 KB` (`-86%`).
    - Added proxy image width resizing (`src/lib/imageVariant.ts` + `/api/img?w=`) and high-priority LCP loading for the home `StorySlider` hero and `/health` map hero.
    - Fixed SVG schematic text truncation (`HealthMechanismSvg.tsx`), deduplicated homepage/site nav links, collapsed `/ideas` category pills and calibrated conviction scores, fixed `"visa "` mistagging crypto stories as `Demographics & Migration`, and resolved all WCAG AA contrast and `>=24px` tap-target failures flagged by Lighthouse.
+
+---
+
+## 8. Static-Assets Scale Refactor & 10-Batch Wave Launch (`Batches #12–#21`, 2026-12-05)
+
+1. **Zero-Worker-Bloat Static Assets Catalog (`public/health-atlas/catalog/`):**
+   - Moved all static batch JSON files (`batch-01.json`–`batch-21.json`) out of the Cloudflare Worker JS bundle into Cloudflare Static Assets (`public/health-atlas/catalog/batches/`), backed by precomputed `public/health-atlas/catalog/hub-index.json` and a tiny `37.2 KB` `src/lib/health/catalog/shippedManifest.json` (`npm run health:index`).
+   - Upgraded `src/lib/health/catalog/registry.ts` to read `hub-index.json` once per Worker isolate and lazily load individual `batch-XX.json` files on demand via `env.ASSETS` with an 8-batch LRU cache, keeping `handler.mjs` at `~3.66 MB` gzipped (far below the `10 MB` Workers limit) even at `639+` and `800+` guides.
+2. **10-Batch Wave (`Batches #12–#21`) Shipped Live (`639` Static Flagships / `640` Live Visual Guides across All 16 Sub-Topics & 27 Crawlable Pagination Pages):**
+   - Added **300 deep Concept 5 SEO dossiers** (`228` Body + `72` Mind; `18–19` new guides across every one of the 16 sub-topics with `34` near-duplicate topics excluded for zero cannibalization).
+   - **Research-First Zero-Hallucination Citation Pipeline:** Pre-fetched `2,059` real NCBI PubMed / Crossref papers with full abstracts before authoring; `npm run health:verify-refs` passed with **`0` failing references across all `2,116` unique URLs (`2,041` verified, `75` archived)** and updated `src/lib/health/references-verified.json`.
+   - **Media Hygiene & SERP SEO From Day 1:** All `300` guides ship with hand-written unique `seoTitle` (`<=60` chars) and full-sentence `metaDescription` in `src/lib/health/seoOverrides.json` (`639` total, `0` duplicates), `141/300` genuine topical Wikimedia Commons plates (`0` generic fallback plates), `>=2` topical YouTube explainers via `youtubei/v1/search` (`0` unrelated Atom channel clips), and **`300` individually `read_file`-inspected `1440×810` text-free Google Flow `Nano Banana 2.1` (`\$0.00`) editorial heroes** (`288` first-try passes + `12` surgically re-rolled and verified).
+   - **Remaining Blueprint Queue:** `202` queued topics (`168` non-duplicate topics) remain to cross `800+` in the final ~6-batch wave (`Batches #22–#27`).
