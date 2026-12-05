@@ -18,9 +18,10 @@ import {
 } from "@/lib/health/taxonomy";
 import {
   computeTruthScorecard,
-  findHealthEntryBySlug,
-  mergeHealthAtlasEntries,
+  loadHealthEntryBySlug,
+  loadMergedHealthHub,
 } from "@/lib/health/catalog/registry";
+import type { HubGuide } from "@/lib/health/hubSearch";
 import { readHealthComments, visibleHealthComments } from "@/lib/health/comments";
 import { readDynamicHealthEntries } from "@/lib/health/dailyPipeline";
 import { getHealthSeo } from "@/lib/health/seoOverrides";
@@ -154,7 +155,7 @@ function resolveHopeAndOutlook(entry: HealthAtlasEntry): HopeAndOutlookBlock {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const dynamicEntries = await readDynamicHealthEntries();
-  const entry = findHealthEntryBySlug(slug, dynamicEntries);
+  const entry = await loadHealthEntryBySlug(slug, dynamicEntries);
   if (!entry) {
     // Unknown slug: a real 404 (never a soft-404 that inherits the homepage canonical).
     notFound();
@@ -175,9 +176,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function HealthEntryDetailPage({ params }: Props) {
   const { slug } = await params;
   const dynamicEntries = await readDynamicHealthEntries();
-  const allEntries = mergeHealthAtlasEntries(dynamicEntries);
-  const entry = findHealthEntryBySlug(slug, dynamicEntries);
+  const [entry, hubData] = await Promise.all([
+    loadHealthEntryBySlug(slug, dynamicEntries),
+    loadMergedHealthHub(dynamicEntries),
+  ]);
   if (!entry) notFound();
+  const allGuides = hubData.guides;
 
   const initialComments = visibleHealthComments(await readHealthComments(entry.slug));
   const sec = sectionMetaFor(entry.sectionId);
@@ -201,28 +205,28 @@ export default async function HealthEntryDetailPage({ params }: Props) {
   // Pick 4 closely related guides. Within the same sub-topic we walk a ring starting just after
   // this guide, so every guide gets different neighbours and every guide receives inbound links
   // (a fixed "first four" would funnel all internal links to the same few pages).
-  const otherEntries = allEntries.filter((e) => e.slug !== entry.slug);
-  const sameSub = allEntries.filter((e) => inferSubTopicForEntry(e) === subTopicId);
-  const selfIdx = sameSub.findIndex((e) => e.slug === entry.slug);
-  const ringNeighbours: HealthAtlasEntry[] = [];
+  const otherGuides = allGuides.filter((g) => g.slug !== entry.slug);
+  const sameSub = allGuides.filter((g) => g.subTopic === subTopicId);
+  const selfIdx = sameSub.findIndex((g) => g.slug === entry.slug);
+  const ringNeighbours: HubGuide[] = [];
   for (let step = 1; step < sameSub.length && ringNeighbours.length < 4; step++) {
     const cand = sameSub[(selfIdx + step) % sameSub.length]!;
     if (cand.slug !== entry.slug) ringNeighbours.push(cand);
   }
-  const deskStripEntries: HealthAtlasEntry[] = [...ringNeighbours];
-  for (const cand of otherEntries) {
+  const deskStripEntries: HubGuide[] = [...ringNeighbours];
+  for (const cand of otherGuides) {
     if (deskStripEntries.length >= 4) break;
     if (cand.sectionId === entry.sectionId && !deskStripEntries.some((d) => d.slug === cand.slug)) {
       deskStripEntries.push(cand);
     }
   }
-  for (const cand of otherEntries) {
+  for (const cand of otherGuides) {
     if (deskStripEntries.length >= 4) break;
     if (!deskStripEntries.some((d) => d.slug === cand.slug)) deskStripEntries.push(cand);
   }
 
-  const shortCardTitle = (e: HealthAtlasEntry): string => {
-    const clean = (e.consumerHeadline || e.title).split(":")[0]!.trim();
+  const shortCardTitle = (g: HubGuide): string => {
+    const clean = (g.headline || g.title).split(":")[0]!.trim();
     if (clean.length <= 36) return clean;
     return `${clean.slice(0, 35).trimEnd()}…`;
   };

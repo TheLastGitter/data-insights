@@ -1,7 +1,6 @@
 import { NextResponse } from "next/server";
 import { HEALTH_SECTIONS, HEALTH_WINGS } from "@/lib/health/taxonomy";
-import { mergeHealthAtlasEntries, UPCOMING_HEALTH_TOPICS } from "@/lib/health/catalog/registry";
-import { toHubGuide } from "@/lib/health/hubSearch";
+import { loadMergedHealthHub, UPCOMING_HEALTH_TOPICS } from "@/lib/health/catalog/registry";
 import { readDynamicHealthEntries, readHealthVlogLedger } from "@/lib/health/dailyPipeline";
 
 export const dynamic = "force-dynamic";
@@ -16,11 +15,11 @@ export async function GET(request: Request) {
   const view = new URL(request.url).searchParams.get("view");
   if (view === "hub") {
     const dynamicEntries = await readDynamicHealthEntries();
-    const entries = mergeHealthAtlasEntries(dynamicEntries);
+    const { guides } = await loadMergedHealthHub(dynamicEntries);
     return NextResponse.json(
       {
-        totalEntries: entries.length,
-        guides: entries.map(toHubGuide),
+        totalEntries: guides.length,
+        guides,
       },
       {
         headers: {
@@ -34,7 +33,7 @@ export async function GET(request: Request) {
     readDynamicHealthEntries(),
     readHealthVlogLedger(),
   ]);
-  const entries = mergeHealthAtlasEntries(dynamicEntries);
+  const { guides, metaBySlug } = await loadMergedHealthHub(dynamicEntries);
 
   return NextResponse.json(
     {
@@ -42,7 +41,7 @@ export async function GET(request: Request) {
         "Informational internet and public-literature synthesis only — not medical advice or clinical diagnosis. Always consult a licensed physician.",
       wings: HEALTH_WINGS,
       sections: HEALTH_SECTIONS,
-      totalEntries: entries.length,
+      totalEntries: guides.length,
       queuedTopicsCount: UPCOMING_HEALTH_TOPICS.length,
       vlogAuditLedger: {
         lastScanAt: ledger.lastScanAt,
@@ -51,19 +50,22 @@ export async function GET(request: Request) {
         cumulativeVideosAudited: ledger.cumulativeVideosAudited,
         lastSynthesizedSlug: ledger.lastSynthesizedSlug,
       },
-      entries: entries.map((e) => ({
-        slug: e.slug,
-        title: e.title,
-        subtitle: e.subtitle,
-        sectionId: e.sectionId,
-        wing: e.wing,
-        updatedAt: e.updatedAt,
-        trendingBadge: e.trendingBadge,
-        origin: e.origin,
-        symptomKeywords: e.symptomKeywords,
-        vlogsReviewed: e.viralAudit.vlogsAndShortsReviewed,
-        referencesCount: e.references.length,
-      })),
+      entries: guides.map((g) => {
+        const meta = metaBySlug[g.slug];
+        return {
+          slug: g.slug,
+          title: g.title,
+          subtitle: g.subtitle,
+          sectionId: g.sectionId,
+          wing: g.wing,
+          updatedAt: meta?.updatedAt ?? "2026-12-05",
+          trendingBadge: meta?.trendingBadge ?? g.badge,
+          origin: meta?.origin ?? "curated-flagship",
+          symptomKeywords: g.keywords,
+          vlogsReviewed: meta?.vlogsReviewed ?? 0,
+          referencesCount: g.refs,
+        };
+      }),
     },
     {
       headers: {

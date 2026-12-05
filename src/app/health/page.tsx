@@ -2,26 +2,20 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
 import { SiteNavServer as SiteNav } from "@/components/SiteNavServer";
-import {
-  HealthHubConceptBClient,
-  type HubAuditClip,
-} from "@/components/health/HealthHubConceptBClient";
+import { HealthHubConceptBClient } from "@/components/health/HealthHubConceptBClient";
 import {
   HEALTH_SECTIONS,
   HEALTH_SUBTOPICS,
   HEALTH_WINGS,
-  inferSubTopicForEntry,
-  sectionMetaFor,
 } from "@/lib/health/taxonomy";
-import { mergeHealthAtlasEntries } from "@/lib/health/catalog/registry";
-import { toHubGuide, searchHubGuides, type HubGuide } from "@/lib/health/hubSearch";
+import { loadMergedHealthHub } from "@/lib/health/catalog/registry";
+import { searchHubGuides } from "@/lib/health/hubSearch";
 import { readDynamicHealthEntries } from "@/lib/health/dailyPipeline";
 import { readArchiveStories } from "@/lib/storyArchive";
 import { storyPath } from "@/lib/storySlug";
 import { absUrl } from "@/lib/siteUrl";
 import { buildPageMetadata } from "@/lib/seoMeta";
 import type {
-  HealthAtlasEntry,
   HealthSectionId,
   HealthSubTopicId,
   HealthWing,
@@ -34,15 +28,6 @@ const GUIDES_PER_PAGE = 24;
 
 function firstParam(v: string | string[] | undefined): string | undefined {
   return Array.isArray(v) ? v[0] : v;
-}
-
-const hubGuideCache = new Map<string, HubGuide>();
-function cachedHubGuide(entry: HealthAtlasEntry): HubGuide {
-  const hit = hubGuideCache.get(entry.slug);
-  if (hit) return hit;
-  const g = toHubGuide(entry);
-  hubGuideCache.set(entry.slug, g);
-  return g;
 }
 
 const LIVE_WIRE_TTL_MS = 300_000;
@@ -83,11 +68,11 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   const wing = rawWing === "body" || rawWing === "mind" ? rawWing : undefined;
   const activeFilters = [sub, section, wing].filter(Boolean).length;
 
-  const merged = mergeHealthAtlasEntries(await readDynamicHealthEntries());
-  const matches = merged.filter((e) => {
-    if (sub && inferSubTopicForEntry(e) !== sub.id) return false;
-    if (section && e.sectionId !== section.id) return false;
-    if (wing && e.wing !== wing) return false;
+  const { guides: hubGuides } = await loadMergedHealthHub(await readDynamicHealthEntries());
+  const matches = hubGuides.filter((g) => {
+    if (sub && g.subTopic !== sub.id) return false;
+    if (section && g.sectionId !== section.id) return false;
+    if (wing && g.wing !== wing) return false;
     return true;
   }).length;
   const totalPages = Math.max(1, Math.ceil(matches / GUIDES_PER_PAGE));
@@ -138,39 +123,6 @@ type Props = {
   }>;
 };
 
-function buildHubAuditClips(entries: readonly HealthAtlasEntry[]): HubAuditClip[] {
-  const preferredOrder = [
-    { slug: "lone-star-tick-alpha-gal-heartland-guide", deskLabel: "Tick & Alpha-Gal" },
-    { slug: "mouth-taping-sleep-apnea-magnesium-audit", deskLabel: "Sleep Lab" },
-    { slug: "seed-oils-inflammation-rct-audit", deskLabel: "Nutrition RCTs" },
-    { slug: "burnout-allostatic-load-nervous-system-recovery", deskLabel: "Mind & Stress" },
-    { slug: "high-stakes-confidence-executive-presence", deskLabel: "Confidence" },
-  ];
-
-  const clips: HubAuditClip[] = [];
-  for (const item of preferredOrder) {
-    if (clips.length >= 4) break;
-    const entry = entries.find((e) => e.slug === item.slug);
-    const vid = entry?.viralAudit.sampledVideos[0];
-    if (entry && vid) {
-      clips.push({ video: vid, slug: entry.slug, deskLabel: item.deskLabel });
-    }
-  }
-  for (const entry of entries) {
-    if (clips.length >= 4) break;
-    if (clips.some((c) => c.slug === entry.slug)) continue;
-    const vid = entry.viralAudit.sampledVideos[0];
-    if (vid) {
-      clips.push({
-        video: vid,
-        slug: entry.slug,
-        deskLabel: sectionMetaFor(entry.sectionId).shortLabel,
-      });
-    }
-  }
-  return clips;
-}
-
 export default async function HealthAtlasHubPage({ searchParams }: Props) {
   const sp = await searchParams;
   const rawSection = Array.isArray(sp.section) ? sp.section[0] : sp.section;
@@ -195,10 +147,7 @@ export default async function HealthAtlasHubPage({ searchParams }: Props) {
     readHealthLiveWireStories(),
   ]);
 
-  const entries = mergeHealthAtlasEntries(dynamicEntries);
-  const totalRefs = entries.reduce((sum, e) => sum + e.references.length, 0);
-  const auditClips = buildHubAuditClips(entries);
-  const hubGuides = entries.map(cachedHubGuide);
+  const { guides: hubGuides, totalRefs, auditClips } = await loadMergedHealthHub(dynamicEntries);
   const allMatches = searchHubGuides(hubGuides, rawQuery.trim(), {
     wing: validWing,
     sectionId: validSection,
@@ -312,7 +261,7 @@ export default async function HealthAtlasHubPage({ searchParams }: Props) {
 
                   <div className="mt-4 grid gap-3 sm:grid-cols-2">
                     {wingSections.map((sec) => {
-                      const secEntries = entries.filter((e) => e.sectionId === sec.id);
+                      const secEntries = hubGuides.filter((e) => e.sectionId === sec.id);
                       return (
                         <div
                           key={sec.id}

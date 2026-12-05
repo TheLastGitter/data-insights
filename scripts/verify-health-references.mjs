@@ -23,9 +23,10 @@ const REPORT_ONLY = process.argv.includes("--report");
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 const MAILTO = "contact@navigatorslab.com";
 
-const { FLAGSHIP_HEALTH_ENTRIES } = await import(
-  pathToFileURL(path.join(ROOT, "src", "lib", "health", "catalog", "registry.ts")).href
+const { loadAllStaticFlagshipEntriesSync } = await import(
+  pathToFileURL(path.join(ROOT, "src", "lib", "health", "catalog", "diskLoader.ts")).href
 );
+const FLAGSHIP_HEALTH_ENTRIES = loadAllStaticFlagshipEntriesSync(ROOT);
 
 const STOP = new Set("the and of in for on with from into than that this study trial effect effects among versus after before using use between during review systematic meta analysis".split(" "));
 const toks = (s) => new Set((s || "").toLowerCase().replace(/<[^>]+>/g, " ").replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length >= 4 && !STOP.has(w)));

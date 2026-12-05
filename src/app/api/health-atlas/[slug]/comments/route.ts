@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { findHealthEntryBySlug } from "@/lib/health/catalog/registry";
+import { hasStaticHealthSlug } from "@/lib/health/catalog/registry";
 import { readDynamicHealthEntries } from "@/lib/health/dailyPipeline";
 import {
   addHealthComment,
@@ -36,9 +36,12 @@ export async function POST(
   const limited = takeToken(clientKey(request, "comments"), RATE_LIMITS.comments);
   if (!limited.ok) return tooManyRequests(limited.retryAfterSec);
 
-  const dynamicEntries = await readDynamicHealthEntries();
-  const entry = findHealthEntryBySlug(slug, dynamicEntries);
-  if (!entry) {
+  const normalizedSlug = slug.trim().toLowerCase();
+  const existsStatic = hasStaticHealthSlug(normalizedSlug);
+  const entrySlug = existsStatic
+    ? normalizedSlug
+    : (await readDynamicHealthEntries()).find((e) => e.slug === normalizedSlug)?.slug;
+  if (!entrySlug) {
     return NextResponse.json({ ok: false, error: "guide not found" }, { status: 404 });
   }
 
@@ -82,7 +85,7 @@ export async function POST(
   }
 
   const comment = await addHealthComment({
-    slug: entry.slug,
+    slug: entrySlug,
     author,
     perspectiveTag,
     text: trimmed,

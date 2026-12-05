@@ -3,12 +3,17 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import {
-  FLAGSHIP_HEALTH_ENTRIES,
+  SHIPPED_STATIC_HEALTH_COUNT,
   UPCOMING_HEALTH_TOPICS,
   computeTruthScorecard,
-  findHealthEntryBySlug,
+  hasStaticHealthSlug,
+  loadHealthEntryBySlug,
+  loadMergedHealthHub,
   searchHealthDictionary,
 } from "./health/catalog/registry";
+import { loadAllStaticFlagshipEntriesSync } from "./health/catalog/diskLoader";
+
+const FLAGSHIP_HEALTH_ENTRIES = loadAllStaticFlagshipEntriesSync();
 import { toHubGuide, searchHubGuides } from "./health/hubSearch";
 import { getHealthSeo } from "./health/seoOverrides";
 import { HEALTH_CORRECTIONS } from "./health/corrections";
@@ -240,14 +245,26 @@ test("Health Atlas per-slug comments store persists and filters comments cleanly
   if (fs.existsSync(storeFile)) fs.unlinkSync(storeFile);
 });
 
-test("findHealthEntryBySlug resolves original & Batch #1 entries case-insensitively", () => {
-  const entry = findHealthEntryBySlug("LONE-STAR-TICK-ALPHA-GAL-HEARTLAND-GUIDE");
+test("loadHealthEntryBySlug and loadMergedHealthHub match disk catalog and resolve case-insensitively", async () => {
+  assert.equal(SHIPPED_STATIC_HEALTH_COUNT, FLAGSHIP_HEALTH_ENTRIES.length);
+  const hub = await loadMergedHealthHub();
+  assert.equal(hub.guides.length, FLAGSHIP_HEALTH_ENTRIES.length);
+  assert.equal(hasStaticHealthSlug("lone-star-tick-alpha-gal-heartland-guide"), true);
+  assert.equal(hasStaticHealthSlug("hydroxyapatite-vs-fluoride-toothpaste-remineralization"), true);
+  assert.equal(hasStaticHealthSlug("definitely-not-a-real-slug"), false);
+
+  const entry = await loadHealthEntryBySlug("LONE-STAR-TICK-ALPHA-GAL-HEARTLAND-GUIDE");
   assert.ok(entry);
   assert.equal(entry.sectionId, "infectious-vectors");
 
-  const b1 = findHealthEntryBySlug("HYDROXYAPATITE-VS-FLUORIDE-TOOTHPASTE-REMINERALIZATION");
+  const b1 = await loadHealthEntryBySlug("HYDROXYAPATITE-VS-FLUORIDE-TOOTHPASTE-REMINERALIZATION");
   assert.ok(b1);
   assert.equal(b1.subTopic, "teeth-oral");
+
+  const b11 = await loadHealthEntryBySlug("sauna-longevity-heat-shock-cardiovascular-audit");
+  assert.ok(b11);
+  assert.equal(b11.sectionId, "sleep-longevity");
+  assert.equal(b11.subTopic, "heart-longevity");
 });
 
 test("isWorkersRuntime reports false in standard Node test runtime", () => {

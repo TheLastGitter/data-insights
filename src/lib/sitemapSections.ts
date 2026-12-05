@@ -14,7 +14,7 @@ import { isSafePublicRecord } from "@/lib/contentSafety";
 import { readAllIdeas } from "@/lib/ideaStore";
 import { ideaPath } from "@/lib/ideaSlug";
 import { storyPath } from "@/lib/storySlug";
-import { mergeHealthAtlasEntries } from "@/lib/health/catalog/registry";
+import { loadMergedHealthHub } from "@/lib/health/catalog/registry";
 import { readDynamicHealthEntries } from "@/lib/health/dailyPipeline";
 import { HEALTH_CORRECTIONS } from "@/lib/health/corrections";
 import { HEALTH_SECTIONS, HEALTH_SUBTOPICS } from "@/lib/health/taxonomy";
@@ -49,8 +49,10 @@ function maxDate(dates: readonly Date[], fallback: Date): Date {
 }
 
 async function healthSection(): Promise<SitemapUrl[]> {
-  const entries = mergeHealthAtlasEntries(await readDynamicHealthEntries());
-  const guideDates = entries.map((e) => new Date(`${e.updatedAt}T12:00:00Z`));
+  const { guides, metaBySlug } = await loadMergedHealthHub(await readDynamicHealthEntries());
+  const guideDates = guides.map(
+    (g) => new Date(`${metaBySlug[g.slug]?.updatedAt ?? "2026-12-05"}T12:00:00Z`),
+  );
   const hubDate = maxDate(guideDates, STATIC_DOCS_LASTMOD);
   const policyDate = maxDate(
     [STATIC_DOCS_LASTMOD, ...HEALTH_CORRECTIONS.map((c) => new Date(`${c.date}T12:00:00Z`))],
@@ -65,7 +67,10 @@ async function healthSection(): Promise<SitemapUrl[]> {
     { loc: absUrl("/health?wing=mind"), lastmod: hubDate },
     { loc: absUrl("/editorial-policy"), lastmod: policyDate },
     { loc: absUrl("/corrections"), lastmod: policyDate },
-    ...entries.map((e) => ({ loc: absUrl(`/health/${e.slug}`), lastmod: new Date(`${e.updatedAt}T12:00:00Z`) })),
+    ...guides.map((g) => ({
+      loc: absUrl(`/health/${g.slug}`),
+      lastmod: new Date(`${metaBySlug[g.slug]?.updatedAt ?? "2026-12-05"}T12:00:00Z`),
+    })),
   ];
 }
 

@@ -29,7 +29,7 @@ const remoteBase = getArg("--url", "https://insights.navigatorslab.com").replace
 const adminToken = getArg("--token", process.env.ADMIN_TOKEN || "");
 
 const root = process.cwd();
-const batchesDir = path.join(root, "src", "lib", "health", "batches");
+const batchesDir = path.join(root, "public", "health-atlas", "catalog", "batches");
 const shippedSlugs = new Set();
 
 // Collect shipped slugs from static TS catalogs + JSON batches

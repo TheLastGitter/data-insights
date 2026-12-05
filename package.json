@@ -18,6 +18,7 @@
     "backup": "node -e \"import('./src/lib/backup.ts').then(m => m.backupStores()).then(r => console.log('backup →', r.dir, r.copied.length + ' stores'))\"",
     "avatars": "node scripts/generate-avatars.mjs",
     "health:batch": "node scripts/generate-health-batch.mjs",
+    "health:index": "tsx scripts/build-health-catalog-index.mjs",
     "health:verify-refs": "tsx scripts/verify-health-references.mjs"
   },
   "dependencies": {
