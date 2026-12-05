@@ -42,6 +42,18 @@ test("resolveEdgeCacheTtl caches anonymous public rooms, stories, ideas, and fee
     resolveEdgeCacheTtl(new Request("https://insights.navigatorslab.com/sitemap.xml")),
     { sMaxAge: 900, swr: 3600 },
   );
+  assert.deepEqual(
+    resolveEdgeCacheTtl(new Request("https://insights.navigatorslab.com/sitemaps/health.xml")),
+    { sMaxAge: 900, swr: 3600 },
+  );
+  assert.deepEqual(
+    resolveEdgeCacheTtl(new Request("https://insights.navigatorslab.com/editorial-policy")),
+    { sMaxAge: 900, swr: 3600 },
+  );
+  assert.deepEqual(
+    resolveEdgeCacheTtl(new Request("https://insights.navigatorslab.com/corrections")),
+    { sMaxAge: 900, swr: 3600 },
+  );
 });
 
 test("resolveEdgeCacheTtl strictly bypasses admin sessions, RSC payloads, kits, and mutations", () => {

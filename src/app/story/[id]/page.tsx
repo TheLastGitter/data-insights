@@ -58,7 +58,7 @@ const UNLICENSED_NOTICE = "Original reporting belongs to the linked publisher.";
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const story = await readStory(id);
-  if (!story) return { title: "Story not found — Navigators Insights" };
+  if (!story) notFound();
   const hasAssessment = isRealAssessment(story.enrichment);
   const primaryDesk = primaryCategory(story.categories);
   const pageTitle = storyMetaTitle(story.title, { desk: primaryDesk, hasAssessment });

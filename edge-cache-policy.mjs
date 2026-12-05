@@ -33,6 +33,8 @@ const LONG_EXACT = new Set([
   "/privacy",
   "/terms",
   "/contact",
+  "/editorial-policy",
+  "/corrections",
 ]);
 
 const LIVE_ROOM_EXACT = new Set([
@@ -109,6 +111,7 @@ export function resolveEdgeCacheTtl(request) {
   if (
     LONG_EXACT.has(p) ||
     p.startsWith("/story/") ||
+    p.startsWith("/sitemaps/") ||
     p.startsWith("/ideas/") ||
     p === "/sources" ||
     p.startsWith("/sources/")

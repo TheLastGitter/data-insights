@@ -41,7 +41,6 @@ export const metadata: Metadata = {
   description:
     "One-stop daily intelligence across AI, markets, crypto, government, fraud safety, insurance, science, cosmos, and world religions — with analytics and idea blueprints.",
   alternates: {
-    canonical: "/",
     types: {
       "application/rss+xml": "/feed.xml",
     },

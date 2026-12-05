@@ -4,6 +4,9 @@ const nextConfig: NextConfig = {
   // The floating dev-tools badge overlaps buttons and images in the corner
   // of the page; keep it off so the UI is never obscured.
   devIndicators: false,
+  // Emit <title>, meta description, and canonical inside <head> rather than
+  // streaming them into <body> on dynamic routes.
+  htmlLimitedBots: /.*/,
   rewrites: async () => [
     {
       source: "/.well-known/security.txt",
@@ -52,6 +55,13 @@ const nextConfig: NextConfig = {
     },
     {
       source: "/sitemap.xml",
+      headers: [
+        { key: "Cache-Control", value: "public, max-age=300, s-maxage=900, stale-while-revalidate=3600" },
+        { key: "CDN-Cache-Control", value: "public, max-age=900, stale-while-revalidate=3600" },
+      ],
+    },
+    {
+      source: "/sitemaps/:path*",
       headers: [
         { key: "Cache-Control", value: "public, max-age=300, s-maxage=900, stale-while-revalidate=3600" },
         { key: "CDN-Cache-Control", value: "public, max-age=900, stale-while-revalidate=3600" },
