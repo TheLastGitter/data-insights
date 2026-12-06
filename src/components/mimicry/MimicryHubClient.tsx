@@ -455,8 +455,65 @@ export function MimicryHubClient({
           </div>
         </div>
 
-        <div className="mt-5 overflow-x-auto">
-          <table className="w-full min-w-[760px] border-collapse text-left text-xs">
+        {/* Mobile-friendly card stack (< md) so 6 columns never compress on narrow phones */}
+        <div className="mt-5 space-y-3 md:hidden">
+          {pagedInventory.map((item) => {
+            const cat = mimicryCategoryMetaFor(item.categoryId);
+            return (
+              <article
+                key={item.slug}
+                className="rounded-xl border-[1.5px] border-[#18181B] bg-[#FCFCFA] p-4 text-xs"
+              >
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <div className="text-sm font-black text-[#121212]">{item.appName}</div>
+                    <div className="mt-0.5 text-[11px] text-[#52525B]">
+                      {item.publisher} · {cat.shortLabel}
+                    </div>
+                  </div>
+                  {item.status === "teardown-live" ? (
+                    <Link
+                      href={`/mimicry/${item.slug}`}
+                      className="inline-flex shrink-0 items-center whitespace-nowrap rounded-md border-[1.5px] border-[#18181B] bg-[#121212] px-3 py-1.5 text-[11px] font-extrabold text-white transition hover:bg-[#2563EB]"
+                    >
+                      Read →
+                    </Link>
+                  ) : (
+                    <span className="inline-flex shrink-0 items-center whitespace-nowrap rounded-md border border-[#D4D4D8] bg-[#F4F4F5] px-2.5 py-1 text-[10.5px] font-bold text-[#52525B]">
+                      Queued
+                    </span>
+                  )}
+                </div>
+
+                <dl className="mt-3 grid grid-cols-2 gap-2 rounded-lg border border-[#E4E4E7] bg-white p-2.5 text-[11px]">
+                  <div>
+                    <dt className="font-bold text-[#52525B]">Scale</dt>
+                    <dd className="tnum mt-0.5 font-semibold text-[#121212]">
+                      {item.usersOrDownloadsLabel}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-bold text-[#52525B]">Revenue ({item.revenueBasis})</dt>
+                    <dd className="tnum mt-0.5 font-bold text-[#047857]">{item.revenueLabel}</dd>
+                  </div>
+                </dl>
+
+                <p className="mt-2.5 leading-5 text-[#3F3F46]">
+                  <strong className="text-[#BE123C]">Pain: </strong>
+                  {item.topKnownWeakness}
+                </p>
+                <div className="mt-2 text-[11.5px] font-black text-[#121212]">
+                  Challenger Concept:{" "}
+                  <span className="text-[#2563EB]">{item.proposedChallengerName}</span>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+
+        {/* Desktop & Tablet structured table (>= md) */}
+        <div className="mt-5 hidden overflow-x-auto md:block">
+          <table className="w-full min-w-[820px] border-collapse text-left text-xs">
             <thead>
               <tr className="border-b-2 border-[#18181B] bg-[#F3F2EC] text-[10.5px] font-black uppercase tracking-[0.12em] text-[#121212]">
                 <th className="px-3 py-3">App &amp; Category</th>
@@ -497,12 +554,12 @@ export function MimicryHubClient({
                       {item.status === "teardown-live" ? (
                         <Link
                           href={`/mimicry/${item.slug}`}
-                          className="inline-flex items-center rounded-md border-[1.5px] border-[#18181B] bg-[#121212] px-2.5 py-1.5 text-[11px] font-extrabold text-white transition hover:bg-[#2563EB]"
+                          className="inline-flex items-center whitespace-nowrap rounded-md border-[1.5px] border-[#18181B] bg-[#121212] px-3 py-1.5 text-[11px] font-extrabold text-white transition hover:bg-[#2563EB]"
                         >
                           Read →
                         </Link>
                       ) : (
-                        <span className="inline-flex items-center rounded-md border border-[#D4D4D8] bg-[#F4F4F5] px-2.5 py-1 text-[10.5px] font-bold text-[#52525B]">
+                        <span className="inline-flex items-center whitespace-nowrap rounded-md border border-[#D4D4D8] bg-[#F4F4F5] px-2.5 py-1 text-[10.5px] font-bold text-[#52525B]">
                           Queued
                         </span>
                       )}
