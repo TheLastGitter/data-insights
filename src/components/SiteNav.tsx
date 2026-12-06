@@ -45,19 +45,19 @@ export function SiteNav({ showInspiration = false }: { showInspiration?: boolean
           <NavLink href="/trends" label="Trends" room="Live Story-Driven Trends" />
           <NavLink
             href="/health"
-            label="Health & Mind"
+            label="Health"
             room="Health, Symptoms & Performance Atlas"
             activePrefixes={["/health"]}
+          />
+          <NavLink
+            href="/mimicry"
+            label="Mimicry"
+            room="Famous App Teardowns & Challenger Blueprints"
+            activePrefixes={["/mimicry"]}
           />
           <NavLink href="/analytics" label="Analytics" room="Data Analytics & Money Flows" />
           <NavLink href="/ideas" label="Ideas" room="Business & Startup Ideas" />
           <NavLink href="/creators" label="Creators" room="Content Creator Studio" />
-          <NavLink
-            href="/report"
-            label="Briefings"
-            room="Daily & Weekly Briefings"
-            activePrefixes={["/report", "/weekly"]}
-          />
           <NavLink href="/launch" label="Launch" room="Launch Your Product" />
           <MoreNavDropdown showInspiration={showInspiration} />
           <span aria-hidden className="mx-1 h-4 w-px bg-white/15" />
@@ -83,6 +83,12 @@ export function SiteNav({ showInspiration = false }: { showInspiration?: boolean
             label="Health"
             room="Health, Symptoms & Performance Atlas"
             activePrefixes={["/health"]}
+          />
+          <NavLink
+            href="/mimicry"
+            label="Mimicry"
+            room="Famous App Teardowns & Challenger Blueprints"
+            activePrefixes={["/mimicry"]}
           />
           <NavLink href="/analytics" label="Analytics" room="Data & Money Flows" />
           <NavLink href="/ideas" label="Ideas" room="Idea Engine" />
@@ -130,6 +136,7 @@ function MoreNavDropdown({ showInspiration }: { showInspiration: boolean }) {
 
   const items = [
     { href: "/search", label: "Search Stories", desc: "Search across every desk & topic" },
+    { href: "/report", label: "Daily Briefings", desc: "Daily scout intelligence report" },
     { href: "/weekly", label: "Weekly Digest", desc: "7-day executive summary" },
     { href: "/history", label: "Full Archive", desc: "Past daily editions & stories" },
     { href: "/sources", label: "Sources", desc: "Global, market & scientific feeds" },

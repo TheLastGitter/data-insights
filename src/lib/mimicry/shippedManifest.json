@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-12-06",
+  "totalShipped": 24,
+  "batches": [
+    "01"
+  ],
+  "slugToBatch": {
+    "notion": "01",
+    "evernote": "01",
+    "todoist": "01",
+    "robinhood": "01",
+    "ynab": "01",
+    "venmo": "01",
+    "myfitnesspal": "01",
+    "strava": "01",
+    "calm": "01",
+    "duolingo": "01",
+    "quizlet": "01",
+    "goodnotes": "01",
+    "tinder": "01",
+    "bumble": "01",
+    "discord": "01",
+    "spotify": "01",
+    "audible": "01",
+    "kindle": "01",
+    "capcut": "01",
+    "canva": "01",
+    "lightroom-mobile": "01",
+    "airbnb": "01",
+    "uber": "01",
+    "alltrails": "01"
+  }
+}

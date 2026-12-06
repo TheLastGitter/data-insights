@@ -12,6 +12,7 @@ const ROOM_LINKS = [
   { href: "/categories", label: "All Categories" },
   { href: "/trends", label: "Live Trends" },
   { href: "/health", label: "Health & Mind Atlas" },
+  { href: "/mimicry", label: "Mimicry App Teardowns" },
   { href: "/analytics", label: "Data & Money Flows" },
   { href: "/ideas", label: "Startup Ideas" },
   { href: "/creators", label: "Creator Studio" },

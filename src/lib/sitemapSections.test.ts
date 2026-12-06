@@ -44,3 +44,12 @@ test("health sitemap section includes hub, subtopics, trust pages, and all 339+ 
   assert.ok([...locs].some((u) => u.includes("/health?sub=hair-scalp")));
   assert.ok([...locs].some((u) => u.includes("/health/lone-star-tick-alpha-gal-heartland-guide")));
 });
+
+test("mimicry sitemap section includes hub, 8 categories, and all 24+ flagship teardowns", async () => {
+  const urls = await buildSitemapSection("mimicry");
+  const locs = new Set(urls.map((u) => u.loc));
+  assert.ok(urls.length >= 33, `Expected >= 33 mimicry sitemap URLs, got ${urls.length}`);
+  assert.ok([...locs].some((u) => u.endsWith("/mimicry")));
+  assert.ok([...locs].some((u) => u.includes("/mimicry?cat=productivity-notes")));
+  assert.ok([...locs].some((u) => u.includes("/mimicry/notion")));
+});

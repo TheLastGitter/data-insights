@@ -27,6 +27,22 @@ test("resolveEdgeCacheTtl caches anonymous public rooms, stories, ideas, and fee
     { sMaxAge: 900, swr: 3600 },
   );
   assert.deepEqual(
+    resolveEdgeCacheTtl(new Request("https://insights.navigatorslab.com/mimicry")),
+    { sMaxAge: 300, swr: 900 },
+  );
+  assert.deepEqual(
+    resolveEdgeCacheTtl(new Request("https://insights.navigatorslab.com/mimicry/notion")),
+    { sMaxAge: 300, swr: 900 },
+  );
+  assert.deepEqual(
+    resolveEdgeCacheTtl(new Request("https://insights.navigatorslab.com/api/mimicry")),
+    { sMaxAge: 900, swr: 3600 },
+  );
+  assert.deepEqual(
+    resolveEdgeCacheTtl(new Request("https://insights.navigatorslab.com/sitemaps/mimicry.xml")),
+    { sMaxAge: 900, swr: 3600 },
+  );
+  assert.deepEqual(
     resolveEdgeCacheTtl(new Request("https://insights.navigatorslab.com/story/openai-chip-deal")),
     { sMaxAge: 900, swr: 3600 },
   );

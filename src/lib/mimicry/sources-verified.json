@@ -1,0 +1,744 @@
+{
+ "generatedAt": "2026-12-06",
+ "counts": {
+  "verified": 129,
+  "archived": 11
+ },
+ "refs": {
+  "https://apps.apple.com/us/app/airbnb/id401626263": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Airbnb",
+   "rating": 4.75
+  },
+  "https://apps.apple.com/us/app/alltrails-hike-bike-run/id405075943": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "AllTrails: Hike, Bike & Run",
+   "rating": 4.89
+  },
+  "https://apps.apple.com/us/app/amazon-kindle-reading-app/id302584613": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Amazon Kindle: Reading App",
+   "rating": 4.86
+  },
+  "https://apps.apple.com/us/app/audible-audiobooks-podcasts/id379693831": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Audible: Audiobooks & Podcasts",
+   "rating": 4.85
+  },
+  "https://apps.apple.com/us/app/bumble-dating-app-meet-date/id930441707": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Bumble Dating App: Meet & Date",
+   "rating": 4.32
+  },
+  "https://apps.apple.com/us/app/calm/id571800810": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Calm",
+   "rating": 4.77
+  },
+  "https://apps.apple.com/us/app/canva-ai-video-photo-editor/id897446215": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Canva: AI Video & Photo Editor",
+   "rating": 4.87
+  },
+  "https://apps.apple.com/us/app/capcut-video-photo-editor/id1500855883": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "CapCut: Video & Photo Editor",
+   "rating": 4.6
+  },
+  "https://apps.apple.com/us/app/discord-talk-play-hang-out/id985746746": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Discord - Talk, Play, Hang Out",
+   "rating": 4.7
+  },
+  "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Duolingo: Learn Languages",
+   "rating": 4.72
+  },
+  "https://apps.apple.com/us/app/evernote-ai-notes-notebook/id281796108": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Evernote: AI Notes & Notebook",
+   "rating": 4.41
+  },
+  "https://apps.apple.com/us/app/goodnotes-ai-notes-docs-pdf/id1444383602": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Goodnotes: AI Notes, Docs, PDF",
+   "rating": 4.72
+  },
+  "https://apps.apple.com/us/app/lightroom-photo-editor-video/id878783582": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Lightroom Photo Editor & Video",
+   "rating": 4.77
+  },
+  "https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "MyFitnessPal: Calorie Counter",
+   "rating": 4.71
+  },
+  "https://apps.apple.com/us/app/notion-notes-tasks-ai/id1232780281": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Notion: Notes, Tasks, AI",
+   "rating": 4.77
+  },
+  "https://apps.apple.com/us/app/quizlet-more-than-flashcards/id546473125": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Quizlet: More than Flashcards",
+   "rating": 4.78
+  },
+  "https://apps.apple.com/us/app/robinhood-trading-investing/id938003185": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Robinhood: Trading & Investing",
+   "rating": 4.3
+  },
+  "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Spotify: Music and Podcasts",
+   "rating": 4.77
+  },
+  "https://apps.apple.com/us/app/strava-run-bike-walk/id426826309": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Strava: Run, Bike, Walk",
+   "rating": 4.81
+  },
+  "https://apps.apple.com/us/app/tinder-dating-app-date-chat/id547702041": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Tinder Dating App: Date & Chat",
+   "rating": 4.2
+  },
+  "https://apps.apple.com/us/app/todoist-to-do-list-calendar/id572688855": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Todoist: To Do List & Calendar",
+   "rating": 4.8
+  },
+  "https://apps.apple.com/us/app/uber-rides-eats-hotels/id368677368": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Uber - Rides, Eats, Hotels",
+   "rating": 4.89
+  },
+  "https://apps.apple.com/us/app/venmo/id351727428": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "Venmo",
+   "rating": 4.85
+  },
+  "https://apps.apple.com/us/app/ynab-budget-money-planner/id1010865877": {
+   "status": "verified",
+   "method": "itunes-lookup",
+   "matchedTitle": "YNAB: Budget & Money Planner",
+   "rating": 4.79
+  },
+  "https://bendingspoons.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://bumble.com/help": {
+   "status": "archived",
+   "method": "wayback",
+   "http": 403,
+   "archived": "http://web.archive.org/web/20250803231611/https://bumble.com/help/"
+  },
+  "https://discord.com/nitro": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://discord.com/safety": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://doist.com/about-us": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Adobe_Lightroom": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Airbnb": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/AllTrails": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Amazon_Kindle": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Audible_(service)": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Bumble": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Calm_(company)": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Canva": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/CapCut": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Discord": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Duolingo": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Evernote": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/MyFitnessPal": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Notion_(productivity_software)": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Quizlet": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Robinhood_Markets": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Spotify": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Strava": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Tinder_(app)": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Todoist": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Uber": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/Venmo": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://en.wikipedia.org/wiki/YNAB": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://evernote.com/blog": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://evernote.com/compare-plans": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://fdc.nal.usda.gov": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://help.audible.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://help.venmo.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://investors.airbnb.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://investors.duolingo.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://investors.robinhood.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://ir.bumble.com": {
+   "status": "archived",
+   "method": "wayback",
+   "http": 403,
+   "archived": "http://web.archive.org/web/20261205190836/https://ir.bumble.com/"
+  },
+  "https://ir.mtch.com": {
+   "status": "archived",
+   "method": "wayback",
+   "http": 403,
+   "archived": "http://web.archive.org/web/20181113001333/http://ir.mtch.com/"
+  },
+  "https://newsroom.spotify.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.adobe.lrmobile&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.airbnb.android&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.alltrails.alltrails&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.amazon.kindle&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.audible.application&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.bumble.app&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.calm.android&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.canva.editor&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.discord&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.duolingo&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.evernote&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.goodnotes.android.app&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.myfitnesspal.android&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.quizlet.quizletandroid&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.robinhood.android&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.spotify.music&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.strava&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.tinder&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.todoist&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.ubercab&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.venmo&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=com.youneedabudget.evergreen.app&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://play.google.com/store/apps/details?id=notion.id&hl=en_US&gl=US": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://quizlet.com/mission": {
+   "status": "archived",
+   "method": "wayback",
+   "http": 403,
+   "archived": "http://web.archive.org/web/20261119185217/https://quizlet.com/mission"
+  },
+  "https://quizlet.com/upgrade": {
+   "status": "archived",
+   "method": "wayback",
+   "http": 403,
+   "archived": "http://web.archive.org/web/20261123033936/https://quizlet.com/upgrade"
+  },
+  "https://robinhood.com/us/en/about/gold/": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://support.alltrails.com": {
+   "status": "archived",
+   "method": "wayback",
+   "http": 403,
+   "archived": "http://web.archive.org/web/20121106003157/http://support.alltrails.com:80/"
+  },
+  "https://support.discord.com": {
+   "status": "archived",
+   "method": "wayback",
+   "http": 403,
+   "archived": "http://web.archive.org/web/20260828101918/https://support.discord.com/"
+  },
+  "https://support.spotify.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://support.strava.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://support.ynab.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://tinder.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://venmo.com/about/fees/": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.aboutamazon.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.adobe.com/creativecloud/plans.html": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.airbnb.com/help": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.alltrails.com/about": {
+   "status": "archived",
+   "method": "wayback",
+   "http": 403,
+   "archived": "http://web.archive.org/web/20260906220253/https://www.alltrails.com/about"
+  },
+  "https://www.alltrails.com/plus": {
+   "status": "archived",
+   "method": "wayback",
+   "http": 403,
+   "archived": "http://web.archive.org/web/20250609050633/https://www.alltrails.com/plus"
+  },
+  "https://www.amazon.com/kindle-dbs/hz/subscribe/ku": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.audible.com/ep/memberbenefits": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.calm.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.calm.com/subscribe": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.canva.com/help/": {
+   "status": "archived",
+   "method": "wayback",
+   "http": 403,
+   "archived": "http://web.archive.org/web/20261031100245/https://www.canva.com/help/"
+  },
+  "https://www.canva.com/newsroom/news/": {
+   "status": "archived",
+   "method": "wayback",
+   "http": 403,
+   "archived": "http://web.archive.org/web/20261203181849/https://www.canva.com/newsroom/news/"
+  },
+  "https://www.capcut.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.capcut.com/clause/terms-of-service": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.capcut.com/resource": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.duolingo.com/super": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.ftc.gov/news-events/news/press-releases/2018/02/paypal-settles-ftc-charges-venmo-failed-disclose-information-consumers-about-ability-transfer-funds": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.ftc.gov/news-events/news/press-releases/2024/06/ftc-takes-action-against-adobe-executives-hiding-fees-preventing-consumers-easily-cancelling": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-takes-action-against-uber-deceptive-billing-cancellation-practices": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.goodnotes.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.goodnotes.com/about": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.goodnotes.com/blog": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.goodnotes.com/pricing": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.goodnotes.com/terms-and-conditions": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.myfitnesspal.com/premium": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.notion.com/about": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.notion.com/help": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.notion.com/pricing": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.sec.gov/edgar/browse/?CIK=0000796343": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.sec.gov/edgar/browse/?CIK=0000891103": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.sec.gov/edgar/browse/?CIK=0001018724": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.sec.gov/edgar/browse/?CIK=0001543151": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.sec.gov/edgar/browse/?CIK=0001559720": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.sec.gov/edgar/browse/?CIK=0001562088": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.sec.gov/edgar/browse/?CIK=0001639920": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.sec.gov/edgar/browse/?CIK=0001783879": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.sec.gov/edgar/browse/?CIK=0001830043": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.strava.com/subscribe": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.tinderpressroom.com": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.todoist.com/help": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.todoist.com/pricing": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.uber.com/us/en/u/uber-one/": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.ynab.com/pricing": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  },
+  "https://www.ynab.com/the-four-rules": {
+   "status": "verified",
+   "method": "http",
+   "http": 200
+  }
+ }
+}

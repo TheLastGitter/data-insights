@@ -19,7 +19,9 @@
     "avatars": "node scripts/generate-avatars.mjs",
     "health:batch": "node scripts/generate-health-batch.mjs",
     "health:index": "tsx scripts/build-health-catalog-index.mjs",
-    "health:verify-refs": "tsx scripts/verify-health-references.mjs"
+    "health:verify-refs": "tsx scripts/verify-health-references.mjs",
+    "mimicry:index": "tsx scripts/build-mimicry-catalog-index.mjs",
+    "mimicry:verify-sources": "tsx scripts/verify-mimicry-sources.mjs"
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1.20.6",

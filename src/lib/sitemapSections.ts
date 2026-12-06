@@ -18,14 +18,22 @@ import { loadMergedHealthHub } from "@/lib/health/catalog/registry";
 import { readDynamicHealthEntries } from "@/lib/health/dailyPipeline";
 import { HEALTH_CORRECTIONS } from "@/lib/health/corrections";
 import { HEALTH_SECTIONS, HEALTH_SUBTOPICS } from "@/lib/health/taxonomy";
+import { loadMimicryHubIndex } from "@/lib/mimicry/registry";
+import { MIMICRY_CATEGORIES } from "@/lib/mimicry/taxonomy";
 
 /**
  * Sitemap sections. `/sitemap.xml` is a sitemap index that points at one file per section so
  * indexing can be monitored per content type in Search Console, and `lastmod` is the real date
  * of the underlying content (Google ignores `changefreq`/`priority`, so they are not emitted).
  */
-export type SitemapSection = "pages" | "health" | "stories" | "ideas";
-export const SITEMAP_SECTIONS: readonly SitemapSection[] = ["pages", "health", "stories", "ideas"];
+export type SitemapSection = "pages" | "health" | "mimicry" | "stories" | "ideas";
+export const SITEMAP_SECTIONS: readonly SitemapSection[] = [
+  "pages",
+  "health",
+  "mimicry",
+  "stories",
+  "ideas",
+];
 
 export interface SitemapUrl {
   loc: string;
@@ -70,6 +78,25 @@ async function healthSection(): Promise<SitemapUrl[]> {
     ...guides.map((g) => ({
       loc: absUrl(`/health/${g.slug}`),
       lastmod: new Date(`${metaBySlug[g.slug]?.updatedAt ?? "2026-12-05"}T12:00:00Z`),
+    })),
+  ];
+}
+
+async function mimicrySection(): Promise<SitemapUrl[]> {
+  const hub = await loadMimicryHubIndex();
+  const cardDates = hub.cards.map(
+    (c) => new Date(`${c.updatedAt || "2026-12-06"}T12:00:00Z`),
+  );
+  const hubDate = maxDate(cardDates, STATIC_DOCS_LASTMOD);
+  return [
+    { loc: absUrl("/mimicry"), lastmod: hubDate },
+    ...MIMICRY_CATEGORIES.map((c) => ({
+      loc: absUrl(`/mimicry?cat=${c.id}`),
+      lastmod: hubDate,
+    })),
+    ...hub.cards.map((c) => ({
+      loc: absUrl(`/mimicry/${c.slug}`),
+      lastmod: new Date(`${c.updatedAt || "2026-12-06"}T12:00:00Z`),
     })),
   ];
 }
@@ -171,6 +198,8 @@ export async function buildSitemapSection(section: SitemapSection): Promise<Site
     switch (section) {
       case "health":
         return await healthSection();
+      case "mimicry":
+        return await mimicrySection();
       case "stories":
         return await storiesSection();
       case "ideas":
