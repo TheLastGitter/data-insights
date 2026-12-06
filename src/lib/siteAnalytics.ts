@@ -14,6 +14,8 @@ const ANALYTICS_DOC = "site-analytics.json";
 const MAX_DAYS = 30;
 const MAX_COUNTRIES_PER_DAY = 40;
 const MAX_REFERRERS_PER_DAY = 30;
+const MAX_PATHS_PER_DAY = 120;
+const MAX_RECENT_VISITS = 50;
 
 export type AnalyticsEventType =
   | "pageview"
@@ -21,11 +23,23 @@ export type AnalyticsEventType =
   | "gate_required"
   | "gate_converted";
 
+export interface RecentHumanVisit {
+  at: number;
+  path: string;
+  title?: string;
+  room: string;
+  country: string | null;
+  device: "desktop" | "mobile";
+  referrer: string;
+}
+
 export interface DailySiteAnalytics {
   date: string; // YYYY-MM-DD (UTC)
   views: number;
   uniqueVisitors: number;
   byRoom: Record<string, number>;
+  byPath?: Record<string, number>;
+  pathTitles?: Record<string, string>;
   byCountry: Record<string, number>;
   byDevice: { desktop: number; mobile: number };
   byReferrer: Record<string, number>;
@@ -36,6 +50,7 @@ export interface DailySiteAnalytics {
 
 interface AnalyticsStore {
   days: Record<string, DailySiteAnalytics>;
+  recentVisits?: RecentHumanVisit[];
   updatedAt: number;
 }
 
@@ -43,6 +58,7 @@ export interface AnalyticsWindowSummary {
   views: number;
   uniqueVisitors: number;
   topRooms: { room: string; views: number; pct: number }[];
+  topPaths: { path: string; title: string | null; room: string; views: number; pct: number }[];
   topCountries: { country: string; views: number; pct: number }[];
   deviceSplit: { desktop: number; mobile: number; desktopPct: number; mobilePct: number };
   topReferrers: { host: string; views: number; pct: number }[];
@@ -63,6 +79,7 @@ export interface SiteAnalyticsSummary {
   last7d: AnalyticsWindowSummary;
   last30d: AnalyticsWindowSummary;
   dailySeries: { date: string; views: number; uniqueVisitors: number; conversions: number }[];
+  recentVisits: RecentHumanVisit[];
 }
 
 export interface EdgeTrafficRow {
@@ -118,6 +135,8 @@ function emptyDay(date: string): DailySiteAnalytics {
     views: 0,
     uniqueVisitors: 0,
     byRoom: {},
+    byPath: {},
+    pathTitles: {},
     byCountry: {},
     byDevice: { desktop: 0, mobile: 0 },
     byReferrer: {},
@@ -145,6 +164,10 @@ export function classifyAnalyticsRoom(pathname: string): string | null {
     return null;
   }
   if (clean === "/") return "/";
+  if (clean === "/health") return "/health";
+  if (clean.startsWith("/health/")) return "/health/[slug]";
+  if (clean === "/mimicry") return "/mimicry";
+  if (clean.startsWith("/mimicry/")) return "/mimicry/[slug]";
   if (clean === "/trends") return "/trends";
   if (clean.startsWith("/trends/")) return "/trends/[key]";
   if (clean === "/ideas" || clean.startsWith("/ideas/")) return "/ideas";
@@ -153,11 +176,33 @@ export function classifyAnalyticsRoom(pathname: string): string | null {
   if (clean === "/weekly" || clean.startsWith("/weekly/")) return "/weekly";
   if (clean === "/search" || clean.startsWith("/search/")) return "/search";
   if (clean.startsWith("/story/")) return "/story/[id]";
+  if (clean === "/categories") return "/categories";
+  if (clean.startsWith("/category/")) return "/category/[slug]";
   if (clean.startsWith("/topics/")) return "/topics/[topic]";
+  if (clean === "/analytics" || clean.startsWith("/analytics/")) return "/analytics";
+  if (clean === "/creators" || clean.startsWith("/creators/")) return "/creators";
+  if (clean === "/sources" || clean.startsWith("/sources/")) return "/sources";
   if (clean === "/atrium" || clean.startsWith("/atrium/")) return "/atrium";
   if (clean === "/command-center" || clean.startsWith("/command-center/")) return "/command-center";
   if (clean === "/history" || clean.startsWith("/history/")) return "/history";
   return "/other";
+}
+
+function normalizeTrackedPath(raw: string): string {
+  let clean = (raw || "/").split("?")[0].split("#")[0].trim();
+  if (!clean.startsWith("/")) clean = `/${clean}`;
+  if (clean.length > 1 && clean.endsWith("/")) clean = clean.slice(0, -1);
+  return clean.slice(0, 140) || "/";
+}
+
+function sanitizePageTitle(raw: unknown): string | undefined {
+  if (typeof raw !== "string") return undefined;
+  const cleaned = raw
+    .replace(/\s+[—–|\-]\s+Navigators\s*Insights.*$/i, "")
+    .replace(/\s+/g, " ")
+    .trim()
+    .slice(0, 110);
+  return cleaned.length >= 2 ? cleaned : undefined;
 }
 
 /** Extract a clean external referrer hostname or `"direct"`. */
@@ -204,6 +249,7 @@ export async function recordAnalyticsEvent(
   input: {
     type: AnalyticsEventType;
     path?: string;
+    title?: string;
     newDailyVisitor?: boolean;
     country?: string | null;
     device?: "desktop" | "mobile";
@@ -218,15 +264,20 @@ export async function recordAnalyticsEvent(
   const country = normalizeCountry(input.country);
   const device: "desktop" | "mobile" = input.device === "mobile" ? "mobile" : "desktop";
   const referrer = sanitizeReferrerHost(input.referrer);
+  const cleanPath = input.path ? normalizeTrackedPath(input.path) : "/";
+  const cleanTitle = sanitizePageTitle(input.title);
 
   const run = queue.then(async () => {
     await updateDoc<AnalyticsStore>(
       ANALYTICS_DOC,
-      { days: {}, updatedAt: 0 },
+      { days: {}, recentVisits: [], updatedAt: 0 },
       (store) => {
         if (!store.days || typeof store.days !== "object") store.days = {};
+        if (!Array.isArray(store.recentVisits)) store.recentVisits = [];
         const day = store.days[date] ?? emptyDay(date);
         if (!day.byRoom) day.byRoom = {};
+        if (!day.byPath) day.byPath = {};
+        if (!day.pathTitles) day.pathTitles = {};
         if (!day.byCountry) day.byCountry = {};
         if (!day.byDevice) day.byDevice = { desktop: 0, mobile: 0 };
         if (!day.byReferrer) day.byReferrer = {};
@@ -235,9 +286,25 @@ export async function recordAnalyticsEvent(
           day.views += 1;
           if (input.newDailyVisitor) day.uniqueVisitors += 1;
           day.byRoom[room] = (day.byRoom[room] ?? 0) + 1;
+          bumpCappedMap(day.byPath, cleanPath, MAX_PATHS_PER_DAY);
+          if (cleanTitle && Object.keys(day.pathTitles).length < MAX_PATHS_PER_DAY) {
+            day.pathTitles[cleanPath] = cleanTitle;
+          }
           if (country) bumpCappedMap(day.byCountry, country, MAX_COUNTRIES_PER_DAY);
           day.byDevice[device] = (day.byDevice[device] ?? 0) + 1;
           bumpCappedMap(day.byReferrer, referrer, MAX_REFERRERS_PER_DAY);
+          store.recentVisits.unshift({
+            at: now,
+            path: cleanPath,
+            ...(cleanTitle ? { title: cleanTitle } : {}),
+            room,
+            country,
+            device,
+            referrer,
+          });
+          if (store.recentVisits.length > MAX_RECENT_VISITS) {
+            store.recentVisits = store.recentVisits.slice(0, MAX_RECENT_VISITS);
+          }
         } else if (input.type === "gate_voluntary") {
           day.gateShownVoluntary += 1;
         } else if (input.type === "gate_required") {
@@ -276,6 +343,8 @@ function aggregateDays(days: DailySiteAnalytics[]): AnalyticsWindowSummary {
   let required = 0;
   let converted = 0;
   const rooms: Record<string, number> = {};
+  const paths: Record<string, number> = {};
+  const titles: Record<string, string> = {};
   const countries: Record<string, number> = {};
   const referrers: Record<string, number> = {};
 
@@ -288,6 +357,10 @@ function aggregateDays(days: DailySiteAnalytics[]): AnalyticsWindowSummary {
     required += d.gateShownRequired || 0;
     converted += d.gateConverted || 0;
     for (const [k, v] of Object.entries(d.byRoom ?? {})) rooms[k] = (rooms[k] ?? 0) + v;
+    for (const [k, v] of Object.entries(d.byPath ?? {})) paths[k] = (paths[k] ?? 0) + v;
+    for (const [k, t] of Object.entries(d.pathTitles ?? {})) {
+      if (t) titles[k] = t;
+    }
     for (const [k, v] of Object.entries(d.byCountry ?? {})) countries[k] = (countries[k] ?? 0) + v;
     for (const [k, v] of Object.entries(d.byReferrer ?? {})) referrers[k] = (referrers[k] ?? 0) + v;
   }
@@ -304,6 +377,17 @@ function aggregateDays(days: DailySiteAnalytics[]): AnalyticsWindowSummary {
     topRooms: Object.entries(rooms)
       .sort((a, b) => b[1] - a[1])
       .map(([room, v]) => ({ room, views: v, pct: pct(v, views) })),
+    topPaths: Object.entries(paths)
+      .filter(([p]) => p !== "OTHER")
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 30)
+      .map(([p, v]) => ({
+        path: p,
+        title: titles[p] ?? null,
+        room: classifyAnalyticsRoom(p) ?? "/other",
+        views: v,
+        pct: pct(v, views),
+      })),
     topCountries: Object.entries(countries)
       .sort((a, b) => b[1] - a[1])
       .slice(0, 10)
@@ -332,6 +416,7 @@ function aggregateDays(days: DailySiteAnalytics[]): AnalyticsWindowSummary {
 export async function summarizeSiteAnalytics(now = Date.now()): Promise<SiteAnalyticsSummary> {
   const store = (await readDoc<AnalyticsStore>(ANALYTICS_DOC, { fresh: true })) ?? {
     days: {},
+    recentVisits: [],
     updatedAt: 0,
   };
   const daysMap = store.days && typeof store.days === "object" ? store.days : {};
@@ -369,5 +454,6 @@ export async function summarizeSiteAnalytics(now = Date.now()): Promise<SiteAnal
     last7d: aggregateDays(pick(dates7)),
     last30d: aggregateDays(pick(dates30)),
     dailySeries,
+    recentVisits: Array.isArray(store.recentVisits) ? store.recentVisits.slice(0, MAX_RECENT_VISITS) : [],
   };
 }

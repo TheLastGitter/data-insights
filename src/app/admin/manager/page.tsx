@@ -3,9 +3,17 @@ import Link from "next/link";
 import { isAdminSession } from "@/lib/adminAuth";
 import { AdminGate } from "@/components/admin/AdminGate";
 import { DailyDigestPanel } from "@/components/admin/DailyDigestPanel";
+import { VisitorIntelligencePanel } from "@/components/admin/VisitorIntelligencePanel";
+import { DailyContentAssessmentPanel } from "@/components/admin/DailyContentAssessmentPanel";
 import { SiteNavServer as SiteNav } from "@/components/SiteNavServer";
 import { buildDailyDigest } from "@/lib/dailyDigest";
+import { buildDailyContentAssessment } from "@/lib/dailyContentAssessment";
+import { summarizeEdgeTraffic } from "@/lib/edgeTraffic";
 import { EDGE_TRAFFIC_BASELINE, summarizeSiteAnalytics } from "@/lib/siteAnalytics";
+import { loadMergedHealthHub } from "@/lib/health/catalog/registry";
+import { readDynamicHealthEntries } from "@/lib/health/dailyPipeline";
+import { loadMimicryHubIndex } from "@/lib/mimicry/registry";
+import { TREND_GEOS } from "@/lib/trendGeos";
 import { readSubscribers } from "@/lib/subscribers";
 import { readAllLaunchesAdmin } from "@/lib/productLaunches";
 import { readContactMessages } from "@/lib/contactMessages";
@@ -70,6 +78,7 @@ export default async function AdminManagerPage() {
 
   const [
     analytics,
+    edgeTraffic,
     subscribers,
     launches,
     contacts,
@@ -77,7 +86,9 @@ export default async function AdminManagerPage() {
     storyArchiveStats,
     allIdeas,
     ideaArchiveStats,
-    globalBoard,
+    trendBoards,
+    dynamicHealth,
+    mimicryHub,
     reactions,
     storyViewTotals,
     allComments,
@@ -86,6 +97,7 @@ export default async function AdminManagerPage() {
     watchdog,
   ] = await Promise.all([
     summarizeSiteAnalytics(now),
+    summarizeEdgeTraffic(now),
     readSubscribers(),
     readAllLaunchesAdmin(),
     readContactMessages(),
@@ -93,7 +105,15 @@ export default async function AdminManagerPage() {
     archiveStats(),
     readAllIdeas(),
     ideaStats(),
-    readTrendBoard("global"),
+    Promise.all(
+      TREND_GEOS.map(async (g) => ({
+        geo: g.id,
+        label: g.label,
+        board: await readTrendBoard(g.id),
+      })),
+    ),
+    readDynamicHealthEntries(),
+    loadMimicryHubIndex(),
     readReactions(),
     readStoryViewTotals(),
     readAllComments(),
@@ -102,7 +122,42 @@ export default async function AdminManagerPage() {
     runWatchdog(now),
   ]);
 
+  const globalBoard = trendBoards.find((b) => b.geo === "global")?.board ?? null;
+  const healthHub = await loadMergedHealthHub(dynamicHealth);
+  const todayIso = new Date(now).toISOString().slice(0, 10);
+  const healthUpdatedToday = healthHub.guides.filter(
+    (g) => (healthHub.metaBySlug[g.slug]?.updatedAt ?? "") === todayIso,
+  ).length;
   const sourceHealth = sourceHealthSummary();
+  const dailyAssessment = buildDailyContentAssessment({
+    stories: allStories,
+    storyTotalCount: storyArchiveStats.totalCount,
+    ideas: allIdeas,
+    ideaTotalCount: ideaArchiveStats.totalCount,
+    trendBoards,
+    healthStats: {
+      totalGuides: healthHub.guides.length,
+      targetGuides: 800,
+      totalRefs: healthHub.totalRefs,
+      dynamicCount: dynamicHealth.length,
+      updatedToday: healthUpdatedToday,
+    },
+    mimicryStats: {
+      totalShipped: mimicryHub.totalShipped,
+      totalInventory: mimicryHub.totalInventory,
+      totalReviewsSampled: mimicryHub.totalReviewsSampled,
+      totalSourcesVerified: mimicryHub.totalSourcesVerified,
+      totalSolutionsMapped: mimicryHub.totalSolutionsMapped,
+    },
+    sourceHealth: {
+      ok: sourceHealth.ok,
+      failing: sourceHealth.failing,
+      total: sourceHealth.ok + sourceHealth.failing,
+    },
+    edgeTraffic,
+    siteAnalytics: analytics,
+    now,
+  });
   const rankedIdeas = [...allIdeas].sort((a, b) => {
     const diff = ideaConvictionScore(b) - ideaConvictionScore(a);
     return diff !== 0 ? diff : b.generatedAt - a.generatedAt;
@@ -201,12 +256,23 @@ export default async function AdminManagerPage() {
               NavigatorsLab Manager Desk
             </h1>
             <p className="mt-2 max-w-2xl text-sm text-muted">
-              Live first-party traffic, 60-second subscription funnel, Google AdSense readiness,
-              subscriber growth, top-performing stories &amp; startup ideas, and pipeline health in
-              one view.
+              In-depth human vs. crawler visitor intelligence (exact pages read &amp; bots crawling),
+              daily content health assessment, 60-second funnel, AdSense readiness, and pipeline ops.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="#visitor-intelligence"
+              className="rounded-sm border border-emerald-500/50 bg-emerald-500/10 px-3 py-2 text-xs font-semibold text-emerald-300 transition hover:bg-emerald-500/20"
+            >
+              Humans &amp; Crawlers ↓
+            </a>
+            <a
+              href="#daily-content-assessment"
+              className="rounded-sm border border-sky-500/50 bg-sky-500/10 px-3 py-2 text-xs font-semibold text-sky-300 transition hover:bg-sky-500/20"
+            >
+              Daily Assessment ({dailyAssessment.grade}) ↓
+            </a>
             <Link
               href="/admin/kits"
               className="rounded-sm border border-gold/55 bg-gold/15 px-3.5 py-2 text-xs font-semibold text-gold transition hover:bg-gold/25"
@@ -254,21 +320,20 @@ export default async function AdminManagerPage() {
         <section aria-label="Executive KPIs" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <div className="paper-card p-5">
             <div className="flex items-center justify-between text-[10.5px] font-semibold uppercase tracking-[0.2em] text-gold">
-              <span>Live Traffic (KV)</span>
+              <span>Humans &amp; Crawlers (Today)</span>
               <span className="tnum text-muted">{analytics.todayDate}</span>
             </div>
             <div className="tnum mt-2 flex items-baseline gap-2.5">
               <span className="font-serif-display text-3xl font-semibold text-ink">
-                {analytics.today.views.toLocaleString()}
+                {Math.max(analytics.today.views, edgeTraffic.today.humanHits).toLocaleString()}
               </span>
-              <span className="text-xs text-muted">views today · {analytics.last7d.uniqueVisitors.toLocaleString()} 7d unique</span>
+              <span className="text-xs text-muted">
+                human · <strong className="text-emerald-400">{edgeTraffic.today.crawlerHits.toLocaleString()}</strong> crawler hits
+              </span>
             </div>
-            <p className="mt-2 text-xs text-muted">
-              Cloudflare edge baseline:{" "}
-              <strong className="text-ink-soft">
-                {EDGE_TRAFFIC_BASELINE.insights24hTotal.toLocaleString()}
-              </strong>{" "}
-              real browser hits / 24h (#1 <code className="text-[11px]">/trends</code>).
+            <p className="tnum mt-2 text-xs text-muted">
+              7d live: <strong className="text-ink-soft">{Math.max(analytics.last7d.views, edgeTraffic.last7d.humanHits).toLocaleString()}</strong> human ({analytics.last7d.uniqueVisitors.toLocaleString()} unique) ·{" "}
+              <strong className="text-emerald-400">{edgeTraffic.last7d.crawlerHits.toLocaleString()}</strong> bot hits ({edgeTraffic.last7d.crawlerTopBots.length} bots)
             </p>
           </div>
 
@@ -327,9 +392,9 @@ export default async function AdminManagerPage() {
 
           <div className="paper-card p-5">
             <div className="flex items-center justify-between text-[10.5px] font-semibold uppercase tracking-[0.2em] text-gold">
-              <span>Editorial &amp; Idea Engine</span>
+              <span>Daily Content Assessment</span>
               <span className="rounded-full bg-emerald-500/15 px-2 py-0.5 text-[10px] font-semibold text-emerald-400">
-                0 Roll-Off Vault
+                Grade {dailyAssessment.grade} ({dailyAssessment.overallScore}/100)
               </span>
             </div>
             <div className="tnum mt-2 flex items-baseline gap-2.5">
@@ -337,12 +402,11 @@ export default async function AdminManagerPage() {
                 {storyArchiveStats.totalCount.toLocaleString()}
               </span>
               <span className="text-xs text-muted">
-                stories ({storyArchiveStats.hotCount.toLocaleString()} hot · {storyArchiveStats.vaultCount.toLocaleString()} vaulted / {storyArchiveStats.vaultShardCount} shards · {stories24h} in 24h)
+                stories ({stories24h} in 24h) · {healthHub.guides.length} Health · {mimicryHub.totalShipped}/{mimicryHub.totalInventory} Mimicry
               </span>
             </div>
             <p className="tnum mt-2 text-xs text-muted">
-              <strong className="text-ink-soft">{ideaArchiveStats.totalCount.toLocaleString()}</strong> startup
-              ideas ({ideaArchiveStats.vaultCount.toLocaleString()} vaulted) · {enrichedCount} AI-assessed · Top conviction <strong className="text-gold">{topConviction}/99</strong> ({aiBriefsInTop}/5 AI)
+              <strong className="text-ink-soft">{ideaArchiveStats.totalCount.toLocaleString()}</strong> ideas · {enrichedCount} AI-assessed · Top conviction <strong className="text-gold">{topConviction}/99</strong> ({aiBriefsInTop}/5 AI)
             </p>
           </div>
 
@@ -393,6 +457,15 @@ export default async function AdminManagerPage() {
             </p>
           </div>
         </section>
+
+        {/* Section 0A: In-Depth Visitor Intelligence — Humans vs. Crawlers & Exact Content Read */}
+        <VisitorIntelligencePanel
+          initialEdgeTraffic={edgeTraffic}
+          initialSiteAnalytics={analytics}
+        />
+
+        {/* Section 0B: Daily Content Assessment (Scorecard, Velocity, Desk Balance & Verticals) */}
+        <DailyContentAssessmentPanel assessment={dailyAssessment} />
 
         {/* Section 1: Live First-Party Telemetry + Cloudflare 7-Day Verified Benchmark */}
         <section className="grid gap-6 lg:grid-cols-2">

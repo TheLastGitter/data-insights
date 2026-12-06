@@ -152,14 +152,25 @@ export function ReaderGate() {
 
     const device = typeof window !== "undefined" && window.innerWidth < 768 ? "mobile" : "desktop";
     const referrer = typeof document !== "undefined" ? document.referrer || "" : "";
-    fetch("/api/telemetry", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ type: "pageview", path: pathname, newDailyVisitor, device, referrer }),
-      keepalive: true,
-    }).catch(() => {
-      // best-effort telemetry — never affect UX
-    });
+    const beaconTimer = window.setTimeout(() => {
+      const title = typeof document !== "undefined" ? document.title || "" : "";
+      fetch("/api/telemetry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          type: "pageview",
+          path: pathname,
+          title,
+          newDailyVisitor,
+          device,
+          referrer,
+        }),
+        keepalive: true,
+      }).catch(() => {
+        // best-effort telemetry — never affect UX
+      });
+    }, 120);
+    return () => window.clearTimeout(beaconTimer);
   }, [pathname]);
 
   // Record 60s registration gate open transitions for the manager funnel view.

@@ -55,6 +55,7 @@ export async function POST(req: Request) {
   const recorded = await recordAnalyticsEvent({
     type: rawType as AnalyticsEventType,
     path: typeof body.path === "string" ? body.path.slice(0, 200) : undefined,
+    title: typeof body.title === "string" ? body.title.slice(0, 140) : undefined,
     newDailyVisitor: body.newDailyVisitor === true,
     country,
     device: body.device === "mobile" ? "mobile" : "desktop",

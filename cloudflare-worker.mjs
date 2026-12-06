@@ -13,6 +13,7 @@
  */
 import worker from "./.open-next/worker.js";
 import { resolveEdgeCacheTtl } from "./edge-cache-policy.mjs";
+import { recordEdgeRequestTelemetry } from "./edge-traffic-telemetry.mjs";
 
 const NEXT_CLIENT_VARY =
   "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch";
@@ -38,14 +39,16 @@ function resolveBuildId(env) {
   return buildIdPromise;
 }
 
-export default {
+const workerEntry = {
   ...worker,
 
   async fetch(request, env, ctx) {
     const policy = resolveEdgeCacheTtl(request);
     const cache = globalThis.caches?.default;
     if (!policy || !cache) {
-      return worker.fetch(request, env, ctx);
+      const res = await worker.fetch(request, env, ctx);
+      recordEdgeRequestTelemetry(request, env, ctx, { cache: "MISS", status: res.status });
+      return res;
     }
 
     // Include the Next.js BUILD_ID in the internal cache key so every new deploy
@@ -58,6 +61,7 @@ export default {
     try {
       const cached = await cache.match(cacheKey);
       if (cached) {
+        recordEdgeRequestTelemetry(request, env, ctx, { cache: "HIT", status: cached.status });
         const hitHeaders = new Headers(cached.headers);
         hitHeaders.set("Vary", NEXT_CLIENT_VARY);
         hitHeaders.set("X-NI-Edge-Cache", "HIT");
@@ -72,6 +76,7 @@ export default {
     }
 
     const res = await worker.fetch(request, env, ctx);
+    recordEdgeRequestTelemetry(request, env, ctx, { cache: "MISS", status: res.status });
 
     if (res.status !== 200 || res.headers.has("set-cookie")) {
       return res;
@@ -134,3 +139,5 @@ export default {
     );
   },
 };
+
+export default workerEntry;
